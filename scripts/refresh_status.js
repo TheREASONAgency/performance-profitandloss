@@ -71,6 +71,7 @@ async function fetchMondayItems() {
   // at a stale/previous-month column. Falls back to the configured ID if the title is not found.
   try {
     const meta = await mondayQuery(token, `query ($b: [ID!]) { boards(ids: $b) { columns { id title } } }`, { b: [config.monday.boardId] });
+    console.log("Monday spend-like columns: " + JSON.stringify(((meta.boards && meta.boards[0] && meta.boards[0].columns) || []).filter((c) => /spend|remaining|conversion/i.test(c.title))));
     const hit = ((meta.boards && meta.boards[0] && meta.boards[0].columns) || []).find((c) => /^current\s+mtd\s+spend/i.test(c.title));
     if (hit) { config.monday.columns.adSpend = hit.id; console.log(`Monday spend column: "${hit.title}" (${hit.id})`); }
     else console.warn(`Monday: no "Current MTD Spend" column found, using ${config.monday.columns.adSpend}`);
@@ -143,7 +144,7 @@ async function run() {
     } else {
       const rows = logic.buildMondayRows(await fetchMondayItems(), config);
       mondayAll = rows.all;
-      console.log("Monday CPA L7D by item:\n" + mondayAll.map((r) => `  ${r.name} | L7D=${r.cpaL7d} | today=${r.cpaToday} | closed=${!!r.closed} | excludedGroup=${!!r.groupExcluded}`).join("\n"));
+      console.log("Monday CPA L7D by item:\n" + mondayAll.map((r) => `  ${r.name} | L7D=${r.cpaL7d} | spend=${r.adSpend} | today=${r.cpaToday} | closed=${!!r.closed} | excludedGroup=${!!r.groupExcluded}`).join("\n"));
       out.pv = section(rows.pv);
       out.managed = section(rows.managed);
     }
