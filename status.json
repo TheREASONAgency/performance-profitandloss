@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T09:07:40.581Z",
+  "generatedAt": "2026-11-30T14:44:06.110Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -32,9 +32,23 @@
         "rawLabel": "Over",
         "cpaTarget": 400,
         "cpaToday": null,
-        "cpaL7d": 1207.04,
-        "cpaGap": 807.04,
+        "cpaL7d": 1515.77,
+        "cpaGap": 1115.77,
         "adSpend": 3244.59
+      },
+      {
+        "id": "13358920419",
+        "name": "REV RH ($65)",
+        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/13358920419",
+        "platform": "Meta",
+        "group": "Break/Fix HQ",
+        "status": "off_track",
+        "rawLabel": "Over",
+        "cpaTarget": 65,
+        "cpaToday": null,
+        "cpaL7d": 576.64,
+        "cpaGap": 511.64,
+        "adSpend": 423.22
       },
       {
         "id": "13097050406",
@@ -77,20 +91,6 @@
         "cpaL7d": null,
         "cpaGap": null,
         "adSpend": null
-      },
-      {
-        "id": "13618237349",
-        "name": "REV MC ($65)",
-        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/13618237349",
-        "platform": "Meta",
-        "group": "Break/Fix HQ",
-        "status": "paused",
-        "rawLabel": "N/A",
-        "cpaTarget": 65,
-        "cpaToday": null,
-        "cpaL7d": null,
-        "cpaGap": null,
-        "adSpend": 335.43
       },
       {
         "id": "13418957118",
@@ -197,11 +197,11 @@
         "platform": "Meta",
         "group": "Break/Fix HQ",
         "status": "unknown",
-        "rawLabel": "CPA Trending Down",
+        "rawLabel": "Pushing CPA",
         "cpaTarget": 320,
         "cpaToday": null,
-        "cpaL7d": 363.12,
-        "cpaGap": 43.120000000000005,
+        "cpaL7d": 496.99,
+        "cpaGap": 176.99,
         "adSpend": 3016.07
       },
       {
@@ -219,18 +219,18 @@
         "adSpend": null
       },
       {
-        "id": "13358920419",
-        "name": "REV RH ($65)",
-        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/13358920419",
+        "id": "13618237349",
+        "name": "REV MC ($65)",
+        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/13618237349",
         "platform": "Meta",
         "group": "Break/Fix HQ",
         "status": "unknown",
         "rawLabel": "In Learning Phase",
         "cpaTarget": 65,
         "cpaToday": null,
-        "cpaL7d": 329.09,
-        "cpaGap": 264.09,
-        "adSpend": 423.22
+        "cpaL7d": null,
+        "cpaGap": null,
+        "adSpend": 335.43
       },
       {
         "id": "12414815129",
@@ -242,15 +242,15 @@
         "rawLabel": "CPA Trending Down",
         "cpaTarget": 325,
         "cpaToday": null,
-        "cpaL7d": 1413.17,
-        "cpaGap": 1088.17,
+        "cpaL7d": 967.08,
+        "cpaGap": 642.08,
         "adSpend": 13343.44
       }
     ],
     "counts": {
       "on_track": 0,
-      "off_track": 1,
-      "paused": 8,
+      "off_track": 2,
+      "paused": 7,
       "unknown": 7
     }
   },
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-11-30T09:07:27Z",
+    "dataUpdated": "2026-11-30T14:43:51Z",
     "monthLabel": "November 2026",
     "daysElapsed": 30,
     "daysBasis": 30,
@@ -567,10 +567,10 @@
       ]
     },
     "accounts": {
-      "active": 8,
+      "active": 9,
       "onTrack": 4,
-      "offTrack": 4,
-      "paused": 16,
+      "offTrack": 5,
+      "paused": 15,
       "total": 32
     }
   },
@@ -612,7 +612,7 @@
               "$100,000",
               "$24,207.05",
               "$65",
-              "$93.25"
+              "$68.95"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -626,7 +626,7 @@
               {
                 "col": 3,
                 "source": "Monday (L7D CPA)",
-                "value": 93.25
+                "value": 68.95
               },
               {
                 "col": 1,
@@ -724,7 +724,7 @@
               "$40,000",
               "$13,897",
               "$240",
-              "$242.79"
+              "$251.12"
             ],
             "raw": "Off Track",
             "extra": "1",
@@ -738,7 +738,7 @@
               {
                 "col": 3,
                 "source": "Monday L7D CPA (display)",
-                "value": 242.79
+                "value": 251.12
               }
             ]
           },
@@ -748,9 +748,9 @@
             "row": 15,
             "cells": [
               "$40,000",
-              "$49,537",
+              "$65,726",
               "$240",
-              "$218.61"
+              "$213.86"
             ],
             "raw": "On Track",
             "extra": "",
@@ -764,7 +764,7 @@
               {
                 "col": 3,
                 "source": "Monday L7D CPA (display)",
-                "value": 218.61
+                "value": 213.86
               }
             ]
           }
@@ -798,7 +798,7 @@
             "row": 21,
             "cells": [
               "$400",
-              "$1,207.04",
+              "$1,515.77",
               "$20,000",
               "$17,968"
             ],
@@ -814,7 +814,7 @@
               {
                 "col": 1,
                 "source": "Monday (L7D CPA)",
-                "value": 1207.04
+                "value": 1515.77
               }
             ]
           },
@@ -824,7 +824,7 @@
             "row": 22,
             "cells": [
               "$300",
-              "$355.35",
+              "$924.25",
               "$22,000",
               "$11,448"
             ],
@@ -840,7 +840,7 @@
               {
                 "col": 1,
                 "source": "Monday (L7D CPA)",
-                "value": 355.35
+                "value": 924.25
               }
             ]
           },
@@ -850,7 +850,7 @@
             "row": 23,
             "cells": [
               "$325",
-              "$1,413.17",
+              "$967.08",
               "$20,000",
               "$10,937"
             ],
@@ -866,7 +866,7 @@
               {
                 "col": 1,
                 "source": "Monday (L7D CPA)",
-                "value": 1413.17
+                "value": 967.08
               }
             ]
           },
@@ -876,7 +876,7 @@
             "row": 24,
             "cells": [
               "$320",
-              "$363.12",
+              "$496.99",
               "$20,000",
               "$18,272"
             ],
@@ -892,7 +892,7 @@
               {
                 "col": 1,
                 "source": "Monday (L7D CPA)",
-                "value": 363.12
+                "value": 496.99
               }
             ]
           },
@@ -916,7 +916,7 @@
             "row": 26,
             "cells": [
               "$65",
-              "$329.09",
+              "$576.64",
               "$20,000",
               "$19,822"
             ],
@@ -932,7 +932,7 @@
               {
                 "col": 1,
                 "source": "Monday (L7D CPA)",
-                "value": 329.09
+                "value": 576.64
               }
             ]
           },
@@ -967,121 +967,6 @@
       {
         "section": "Acquisition",
         "tone": "green",
-        "firstColLabel": "Monthly",
-        "headers": [
-          "REVENUE",
-          "PV Lites CLOSED",
-          "HG Retainer DEALS CLOSED",
-          "OUTREACH",
-          "BOOKED CALLS"
-        ],
-        "toggleCol": 6,
-        "toggleHeader": "Proposals Out",
-        "extraHeader": "",
-        "headerRow": 33,
-        "rows": [
-          {
-            "label": "Actual",
-            "total": false,
-            "row": 34,
-            "cells": [
-              "",
-              "0",
-              "0",
-              "230",
-              "48"
-            ],
-            "raw": "8",
-            "extra": "",
-            "toggle": {
-              "cell": "G34",
-              "state": null,
-              "countCell": "H34",
-              "count": null
-            }
-          },
-          {
-            "label": "Target",
-            "total": false,
-            "row": 35,
-            "cells": [
-              "$37,500",
-              "2",
-              "4",
-              "200",
-              "10"
-            ],
-            "raw": "",
-            "extra": "",
-            "toggle": null
-          }
-        ],
-        "color": "#f3f3f3",
-        "kind": "other",
-        "spendCol": -1,
-        "remainCol": -1,
-        "startCol": -1,
-        "actualCol": -1,
-        "cpaCol": -1
-      },
-      {
-        "section": "Acquisition",
-        "tone": "green",
-        "firstColLabel": "Quarterly",
-        "headers": [
-          "REVENUE",
-          "PV Lites CLOSED",
-          "HG Retainer DEALS CLOSED",
-          "OUTREACH",
-          "BOOKED CALLS"
-        ],
-        "toggleCol": 6,
-        "toggleHeader": "",
-        "extraHeader": "",
-        "headerRow": 38,
-        "rows": [
-          {
-            "label": "Actual",
-            "total": false,
-            "row": 39,
-            "cells": [
-              "$22,000",
-              "2",
-              "2",
-              "230",
-              "48"
-            ],
-            "raw": "",
-            "extra": "",
-            "toggle": null
-          },
-          {
-            "label": "Target",
-            "total": false,
-            "row": 40,
-            "cells": [
-              "$122,500",
-              "3",
-              "10",
-              "500",
-              "20"
-            ],
-            "raw": "",
-            "extra": "",
-            "toggle": null
-          }
-        ],
-        "color": "#f3f3f3",
-        "kind": "other",
-        "spendCol": -1,
-        "remainCol": -1,
-        "startCol": -1,
-        "actualCol": -1,
-        "cpaCol": -1
-      },
-      {
-        "section": "Acquisition",
-        "tone": "green",
         "firstColLabel": "November",
         "headers": [
           "Target",
@@ -1107,12 +992,12 @@
               "0"
             ],
             "raw": "Off Track",
-            "extra": "4",
+            "extra": "6",
             "toggle": {
               "cell": "G44",
               "state": "off",
               "countCell": "H44",
-              "count": 4
+              "count": 6
             }
           },
           {
@@ -1126,7 +1011,7 @@
               "$0",
               "0"
             ],
-            "raw": "",
+            "raw": "Off Track",
             "extra": "0",
             "toggle": {
               "cell": "G45",
@@ -1141,16 +1026,16 @@
             "row": 46,
             "cells": [
               "1",
-              "0",
+              "1",
               "$7,500",
-              "$0",
+              "$5,000",
               "1"
             ],
-            "raw": "",
+            "raw": "On Track",
             "extra": "1",
             "toggle": {
               "cell": "G46",
-              "state": "off",
+              "state": "on",
               "countCell": "H46",
               "count": 1
             }
@@ -1166,11 +1051,11 @@
               "$0",
               "2"
             ],
-            "raw": "On Track",
+            "raw": "Off Track",
             "extra": "1",
             "toggle": {
               "cell": "G47",
-              "state": "on",
+              "state": "off",
               "countCell": "H47",
               "count": 1
             }
@@ -1181,18 +1066,18 @@
             "row": 48,
             "cells": [
               "6",
-              "0",
+              "1",
               "$57,500",
-              "$0",
+              "$5,000",
               ""
             ],
             "raw": "Off Track",
-            "extra": "6",
+            "extra": "8",
             "toggle": {
               "cell": "G48",
               "state": "off",
               "countCell": "H48",
-              "count": 6
+              "count": 8
             }
           }
         ],
@@ -1265,17 +1150,17 @@
             "total": false,
             "row": 53,
             "cells": [
-              "1",
-              "1",
+              "3",
+              "2",
               "$7,500",
-              "$7,500",
-              "1"
+              "$12,500",
+              "2"
             ],
-            "raw": "",
+            "raw": "On Track",
             "extra": "",
             "toggle": {
               "cell": "G53",
-              "state": "off",
+              "state": "on",
               "countCell": "H53",
               "count": null
             }
@@ -1306,9 +1191,9 @@
             "row": 55,
             "cells": [
               "6",
-              "3",
+              "4",
               "$50,000",
-              "$22,000",
+              "$27,000",
               ""
             ],
             "raw": "Off Track",
