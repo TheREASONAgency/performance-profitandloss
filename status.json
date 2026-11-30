@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T22:27:31.257Z",
+  "generatedAt": "2026-11-30T09:07:40.581Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -421,14 +421,14 @@
         "buyer": "Travis",
         "platform": "Meta",
         "monthlyTarget": 45000,
-        "profit": 10565,
+        "profit": 13896,
         "live": true,
-        "lastEntry": "2026-11-25",
-        "daysElapsed": 27,
+        "lastEntry": "2026-11-28",
+        "daysElapsed": 30,
         "dailyTarget": 1500,
-        "expectedToDate": 40500,
-        "delta": -29935,
-        "pacingPct": 26.08641975308642,
+        "expectedToDate": 45000,
+        "delta": -31104,
+        "pacingPct": 30.880000000000003,
         "status": "off_track"
       },
       {
@@ -536,9 +536,9 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-11-27T09:07:42Z",
+    "dataUpdated": "2026-11-30T09:07:27Z",
     "monthLabel": "November 2026",
-    "daysElapsed": 27,
+    "daysElapsed": 30,
     "daysBasis": 30,
     "warnings": []
   },
@@ -547,12 +547,12 @@
       "label": "Q4 2026",
       "headlineTarget": 760000,
       "progressTarget": 240000,
-      "qtdPl": 63226,
-      "daysElapsed": 58,
+      "qtdPl": 66557,
+      "daysElapsed": 61,
       "daysInQuarter": 92,
-      "proratedTarget": 151304.34782608695,
-      "progressPct": 26.34416666666667,
-      "pacingPct": 41.787298850574714,
+      "proratedTarget": 159130.4347826087,
+      "progressPct": 27.732083333333335,
+      "pacingPct": 41.82543715846994,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
@@ -722,7 +722,7 @@
             "row": 13,
             "cells": [
               "$40,000",
-              "$10,565",
+              "$13,897",
               "$240",
               "$242.79"
             ],
