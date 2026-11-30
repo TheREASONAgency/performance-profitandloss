@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:46:32.896Z",
+  "generatedAt": "2026-11-30T14:50:06.579Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-11-30T14:46:15Z",
+    "dataUpdated": "2026-11-30T14:49:51Z",
     "monthLabel": "November 2026",
     "daysElapsed": 30,
     "daysBasis": 30,
@@ -581,7 +581,7 @@
       "label": "Quarterly Goal",
       "row": 2,
       "revenue": "$583,000",
-      "actual": "$262,683",
+      "actual": "$266,589",
       "toggle": {
         "cell": "E2",
         "state": "off"
@@ -1226,7 +1226,7 @@
           "label": "Quarterly Goal",
           "row": 2,
           "revenue": "$583,000",
-          "actual": "$262,683",
+          "actual": "$266,589",
           "toggle": {
             "cell": "E2",
             "state": "off"
@@ -1237,7 +1237,7 @@
           "label": "Monthly Goal",
           "row": 3,
           "revenue": "$179,500",
-          "actual": "$126,986",
+          "actual": "$130,892",
           "toggle": {
             "cell": "E3",
             "state": "off"
