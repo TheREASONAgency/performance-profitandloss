@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:50:06.579Z",
+  "generatedAt": "2026-11-30T16:04:12.778Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -34,7 +34,7 @@
         "cpaToday": null,
         "cpaL7d": 1515.77,
         "cpaGap": 1115.77,
-        "adSpend": 3244.59
+        "adSpend": 5937.15
       },
       {
         "id": "13358920419",
@@ -48,7 +48,7 @@
         "cpaToday": null,
         "cpaL7d": 576.64,
         "cpaGap": 511.64,
-        "adSpend": 423.22
+        "adSpend": 905.63
       },
       {
         "id": "13097050406",
@@ -160,7 +160,7 @@
         "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
-        "adSpend": 150
+        "adSpend": 1627.04
       },
       {
         "id": "13276477296",
@@ -202,7 +202,7 @@
         "cpaToday": null,
         "cpaL7d": 496.99,
         "cpaGap": 176.99,
-        "adSpend": 3016.07
+        "adSpend": 8802.79
       },
       {
         "id": "13276477300",
@@ -230,7 +230,7 @@
         "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
-        "adSpend": 335.43
+        "adSpend": 698.8
       },
       {
         "id": "12414815129",
@@ -244,7 +244,7 @@
         "cpaToday": null,
         "cpaL7d": 967.08,
         "cpaGap": 642.08,
-        "adSpend": 13343.44
+        "adSpend": 16683.44
       }
     ],
     "counts": {
@@ -421,14 +421,14 @@
         "buyer": "Travis",
         "platform": "Meta",
         "monthlyTarget": 45000,
-        "profit": 13896,
+        "profit": 15189,
         "live": true,
-        "lastEntry": "2026-11-28",
+        "lastEntry": "2026-11-29",
         "daysElapsed": 30,
         "dailyTarget": 1500,
         "expectedToDate": 45000,
-        "delta": -31104,
-        "pacingPct": 30.880000000000003,
+        "delta": -29811,
+        "pacingPct": 33.75333333333334,
         "status": "off_track"
       },
       {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-11-30T14:49:51Z",
+    "dataUpdated": "2026-11-30T16:03:52Z",
     "monthLabel": "November 2026",
     "daysElapsed": 30,
     "daysBasis": 30,
@@ -547,12 +547,12 @@
       "label": "Q4 2026",
       "headlineTarget": 760000,
       "progressTarget": 240000,
-      "qtdPl": 66557,
+      "qtdPl": 67850,
       "daysElapsed": 61,
       "daysInQuarter": 92,
       "proratedTarget": 159130.4347826087,
-      "progressPct": 27.732083333333335,
-      "pacingPct": 41.82543715846994,
+      "progressPct": 28.270833333333336,
+      "pacingPct": 42.6379781420765,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
@@ -610,7 +610,7 @@
             "row": 6,
             "cells": [
               "$100,000",
-              "$24,207.05",
+              "$31,528.74",
               "$65",
               "$68.95"
             ],
@@ -631,7 +631,7 @@
               {
                 "col": 1,
                 "source": "Monday (MTD Spend)",
-                "value": 24207.05
+                "value": 31528.74
               }
             ]
           },
@@ -722,7 +722,7 @@
             "row": 13,
             "cells": [
               "$40,000",
-              "$13,897",
+              "$15,190",
               "$240",
               "$251.12"
             ],
