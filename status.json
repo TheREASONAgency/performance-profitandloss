@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:23:55.550Z",
+  "generatedAt": "2026-12-01T09:07:32.859Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -416,22 +416,6 @@
     "ok": true,
     "rows": [
       {
-        "id": "travis:Keeps",
-        "name": "Keeps",
-        "buyer": "Travis",
-        "platform": "Meta",
-        "monthlyTarget": 45000,
-        "profit": 15189,
-        "live": true,
-        "lastEntry": "2026-11-29",
-        "daysElapsed": 30,
-        "dailyTarget": 1500,
-        "expectedToDate": 45000,
-        "delta": -29811,
-        "pacingPct": 33.75333333333334,
-        "status": "off_track"
-      },
-      {
         "id": "kurt:AltRx",
         "name": "AltRx",
         "buyer": "Kurt",
@@ -456,6 +440,18 @@
         "note": "No entries this month"
       },
       {
+        "id": "travis:Keeps",
+        "name": "Keeps",
+        "buyer": "Travis",
+        "platform": "Meta",
+        "monthlyTarget": 50000,
+        "profit": 0,
+        "live": false,
+        "lastEntry": "2026-11-29",
+        "status": "paused",
+        "note": "No entries this month"
+      },
+      {
         "id": "kurt:Medvi",
         "name": "Medvi",
         "buyer": "Kurt",
@@ -472,7 +468,7 @@
         "name": "NAD+",
         "buyer": "Tracker pending",
         "platform": "Meta",
-        "monthlyTarget": 10000,
+        "monthlyTarget": 15000,
         "profit": 0,
         "live": false,
         "lastEntry": null,
@@ -485,7 +481,7 @@
         "name": "Quad",
         "buyer": "Tracker pending",
         "platform": "Meta",
-        "monthlyTarget": 10000,
+        "monthlyTarget": 15000,
         "profit": 0,
         "live": false,
         "lastEntry": null,
@@ -498,7 +494,7 @@
         "name": "TrimRx",
         "buyer": "Joe",
         "platform": "Meta",
-        "monthlyTarget": 10000,
+        "monthlyTarget": 15000,
         "profit": 0,
         "live": false,
         "lastEntry": "2026-10-01",
@@ -510,7 +506,7 @@
         "name": "TrimRx",
         "buyer": "Kurt",
         "platform": "Meta",
-        "monthlyTarget": 10000,
+        "monthlyTarget": 15000,
         "profit": 0,
         "live": false,
         "lastEntry": "2026-06-10",
@@ -522,7 +518,7 @@
         "name": "TrimRx",
         "buyer": "Jack",
         "platform": "Meta",
-        "monthlyTarget": 10000,
+        "monthlyTarget": 15000,
         "profit": 0,
         "live": false,
         "lastEntry": "2026-04-30",
@@ -532,13 +528,13 @@
     ],
     "counts": {
       "on_track": 0,
-      "off_track": 1,
-      "paused": 8,
+      "off_track": 0,
+      "paused": 9,
       "unknown": 0
     },
-    "dataUpdated": "2026-11-30T16:06:28Z",
-    "monthLabel": "November 2026",
-    "daysElapsed": 30,
+    "dataUpdated": "2026-12-01T09:07:15Z",
+    "monthLabel": "December 2026",
+    "daysElapsed": 1,
     "daysBasis": 30,
     "warnings": []
   },
@@ -548,11 +544,11 @@
       "headlineTarget": 760000,
       "progressTarget": 240000,
       "qtdPl": 67850,
-      "daysElapsed": 61,
+      "daysElapsed": 62,
       "daysInQuarter": 92,
-      "proratedTarget": 159130.4347826087,
+      "proratedTarget": 161739.13043478262,
       "progressPct": 28.270833333333336,
-      "pacingPct": 42.6379781420765,
+      "pacingPct": 41.9502688172043,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
@@ -567,10 +563,10 @@
       ]
     },
     "accounts": {
-      "active": 9,
+      "active": 8,
       "onTrack": 4,
-      "offTrack": 5,
-      "paused": 15,
+      "offTrack": 4,
+      "paused": 16,
       "total": 32
     }
   },
@@ -722,7 +718,7 @@
             "row": 13,
             "cells": [
               "$40,000",
-              "$15,190",
+              "$0",
               "$240",
               "$251.12"
             ],
@@ -736,6 +732,10 @@
             },
             "filled": [
               {
+                "col": 1,
+                "source": "P&L tracker"
+              },
+              {
                 "col": 3,
                 "source": "Monday L7D CPA (display)",
                 "value": 251.12
@@ -748,7 +748,7 @@
             "row": 15,
             "cells": [
               "$40,000",
-              "$65,726",
+              "#REF!",
               "$240",
               "$213.86"
             ],
