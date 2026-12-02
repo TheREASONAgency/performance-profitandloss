@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:07:32.859Z",
+  "generatedAt": "2026-12-02T09:09:05.878Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -416,6 +416,22 @@
     "ok": true,
     "rows": [
       {
+        "id": "travis:Keeps",
+        "name": "Keeps",
+        "buyer": "Travis",
+        "platform": "Meta",
+        "monthlyTarget": 50000,
+        "profit": 0,
+        "live": true,
+        "lastEntry": "2026-12-01",
+        "daysElapsed": 2,
+        "dailyTarget": 1666.6666666666667,
+        "expectedToDate": 3333.3333333333335,
+        "delta": -3333.3333333333335,
+        "pacingPct": 0,
+        "status": "off_track"
+      },
+      {
         "id": "kurt:AltRx",
         "name": "AltRx",
         "buyer": "Kurt",
@@ -436,18 +452,6 @@
         "profit": 0,
         "live": false,
         "lastEntry": "2026-09-30",
-        "status": "paused",
-        "note": "No entries this month"
-      },
-      {
-        "id": "travis:Keeps",
-        "name": "Keeps",
-        "buyer": "Travis",
-        "platform": "Meta",
-        "monthlyTarget": 50000,
-        "profit": 0,
-        "live": false,
-        "lastEntry": "2026-11-29",
         "status": "paused",
         "note": "No entries this month"
       },
@@ -528,13 +532,13 @@
     ],
     "counts": {
       "on_track": 0,
-      "off_track": 0,
-      "paused": 9,
+      "off_track": 1,
+      "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-01T09:07:15Z",
+    "dataUpdated": "2026-12-02T09:08:50Z",
     "monthLabel": "December 2026",
-    "daysElapsed": 1,
+    "daysElapsed": 2,
     "daysBasis": 30,
     "warnings": []
   },
@@ -543,12 +547,12 @@
       "label": "Q4 2026",
       "headlineTarget": 760000,
       "progressTarget": 240000,
-      "qtdPl": 67850,
-      "daysElapsed": 62,
+      "qtdPl": 67803,
+      "daysElapsed": 63,
       "daysInQuarter": 92,
-      "proratedTarget": 161739.13043478262,
-      "progressPct": 28.270833333333336,
-      "pacingPct": 41.9502688172043,
+      "proratedTarget": 164347.8260869565,
+      "progressPct": 28.25125,
+      "pacingPct": 41.255793650793656,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
@@ -563,10 +567,10 @@
       ]
     },
     "accounts": {
-      "active": 8,
+      "active": 9,
       "onTrack": 4,
-      "offTrack": 4,
-      "paused": 16,
+      "offTrack": 5,
+      "paused": 15,
       "total": 32
     }
   },
@@ -577,7 +581,7 @@
       "label": "Quarterly Goal",
       "row": 2,
       "revenue": "$583,000",
-      "actual": "$244,979",
+      "actual": "$269,982",
       "toggle": {
         "cell": "E2",
         "state": "off"
@@ -731,10 +735,6 @@
               "count": 1
             },
             "filled": [
-              {
-                "col": 1,
-                "source": "P&L tracker"
-              },
               {
                 "col": 3,
                 "source": "Monday L7D CPA (display)",
@@ -1251,7 +1251,7 @@
           "label": "Quarterly Goal",
           "row": 2,
           "revenue": "$583,000",
-          "actual": "$244,979",
+          "actual": "$269,982",
           "toggle": {
             "cell": "E2",
             "state": "off"
@@ -1262,7 +1262,7 @@
           "label": "Monthly Goal",
           "row": 3,
           "revenue": "$179,500",
-          "actual": "$109,282",
+          "actual": "$134,285",
           "toggle": {
             "cell": "E3",
             "state": "off"
