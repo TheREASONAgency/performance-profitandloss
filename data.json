@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T16:01:36Z",
+  "lastUpdated": "2026-12-02T17:14:23Z",
   "currentMonth": "2026-12",
   "monthLabel": "December 2026",
   "dayOfMonth": 2,
@@ -72,11 +72,11 @@
           "lastEntry": "2026-12-01",
           "liveThisMonth": true,
           "monthlyTarget": 40000.0,
-          "revenue": 0,
-          "adSpend": 0,
-          "pl": 0,
+          "revenue": 3300,
+          "adSpend": 2704,
+          "pl": 596,
           "proratedTarget": 2580.65,
-          "pacingPct": 0.0
+          "pacingPct": 23.1
         }
       ],
       "sheetId": "1BYDzXHh2wlM0CwfYHpK1guJokWdCletwTj9ijBypbu8",
@@ -897,7 +897,7 @@
           0,
           0,
           0,
-          0,
+          3300,
           0,
           0,
           0,
@@ -2123,7 +2123,7 @@
           0,
           0,
           0,
-          9575
+          9598
         ]
       },
       {
@@ -2132,7 +2132,7 @@
           0,
           0,
           0,
-          0,
+          2704,
           0,
           0,
           0,
@@ -3014,7 +3014,7 @@
           "account": "Keeps - Ed",
           "type": "cpa",
           "purchases": 11685,
-          "adSpend": 211918,
+          "adSpend": 211941,
           "cpa": 18,
           "cpaTarget": null,
           "pl": null
@@ -3031,9 +3031,9 @@
           "buyer": "Travis",
           "buyerId": "travis",
           "account": "Keeps",
-          "revenue": 0,
-          "adSpend": 0,
-          "pl": 0
+          "revenue": 3300,
+          "adSpend": 2704,
+          "pl": 596
         }
       ]
     }
