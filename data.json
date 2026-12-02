@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T09:08:50Z",
+  "lastUpdated": "2026-12-02T15:12:11Z",
   "currentMonth": "2026-12",
   "monthLabel": "December 2026",
   "dayOfMonth": 2,
@@ -1572,7 +1572,7 @@
           0,
           0,
           0,
-          0
+          9955
         ]
       },
       {
@@ -3013,9 +3013,9 @@
           "buyerId": "rory",
           "account": "Keeps - Ed",
           "type": "cpa",
-          "purchases": 0,
-          "adSpend": 201963,
-          "cpa": null,
+          "purchases": 11685,
+          "adSpend": 211918,
+          "cpa": 18,
           "cpaTarget": null,
           "pl": null
         }
