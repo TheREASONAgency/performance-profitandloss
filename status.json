@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:09:05.878Z",
+  "generatedAt": "2026-12-02T15:12:30.524Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-02T09:08:50Z",
+    "dataUpdated": "2026-12-02T15:12:11Z",
     "monthLabel": "December 2026",
     "daysElapsed": 2,
     "daysBasis": 30,
@@ -581,7 +581,7 @@
       "label": "Quarterly Goal",
       "row": 2,
       "revenue": "$583,000",
-      "actual": "$269,982",
+      "actual": "$271,236",
       "toggle": {
         "cell": "E2",
         "state": "off"
@@ -748,7 +748,7 @@
             "row": 15,
             "cells": [
               "$40,000",
-              "#REF!",
+              "",
               "$240",
               "$213.86"
             ],
@@ -992,7 +992,7 @@
       {
         "section": "Acquisition",
         "tone": "green",
-        "firstColLabel": "November",
+        "firstColLabel": "December",
         "headers": [
           "Target",
           "Actual",
@@ -1051,9 +1051,9 @@
             "row": 46,
             "cells": [
               "1",
-              "1",
+              "0",
               "$7,500",
-              "$5,000",
+              "$0",
               "1"
             ],
             "raw": "On Track",
@@ -1091,6 +1091,131 @@
             "row": 48,
             "cells": [
               "6",
+              "0",
+              "$57,500",
+              "$0",
+              "3"
+            ],
+            "raw": "Off Track",
+            "extra": "8",
+            "toggle": {
+              "cell": "G48",
+              "state": "off",
+              "countCell": "H48",
+              "count": 8
+            }
+          }
+        ],
+        "color": "#d9d9d9",
+        "kind": "other",
+        "spendCol": -1,
+        "remainCol": -1,
+        "startCol": -1,
+        "actualCol": 1,
+        "cpaCol": -1
+      },
+      {
+        "section": "Acquisition",
+        "tone": "green",
+        "firstColLabel": "November",
+        "headers": [
+          "Target",
+          "Actual",
+          "Revenue Target",
+          "Revenue Actual",
+          "Quarter"
+        ],
+        "toggleCol": 6,
+        "toggleHeader": "",
+        "extraHeader": "Proposals Out",
+        "headerRow": 50,
+        "rows": [
+          {
+            "label": "HG Retainer",
+            "total": false,
+            "row": 51,
+            "cells": [
+              "4",
+              "0",
+              "$35,000",
+              "$0",
+              "0"
+            ],
+            "raw": "Off Track",
+            "extra": "6",
+            "toggle": {
+              "cell": "G51",
+              "state": "off",
+              "countCell": "H51",
+              "count": 6
+            }
+          },
+          {
+            "label": "Hybrid Partnership",
+            "total": false,
+            "row": 52,
+            "cells": [
+              "1",
+              "0",
+              "$7,500",
+              "$0",
+              "0"
+            ],
+            "raw": "Off Track",
+            "extra": "0",
+            "toggle": {
+              "cell": "G52",
+              "state": "off",
+              "countCell": "H52",
+              "count": 0
+            }
+          },
+          {
+            "label": "Ascension",
+            "total": false,
+            "row": 53,
+            "cells": [
+              "1",
+              "1",
+              "$7,500",
+              "$5,000",
+              "1"
+            ],
+            "raw": "On Track",
+            "extra": "1",
+            "toggle": {
+              "cell": "G53",
+              "state": "on",
+              "countCell": "H53",
+              "count": 1
+            }
+          },
+          {
+            "label": "PV Lite",
+            "total": false,
+            "row": 54,
+            "cells": [
+              "1",
+              "0",
+              "$7,500",
+              "$0",
+              "2"
+            ],
+            "raw": "Off Track",
+            "extra": "1",
+            "toggle": {
+              "cell": "G54",
+              "state": "off",
+              "countCell": "H54",
+              "count": 1
+            }
+          },
+          {
+            "label": "Total:",
+            "total": true,
+            "row": 55,
+            "cells": [
+              "6",
               "1",
               "$57,500",
               "$5,000",
@@ -1099,9 +1224,9 @@
             "raw": "Off Track",
             "extra": "8",
             "toggle": {
-              "cell": "G48",
+              "cell": "G55",
               "state": "off",
-              "countCell": "H48",
+              "countCell": "H55",
               "count": 8
             }
           }
@@ -1128,12 +1253,12 @@
         "toggleCol": 6,
         "toggleHeader": "",
         "extraHeader": "",
-        "headerRow": 50,
+        "headerRow": 57,
         "rows": [
           {
             "label": "HG Retainer",
             "total": false,
-            "row": 51,
+            "row": 58,
             "cells": [
               "0",
               "0",
@@ -1144,16 +1269,16 @@
             "raw": "Off Track",
             "extra": "",
             "toggle": {
-              "cell": "G51",
+              "cell": "G58",
               "state": "off",
-              "countCell": "H51",
+              "countCell": "H58",
               "count": null
             }
           },
           {
             "label": "Hybrid Partnership",
             "total": false,
-            "row": 52,
+            "row": 59,
             "cells": [
               "4",
               "0",
@@ -1164,16 +1289,16 @@
             "raw": "",
             "extra": "",
             "toggle": {
-              "cell": "G52",
+              "cell": "G59",
               "state": "off",
-              "countCell": "H52",
+              "countCell": "H59",
               "count": null
             }
           },
           {
             "label": "Ascension",
             "total": false,
-            "row": 53,
+            "row": 60,
             "cells": [
               "3",
               "2",
@@ -1184,49 +1309,9 @@
             "raw": "On Track",
             "extra": "",
             "toggle": {
-              "cell": "G53",
+              "cell": "G60",
               "state": "on",
-              "countCell": "H53",
-              "count": null
-            }
-          },
-          {
-            "label": "PV Lite",
-            "total": false,
-            "row": 54,
-            "cells": [
-              "1",
-              "2",
-              "$7,500",
-              "$14,500",
-              "2"
-            ],
-            "raw": "On Track",
-            "extra": "",
-            "toggle": {
-              "cell": "G54",
-              "state": "on",
-              "countCell": "H54",
-              "count": null
-            }
-          },
-          {
-            "label": "Total:",
-            "total": true,
-            "row": 55,
-            "cells": [
-              "6",
-              "4",
-              "$50,000",
-              "$27,000",
-              ""
-            ],
-            "raw": "Off Track",
-            "extra": "",
-            "toggle": {
-              "cell": "G55",
-              "state": "off",
-              "countCell": "H55",
+              "countCell": "H60",
               "count": null
             }
           }
@@ -1251,7 +1336,7 @@
           "label": "Quarterly Goal",
           "row": 2,
           "revenue": "$583,000",
-          "actual": "$269,982",
+          "actual": "$271,236",
           "toggle": {
             "cell": "E2",
             "state": "off"
@@ -1262,23 +1347,13 @@
           "label": "Monthly Goal",
           "row": 3,
           "revenue": "$179,500",
-          "actual": "$134,285",
+          "actual": "$135,539",
           "toggle": {
             "cell": "E3",
             "state": "off"
           }
         }
       ]
-    },
-    "monthlyResults": [
-      {
-        "label": "Monthly : October",
-        "row": 57,
-        "target": "$154,500",
-        "actual": "$135,697",
-        "pct": "87.83%",
-        "status": "On Track"
-      }
-    ]
+    }
   }
 }
