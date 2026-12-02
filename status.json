@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:44:55.774Z",
+  "generatedAt": "2026-12-02T16:02:58.804Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -34,7 +34,7 @@
         "cpaToday": null,
         "cpaL7d": 1515.77,
         "cpaGap": 1115.77,
-        "adSpend": 5937.15
+        "adSpend": 104.29
       },
       {
         "id": "13358920419",
@@ -48,7 +48,7 @@
         "cpaToday": null,
         "cpaL7d": 576.64,
         "cpaGap": 511.64,
-        "adSpend": 905.63
+        "adSpend": 78.75
       },
       {
         "id": "13097050406",
@@ -160,7 +160,7 @@
         "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
-        "adSpend": 1627.04
+        "adSpend": 63.73
       },
       {
         "id": "13276477296",
@@ -202,7 +202,7 @@
         "cpaToday": null,
         "cpaL7d": 496.99,
         "cpaGap": 176.99,
-        "adSpend": 8802.79
+        "adSpend": 623.7
       },
       {
         "id": "13276477300",
@@ -230,7 +230,7 @@
         "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
-        "adSpend": 698.8
+        "adSpend": null
       },
       {
         "id": "12414815129",
@@ -244,7 +244,7 @@
         "cpaToday": null,
         "cpaL7d": 967.08,
         "cpaGap": 642.08,
-        "adSpend": 16683.44
+        "adSpend": 763.19
       }
     ],
     "counts": {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-02T15:44:40Z",
+    "dataUpdated": "2026-12-02T16:01:36Z",
     "monthLabel": "December 2026",
     "daysElapsed": 2,
     "daysBasis": 30,
@@ -610,7 +610,7 @@
             "row": 6,
             "cells": [
               "$100,000",
-              "$31,528.74",
+              "$1,141.89",
               "$65",
               "$68.95"
             ],
@@ -631,7 +631,7 @@
               {
                 "col": 1,
                 "source": "Monday (MTD Spend)",
-                "value": 31528.74
+                "value": 1141.89
               }
             ]
           },
@@ -641,7 +641,7 @@
             "row": 7,
             "cells": [
               "$100,000",
-              "$34,390.40",
+              "$34,390",
               "$350 CPMQL",
               "$246"
             ],
@@ -652,14 +652,7 @@
               "state": "on",
               "countCell": "G7",
               "count": 1
-            },
-            "filled": [
-              {
-                "col": 1,
-                "source": "Monday (MTD Spend)",
-                "value": 34390.4
-              }
-            ]
+            }
           },
           {
             "label": "UAC",
@@ -667,7 +660,7 @@
             "row": 8,
             "cells": [
               "$100,000",
-              "$46,789.44",
+              "$46,789",
               "$30 CPL",
               "$22.03"
             ],
@@ -684,11 +677,6 @@
                 "col": 3,
                 "source": "Monday (L7D CPA)",
                 "value": 22.03
-              },
-              {
-                "col": 1,
-                "source": "Monday (MTD Spend)",
-                "value": 46789.44
               }
             ]
           }
@@ -800,7 +788,7 @@
               "$400",
               "$1,515.77",
               "$20,000",
-              "$14,062.85"
+              "$19,895.71"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -819,7 +807,7 @@
               {
                 "col": 3,
                 "source": "Monday (Remaining Spend)",
-                "value": 14062.85
+                "value": 19895.71
               }
             ]
           },
@@ -831,7 +819,7 @@
               "$300",
               "$924.25",
               "$22,000",
-              "$6,047.97"
+              "$21,953.18"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -850,7 +838,7 @@
               {
                 "col": 3,
                 "source": "Monday (Remaining Spend)",
-                "value": 6047.97
+                "value": 21953.18
               }
             ]
           },
@@ -862,7 +850,7 @@
               "$325",
               "$967.08",
               "$20,000",
-              "$3,316.56"
+              "$19,236.81"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -881,7 +869,7 @@
               {
                 "col": 3,
                 "source": "Monday (Remaining Spend)",
-                "value": 3316.56
+                "value": 19236.81
               }
             ]
           },
@@ -893,7 +881,7 @@
               "$320",
               "$496.99",
               "$20,000",
-              "$11,197.21"
+              "$19,376.30"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -912,7 +900,7 @@
               {
                 "col": 3,
                 "source": "Monday (Remaining Spend)",
-                "value": 11197.21
+                "value": 19376.3
               }
             ]
           },
@@ -938,7 +926,7 @@
               "$65",
               "$576.64",
               "$20,000",
-              "$19,094.37"
+              "$19,921.25"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -957,7 +945,7 @@
               {
                 "col": 3,
                 "source": "Monday (Remaining Spend)",
-                "value": 19094.37
+                "value": 19921.25
               }
             ]
           },
@@ -1014,7 +1002,7 @@
               "0",
               "1",
               "230",
-              "48"
+              "60"
             ],
             "raw": "8",
             "extra": "",
@@ -1074,7 +1062,7 @@
               "2",
               "3",
               "230",
-              "48"
+              "60"
             ],
             "raw": "",
             "extra": "",
