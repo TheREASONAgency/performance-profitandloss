@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:41:12.187Z",
+  "generatedAt": "2026-12-02T15:44:55.774Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-02T15:40:46Z",
+    "dataUpdated": "2026-12-02T15:44:40Z",
     "monthLabel": "December 2026",
     "daysElapsed": 2,
     "daysBasis": 30,
@@ -1429,6 +1429,46 @@
               "countCell": "H60",
               "count": null
             }
+          },
+          {
+            "label": "PV Lite",
+            "total": false,
+            "row": 61,
+            "cells": [
+              "1",
+              "2",
+              "$7,500",
+              "$14,500",
+              "2"
+            ],
+            "raw": "On Track",
+            "extra": "",
+            "toggle": {
+              "cell": "G61",
+              "state": "on",
+              "countCell": "H61",
+              "count": null
+            }
+          },
+          {
+            "label": "Total:",
+            "total": true,
+            "row": 62,
+            "cells": [
+              "6",
+              "4",
+              "$50,000",
+              "$27,000",
+              ""
+            ],
+            "raw": "Off Track",
+            "extra": "",
+            "toggle": {
+              "cell": "G62",
+              "state": "off",
+              "countCell": "H62",
+              "count": null
+            }
           }
         ],
         "color": "#d9d9d9",
@@ -1469,6 +1509,24 @@
           }
         }
       ]
-    }
+    },
+    "monthlyResults": [
+      {
+        "label": "Monthly : October",
+        "row": 64,
+        "target": "$154,500",
+        "actual": "$135,697",
+        "pct": "87.83%",
+        "status": "On Track"
+      },
+      {
+        "label": "Monthly : November",
+        "row": 65,
+        "target": "$179,500",
+        "actual": "$135,539",
+        "pct": "75.51%",
+        "status": "Off Track"
+      }
+    ]
   }
 }
