@@ -217,7 +217,7 @@ async function run() {
     } catch (e) { console.warn("Hidden rows not read (showing every row):", e.message); }
     sheetBoard.fillActuals(model, sheetBoard.buildSources({
       cpaRows: out.cpa.rows, mondayAll, matchesAny: logic.matchesAny,
-      board: config.board, goalAmount: config.managed.goal.amount,
+      board: config.board, goalAmount: config.managed.goal.amount, data,
     }));
     // Monday is the second data source for the sheet: write its MTD Spend into blank/$0
     // PV "Total Spend" cells. Never overwrites a real value; a write failure is only a warning.

@@ -58,7 +58,8 @@ test("fills only blank cells from sources and leaves the rest empty", () => {
   const sources = sb.buildSources({
     cpaRows: [{ buyer: "Travis", name: "Keeps", profit: 12345 }, { buyer: "Joe", name: "TrimRx", profit: 100 }, { buyer: "Kurt", name: "TrimRx", profit: 50 }],
     mondayAll: [{ name: "GAL (<$400)", cpaL7d: 380.5, adSpend: 25000 }],
-    matchesAny: logic.matchesAny, board: config.board, goalAmount: 100000,
+    matchesAny: logic.matchesAny, goalAmount: 100000,
+    board: { ...config.board, dailyProfitMap: {}, profitRowMap: { ...config.board.profitRowMap, "KEE-HL": ["Travis/Keeps"] } },
   });
   sb.fillActuals(m, sources);
   const blue = m.groups[1].rows, purple = m.groups[2].rows[0];
@@ -346,4 +347,18 @@ test("trends: accounts without Meta data fall back to the Monday snapshots (flat
   assert.equal(s.w7.source, "Monday");
   assert.equal(s.w7.spendChange, 0);
   assert.ok(s.w7.cpaChange < 0 || s.w7.cpaChange > 0 || s.w7.cpaChange === 0);
+});
+
+test("KEE profit rows come from this month's daily revenue - spend in the P&L trackers", () => {
+  const data = {
+    currentMonth: "2026-12",
+    dailyRevenue: { columns: [{ buyerId: "joe", account: "Keeps" }, { buyerId: "travis", account: "Keeps" }, { buyerId: "rory", account: "Keeps - Ed" }],
+      rows: [{ date: "2026-11-30", revenue: [0, 3000, 12540] }, { date: "2026-12-01", revenue: [100, 500, 7000] }] },
+    dailySpend: { columns: [{ buyerId: "joe", account: "Keeps" }, { buyerId: "travis", account: "Keeps" }, { buyerId: "rory", account: "Keeps - Ed" }],
+      rows: [{ date: "2026-11-30", spend: [0, 2000, 5000] }, { date: "2026-12-01", spend: [40, 200, 3000] }] },
+  };
+  const src = sb.buildSources({ cpaRows: [], mondayAll: [], matchesAny: logic.matchesAny, board: config.board, goalAmount: 100000, data });
+  assert.strictEqual(src.profitByLabel["kee-hl"], 360);   // (100-40) + (500-200), December only
+  assert.strictEqual(src.profitByLabel["kee-ed"], 4000);
+  assert.ok(src.profitForce.has("kee-ed"));
 });
