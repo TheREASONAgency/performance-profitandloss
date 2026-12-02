@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:02:58.804Z",
+  "generatedAt": "2026-12-02T17:21:01.077Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -421,14 +421,14 @@
         "buyer": "Travis",
         "platform": "Meta",
         "monthlyTarget": 50000,
-        "profit": 0,
+        "profit": 596,
         "live": true,
         "lastEntry": "2026-12-01",
         "daysElapsed": 2,
         "dailyTarget": 1666.6666666666667,
         "expectedToDate": 3333.3333333333335,
-        "delta": -3333.3333333333335,
-        "pacingPct": 0,
+        "delta": -2737.3333333333335,
+        "pacingPct": 17.88,
         "status": "off_track"
       },
       {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-02T16:01:36Z",
+    "dataUpdated": "2026-12-02T17:16:23Z",
     "monthLabel": "December 2026",
     "daysElapsed": 2,
     "daysBasis": 30,
@@ -547,12 +547,12 @@
       "label": "Q4 2026",
       "headlineTarget": 760000,
       "progressTarget": 240000,
-      "qtdPl": 67803,
+      "qtdPl": 68399,
       "daysElapsed": 63,
       "daysInQuarter": 92,
       "proratedTarget": 164347.8260869565,
-      "progressPct": 28.25125,
-      "pacingPct": 41.255793650793656,
+      "progressPct": 28.499583333333334,
+      "pacingPct": 41.618439153439155,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
@@ -710,7 +710,7 @@
             "row": 13,
             "cells": [
               "$40,000",
-              "$0",
+              "$596",
               "$240",
               "$251.12"
             ],
@@ -724,6 +724,10 @@
             },
             "filled": [
               {
+                "col": 1,
+                "source": "P&L tracker"
+              },
+              {
                 "col": 3,
                 "source": "Monday L7D CPA (display)",
                 "value": 251.12
@@ -736,7 +740,7 @@
             "row": 15,
             "cells": [
               "$40,000",
-              "",
+              "$0",
               "$240",
               "$213.86"
             ],
@@ -749,6 +753,10 @@
               "count": null
             },
             "filled": [
+              {
+                "col": 1,
+                "source": "P&L tracker"
+              },
               {
                 "col": 3,
                 "source": "Monday L7D CPA (display)",
@@ -788,7 +796,7 @@
               "$400",
               "$1,515.77",
               "$20,000",
-              "$19,895.71"
+              "$14,062.85"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -807,7 +815,7 @@
               {
                 "col": 3,
                 "source": "Monday (Remaining Spend)",
-                "value": 19895.71
+                "value": 14062.85
               }
             ]
           },
@@ -819,7 +827,7 @@
               "$300",
               "$924.25",
               "$22,000",
-              "$21,953.18"
+              "$6,047.97"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -838,7 +846,7 @@
               {
                 "col": 3,
                 "source": "Monday (Remaining Spend)",
-                "value": 21953.18
+                "value": 6047.97
               }
             ]
           },
@@ -850,7 +858,7 @@
               "$325",
               "$967.08",
               "$20,000",
-              "$19,236.81"
+              "$3,316.56"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -869,7 +877,7 @@
               {
                 "col": 3,
                 "source": "Monday (Remaining Spend)",
-                "value": 19236.81
+                "value": 3316.56
               }
             ]
           },
@@ -881,7 +889,7 @@
               "$320",
               "$496.99",
               "$20,000",
-              "$19,376.30"
+              "$11,197.21"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -900,7 +908,7 @@
               {
                 "col": 3,
                 "source": "Monday (Remaining Spend)",
-                "value": 19376.3
+                "value": 11197.21
               }
             ]
           },
@@ -926,7 +934,7 @@
               "$65",
               "$576.64",
               "$20,000",
-              "$19,921.25"
+              "$19,094.37"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -945,7 +953,7 @@
               {
                 "col": 3,
                 "source": "Monday (Remaining Spend)",
-                "value": 19921.25
+                "value": 19094.37
               }
             ]
           },
