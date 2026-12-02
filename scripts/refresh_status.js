@@ -217,9 +217,27 @@ async function run() {
     try {
       sheetBoard.dropHidden(model, await sheets.getHiddenRows(process.env[config.board.serviceAccountEnv], config.board.sheetId, config.board.range));
     } catch (e) { console.warn("Hidden rows not read (showing every row):", e.message); }
+    // Profit read straight from a cell in a buyer's current-month P&L tab (e.g. Rory's "December | 2026"!D39).
+    const cellProfit = {};
+    const tabName = (() => {
+      const d = new Date();
+      const mon = d.toLocaleString("en-US", { month: "long", timeZone: "America/Chicago" });
+      const yr = d.toLocaleString("en-US", { year: "numeric", timeZone: "America/Chicago" });
+      return `${mon} | ${yr}`;
+    })();
+    for (const [label, c] of Object.entries(config.board.profitCells || {})) {
+      try {
+        const tab = c.tab.replace("{tab}", tabName).replace(/'/g, "''");
+        const v = await sheets.getValues(process.env[config.board.serviceAccountEnv], c.sheetId, `'${tab}'!${c.cell}`);
+        const raw = v && v[0] && v[0][0];
+        const n = Number(String(raw == null ? "" : raw).replace(/[$,\s]/g, "").replace(/^\((.*)\)$/, "-$1"));
+        if (raw != null && String(raw).trim() !== "" && Number.isFinite(n)) { cellProfit[label] = n; console.log(`Profit ${label} = ${n} (from '${tab}'!${c.cell})`); }
+        else console.warn(`Profit ${label}: '${tab}'!${c.cell} is empty`);
+      } catch (e) { console.warn(`Profit ${label} not read: ${e.message}`); }
+    }
     sheetBoard.fillActuals(model, sheetBoard.buildSources({
       cpaRows: out.cpa.rows, mondayAll, matchesAny: logic.matchesAny,
-      board: config.board, goalAmount: config.managed.goal.amount, data,
+      board: config.board, goalAmount: config.managed.goal.amount, data, cellProfit,
     }));
     // Monday is the second data source for the sheet: write its MTD Spend into blank/$0
     // PV "Total Spend" cells. Never overwrites a real value; a write failure is only a warning.
