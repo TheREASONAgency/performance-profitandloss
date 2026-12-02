@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:12:30.524Z",
+  "generatedAt": "2026-12-02T15:36:49.177Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-02T15:12:11Z",
+    "dataUpdated": "2026-12-02T15:36:30Z",
     "monthLabel": "December 2026",
     "daysElapsed": 2,
     "daysBasis": 30,
@@ -581,7 +581,7 @@
       "label": "Quarterly Goal",
       "row": 2,
       "revenue": "$583,000",
-      "actual": "$271,236",
+      "actual": "$172,769",
       "toggle": {
         "cell": "E2",
         "state": "off"
@@ -992,6 +992,121 @@
       {
         "section": "Acquisition",
         "tone": "green",
+        "firstColLabel": "Monthly",
+        "headers": [
+          "Revenue",
+          "PV Lites Closed",
+          "DEALS CLOSED",
+          "Outreach",
+          "Booked Calls"
+        ],
+        "toggleCol": 6,
+        "toggleHeader": "Proposals Out",
+        "extraHeader": "",
+        "headerRow": 33,
+        "rows": [
+          {
+            "label": "Actual",
+            "total": false,
+            "row": 34,
+            "cells": [
+              "$5,000",
+              "0",
+              "1",
+              "230",
+              "48"
+            ],
+            "raw": "8",
+            "extra": "",
+            "toggle": {
+              "cell": "G34",
+              "state": null,
+              "countCell": "H34",
+              "count": null
+            }
+          },
+          {
+            "label": "Target",
+            "total": false,
+            "row": 35,
+            "cells": [
+              "$37,500",
+              "2",
+              "4",
+              "200",
+              "10"
+            ],
+            "raw": "",
+            "extra": "",
+            "toggle": null
+          }
+        ],
+        "color": "#f3f3f3",
+        "kind": "other",
+        "spendCol": -1,
+        "remainCol": -1,
+        "startCol": -1,
+        "actualCol": -1,
+        "cpaCol": -1
+      },
+      {
+        "section": "Acquisition",
+        "tone": "green",
+        "firstColLabel": "Quarterly",
+        "headers": [
+          "Revenue",
+          "PV Lites Closed",
+          "DEALS CLOSED",
+          "Outreach",
+          "Booked Calls"
+        ],
+        "toggleCol": 6,
+        "toggleHeader": "",
+        "extraHeader": "",
+        "headerRow": 38,
+        "rows": [
+          {
+            "label": "Actual",
+            "total": false,
+            "row": 39,
+            "cells": [
+              "$27,000",
+              "2",
+              "3",
+              "230",
+              "48"
+            ],
+            "raw": "",
+            "extra": "",
+            "toggle": null
+          },
+          {
+            "label": "Target",
+            "total": false,
+            "row": 40,
+            "cells": [
+              "$122,500",
+              "3",
+              "10",
+              "500",
+              "20"
+            ],
+            "raw": "",
+            "extra": "",
+            "toggle": null
+          }
+        ],
+        "color": "#f3f3f3",
+        "kind": "other",
+        "spendCol": -1,
+        "remainCol": -1,
+        "startCol": -1,
+        "actualCol": -1,
+        "cpaCol": -1
+      },
+      {
+        "section": "Acquisition",
+        "tone": "green",
         "firstColLabel": "December",
         "headers": [
           "Target",
@@ -1336,7 +1451,7 @@
           "label": "Quarterly Goal",
           "row": 2,
           "revenue": "$583,000",
-          "actual": "$271,236",
+          "actual": "$172,769",
           "toggle": {
             "cell": "E2",
             "state": "off"
@@ -1346,8 +1461,8 @@
           "kind": "monthly",
           "label": "Monthly Goal",
           "row": 3,
-          "revenue": "$179,500",
-          "actual": "$135,539",
+          "revenue": "$192,000",
+          "actual": "$37,230",
           "toggle": {
             "cell": "E3",
             "state": "off"
