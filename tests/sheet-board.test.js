@@ -359,6 +359,9 @@ test("KEE profit rows come from this month's daily revenue - spend in the P&L tr
   };
   const src = sb.buildSources({ cpaRows: [], mondayAll: [], matchesAny: logic.matchesAny, board: config.board, goalAmount: 100000, data });
   assert.strictEqual(src.profitByLabel["kee-hl"], 360);   // (100-40) + (500-200), December only
-  assert.strictEqual(src.profitByLabel["kee-ed"], 4000);
-  assert.ok(src.profitForce.has("kee-ed"));
+  assert.ok(src.profitForce.has("kee-hl"));
+  // a cell read straight from a tab (KEE-ED -> Rory's current-month D39) wins and is forced
+  const src2 = sb.buildSources({ cpaRows: [], mondayAll: [], matchesAny: logic.matchesAny, board: config.board, goalAmount: 100000, data, cellProfit: { "KEE-ED": 1730 } });
+  assert.strictEqual(src2.profitByLabel["kee-ed"], 1730);
+  assert.ok(src2.profitForce.has("kee-ed"));
 });
