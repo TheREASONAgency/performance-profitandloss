@@ -77,6 +77,8 @@ async function fetchMondayItems() {
     const mon = new Date().toLocaleString("en-US", { month: "long", timeZone: "America/Chicago" });
     const monRe = new RegExp("^(" + mon + "|" + mon.slice(0, 3) + ")\\.?\\s+mtd\\s+spend", "i");
     const hit = cols.find((c) => monRe.test(c.title)) || cols.find((c) => /^current\s+mtd\s+spend/i.test(c.title));
+    const curHit = cols.find((c) => /^current\s+mtd\s+spend/i.test(c.title)); // PVs always use this column
+    if (curHit) config.monday.columns.currentSpend = curHit.id;
     if (hit) { config.monday.columns.adSpend = hit.id; console.log(`Monday spend column: "${hit.title}" (${hit.id})`); }
     else console.warn(`Monday: no "Current MTD Spend" column found, using ${config.monday.columns.adSpend}`);
   } catch (e) { console.warn("Monday column lookup failed: " + e.message); }
