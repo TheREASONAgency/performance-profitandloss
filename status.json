@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:07:59.615Z",
+  "generatedAt": "2026-12-04T16:09:20.868Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -781,7 +781,7 @@
           "Target CPA",
           "CPA",
           "Starting Spend",
-          "Remaining Spend"
+          "Total Spend"
         ],
         "toggleCol": 5,
         "toggleHeader": "",
@@ -796,7 +796,7 @@
               "$400",
               "$645",
               "$20,000",
-              "$19,895.71"
+              "$104.29"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -814,8 +814,8 @@
               },
               {
                 "col": 3,
-                "source": "Monday (Remaining Spend)",
-                "value": 19895.71
+                "source": "Monday (MTD Spend)",
+                "value": 104.29
               }
             ]
           },
@@ -827,7 +827,7 @@
               "$300",
               "$924.25",
               "$22,000",
-              "$21,953.18"
+              "$46.82"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -845,8 +845,8 @@
               },
               {
                 "col": 3,
-                "source": "Monday (Remaining Spend)",
-                "value": 21953.18
+                "source": "Monday (MTD Spend)",
+                "value": 46.82
               }
             ]
           },
@@ -858,7 +858,7 @@
               "$325",
               "$967.08",
               "$20,000",
-              "$19,236.81"
+              "$763.19"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -876,8 +876,8 @@
               },
               {
                 "col": 3,
-                "source": "Monday (Remaining Spend)",
-                "value": 19236.81
+                "source": "Monday (MTD Spend)",
+                "value": 763.19
               }
             ]
           },
@@ -889,7 +889,7 @@
               "$320",
               "$496.99",
               "$20,000",
-              "$19,376.30"
+              "$623.70"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -907,8 +907,8 @@
               },
               {
                 "col": 3,
-                "source": "Monday (Remaining Spend)",
-                "value": 19376.3
+                "source": "Monday (MTD Spend)",
+                "value": 623.7
               }
             ]
           },
@@ -920,7 +920,7 @@
               "$200",
               "$325",
               "",
-              "$99,936.27"
+              "$63.73"
             ],
             "raw": "",
             "extra": "",
@@ -933,8 +933,8 @@
               },
               {
                 "col": 3,
-                "source": "Monday (Remaining Spend)",
-                "value": 99936.27
+                "source": "Monday (MTD Spend)",
+                "value": 63.73
               }
             ]
           },
@@ -946,7 +946,7 @@
               "$65",
               "$576.64",
               "$20,000",
-              "$19,921.25"
+              "$78.75"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -964,8 +964,8 @@
               },
               {
                 "col": 3,
-                "source": "Monday (Remaining Spend)",
-                "value": 19921.25
+                "source": "Monday (MTD Spend)",
+                "value": 78.75
               }
             ]
           },
@@ -991,8 +991,8 @@
         ],
         "color": "#cccccc",
         "kind": "pv",
-        "spendCol": -1,
-        "remainCol": 3,
+        "spendCol": 3,
+        "remainCol": -1,
         "startCol": 2,
         "actualCol": -1,
         "cpaCol": 1
