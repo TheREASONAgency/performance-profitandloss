@@ -1415,62 +1415,6 @@ function buyerPanel(d, b) {
   document.addEventListener("click", closeTgMenu);
   document.addEventListener("keydown", e => { if (e.key === "Escape") closeTgMenu(); });
 
-  /* Ctrl+Shift+R (Cmd+Shift+R on Mac): run the full data refresh, then reload when it finishes. */
-  let refreshing = false;
-  function refreshToast(msg, ms) {
-    let t = document.getElementById("rf-toast");
-    if (!t) {
-      t = document.createElement("div"); t.id = "rf-toast";
-      t.style.cssText = "position:fixed;right:16px;bottom:16px;z-index:9999;background:#222;color:#fff;padding:10px 14px;border-radius:8px;font:13px system-ui,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.3)";
-      document.body.appendChild(t);
-    }
-    t.textContent = msg;
-    clearTimeout(t._h);
-    if (ms) t._h = setTimeout(() => t.remove(), ms);
-  }
-  async function runDataRefresh() {
-    if (refreshing) return;
-    if (!passcode) {
-      passcode = window.prompt("Team passcode to refresh data:");
-      if (!passcode) return;
-    }
-    refreshing = true;
-    try {
-      const r = await fetch("/api/refresh", { method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ passcode }) });
-      const j = await r.json().catch(() => ({}));
-      if (!r.ok) {
-        if (r.status === 401) { passcode = null; try { sessionStorage.removeItem("st-pass"); } catch (_) {} }
-        throw new Error(j.error || "HTTP " + r.status);
-      }
-      try { sessionStorage.setItem("st-pass", passcode); } catch (_) {}
-      const since = new Date(j.startedAt).getTime() - 5000;
-      const began = Date.now();
-      refreshToast("Refreshing data… this takes about 3 minutes. The page reloads when done.");
-      const poll = async () => {
-        try {
-          const p = await (await fetch("/api/refresh", { cache: "no-store" })).json();
-          const st = p.status, pc = p.pacing;
-          const statusDone = st && new Date(st.createdAt).getTime() >= since && st.status === "completed";
-          const pacingDone = pc && new Date(pc.createdAt).getTime() >= since && pc.status === "completed";
-          if (pacingDone && pc.conclusion !== "success") { refreshToast("Refresh failed — check the Actions tab.", 8000); refreshing = false; return; }
-          if (statusDone || (pacingDone && Date.now() - began > 6 * 60 * 1000)) { location.reload(); return; }
-        } catch (_) { /* keep polling */ }
-        if (Date.now() - began > 12 * 60 * 1000) { refreshToast("Still running — reload in a minute or two.", 8000); refreshing = false; return; }
-        setTimeout(poll, 15000);
-      };
-      setTimeout(poll, 20000);
-    } catch (e) {
-      refreshing = false;
-      refreshToast("Could not start refresh: " + e.message, 8000);
-    }
-  }
-  document.addEventListener("keydown", e => {
-    if ((e.ctrlKey || e.metaKey) && e.shiftKey && !e.altKey && (e.key === "R" || e.key === "r")) {
-      e.preventDefault();
-      runDataRefresh();
-    }
-  });
 
   function paintBoard(d) {
     body.innerHTML = "";
