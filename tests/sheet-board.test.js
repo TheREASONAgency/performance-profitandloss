@@ -183,7 +183,7 @@ test("two active Monday items for one label: the one with an L7D CPA wins", () =
       { name: "OOO ($100)", cpaL7d: null, adSpend: 512.22 },
       { name: "OOO ($60)", cpaL7d: 130.93, adSpend: 6910.18 },
     ] });
-  assert.deepStrictEqual(src.mondayByLabel.ooo, { cpa: 130.93, spend: 6910.18, currentSpend: undefined, rank: 0 });
+  assert.deepStrictEqual(src.mondayByLabel.ooo, { cpa: 130.93, spend: 6910.18, currentSpend: undefined, pvTotal: undefined, rank: 0 });
 });
 
 test("mondayWrites writes a blank CPA Offers CPA (KEE-HL) from Monday L7D", () => {
@@ -222,8 +222,8 @@ test("Monday label match: a new item with data beats an older empty one in a bet
       { name: "XYZ (closed)", cpaL7d: 5, adSpend: 5, closed: true },
       { name: "XYZ (open, empty)", cpaL7d: null, adSpend: null },
     ] });
-  assert.deepStrictEqual(src.mondayByLabel.lfa, { cpa: 287.75, spend: 22306.8, currentSpend: undefined, rank: 1 });
-  assert.deepStrictEqual(src.mondayByLabel.uac, { cpa: 23.4, spend: 34763.52, currentSpend: undefined, rank: 1 });
+  assert.deepStrictEqual(src.mondayByLabel.lfa, { cpa: 287.75, spend: 22306.8, currentSpend: undefined, pvTotal: undefined, rank: 1 });
+  assert.deepStrictEqual(src.mondayByLabel.uac, { cpa: 23.4, spend: 34763.52, currentSpend: undefined, pvTotal: undefined, rank: 1 });
   assert.strictEqual(src.mondayByLabel.xyz.rank, 0);   // open item beats the closed one even if empty
 });
 

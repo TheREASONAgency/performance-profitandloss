@@ -79,6 +79,9 @@ async function fetchMondayItems() {
     const hit = cols.find((c) => monRe.test(c.title)) || cols.find((c) => /^current\s+mtd\s+spend/i.test(c.title));
     const curHit = cols.find((c) => /^current\s+mtd\s+spend/i.test(c.title)); // PVs always use this column
     if (curHit) config.monday.columns.currentSpend = curHit.id;
+    // PV sheet column "Total ... PV Spend" mirrors Monday's "Total Q3 PV Spend" column.
+    const pvHit = cols.find((c) => /^total\b.*\bpv\s+spend/i.test(c.title));
+    if (pvHit) { config.monday.columns.pvTotal = pvHit.id; console.log(`Monday PV total column: "${pvHit.title}" (${pvHit.id})`); }
     if (hit) { config.monday.columns.adSpend = hit.id; console.log(`Monday spend column: "${hit.title}" (${hit.id})`); }
     else console.warn(`Monday: no "Current MTD Spend" column found, using ${config.monday.columns.adSpend}`);
   } catch (e) { console.warn("Monday column lookup failed: " + e.message); }
