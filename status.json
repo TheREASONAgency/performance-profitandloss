@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:24:52.511Z",
+  "generatedAt": "2026-12-04T21:46:35.689Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -922,13 +922,13 @@
               "$25,000",
               "$2,012.82"
             ],
-            "raw": "On Hold",
-            "extra": "",
+            "raw": "On Track",
+            "extra": "1",
             "toggle": {
               "cell": "F26",
-              "state": "hold",
+              "state": "on",
               "countCell": "G26",
-              "count": null
+              "count": 1
             },
             "filled": [
               {
