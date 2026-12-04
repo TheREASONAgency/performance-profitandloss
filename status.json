@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:20:57.738Z",
+  "generatedAt": "2026-12-04T16:24:52.511Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-04T16:20:43Z",
+    "dataUpdated": "2026-12-04T16:24:27Z",
     "monthLabel": "December 2026",
     "daysElapsed": 4,
     "daysBasis": 30,
@@ -817,12 +817,12 @@
         "toggleCol": 5,
         "toggleHeader": "",
         "extraHeader": "",
-        "headerRow": 20,
+        "headerRow": 22,
         "rows": [
           {
             "label": "GAL",
             "total": false,
-            "row": 21,
+            "row": 23,
             "cells": [
               "$400",
               "$645",
@@ -832,9 +832,9 @@
             "raw": "On Track",
             "extra": "1",
             "toggle": {
-              "cell": "F21",
+              "cell": "F23",
               "state": "on",
-              "countCell": "G21",
+              "countCell": "G23",
               "count": 1
             },
             "filled": [
@@ -853,7 +853,7 @@
           {
             "label": "WIN",
             "total": false,
-            "row": 22,
+            "row": 24,
             "cells": [
               "$325",
               "$967.08",
@@ -863,9 +863,9 @@
             "raw": "On Track",
             "extra": "1",
             "toggle": {
-              "cell": "F22",
+              "cell": "F24",
               "state": "on",
-              "countCell": "G22",
+              "countCell": "G24",
               "count": 1
             },
             "filled": [
@@ -884,7 +884,7 @@
           {
             "label": "HUM",
             "total": false,
-            "row": 23,
+            "row": 25,
             "cells": [
               "$320",
               "$496.99",
@@ -894,9 +894,9 @@
             "raw": "On Track",
             "extra": "1",
             "toggle": {
-              "cell": "F23",
+              "cell": "F25",
               "state": "on",
-              "countCell": "G23",
+              "countCell": "G25",
               "count": 1
             },
             "filled": [
@@ -915,7 +915,7 @@
           {
             "label": "EDEN",
             "total": false,
-            "row": 24,
+            "row": 26,
             "cells": [
               "$200",
               "$325",
@@ -925,9 +925,9 @@
             "raw": "On Hold",
             "extra": "",
             "toggle": {
-              "cell": "F24",
+              "cell": "F26",
               "state": "hold",
-              "countCell": "G24",
+              "countCell": "G26",
               "count": null
             },
             "filled": [
@@ -946,7 +946,7 @@
           {
             "label": "REV",
             "total": false,
-            "row": 25,
+            "row": 27,
             "cells": [
               "$65",
               "$576.64",
@@ -956,9 +956,9 @@
             "raw": "On Track",
             "extra": "1",
             "toggle": {
-              "cell": "F25",
+              "cell": "F27",
               "state": "on",
-              "countCell": "G25",
+              "countCell": "G27",
               "count": 1
             },
             "filled": [
@@ -977,7 +977,7 @@
           {
             "label": "SHED",
             "total": false,
-            "row": 26,
+            "row": 28,
             "cells": [
               "TBD",
               "N/A",
@@ -987,9 +987,9 @@
             "raw": "Off Track",
             "extra": "1",
             "toggle": {
-              "cell": "F26",
+              "cell": "F28",
               "state": "off",
-              "countCell": "G26",
+              "countCell": "G28",
               "count": 1
             }
           }
@@ -1016,12 +1016,12 @@
         "toggleCol": 6,
         "toggleHeader": "Proposals Out",
         "extraHeader": "",
-        "headerRow": 32,
+        "headerRow": 34,
         "rows": [
           {
             "label": "Actual",
             "total": false,
-            "row": 33,
+            "row": 35,
             "cells": [
               "$0",
               "0",
@@ -1032,16 +1032,16 @@
             "raw": "8",
             "extra": "",
             "toggle": {
-              "cell": "G33",
+              "cell": "G35",
               "state": null,
-              "countCell": "H33",
+              "countCell": "H35",
               "count": null
             }
           },
           {
             "label": "Target",
             "total": false,
-            "row": 34,
+            "row": 36,
             "cells": [
               "$37,500",
               "2",
@@ -1076,14 +1076,14 @@
         "toggleCol": 6,
         "toggleHeader": "",
         "extraHeader": "",
-        "headerRow": 37,
+        "headerRow": 39,
         "rows": [
           {
             "label": "Actual",
             "total": false,
-            "row": 38,
+            "row": 40,
             "cells": [
-              "$27,000",
+              "$32,000",
               "2",
               "3",
               "230",
@@ -1096,7 +1096,7 @@
           {
             "label": "Target",
             "total": false,
-            "row": 39,
+            "row": 41,
             "cells": [
               "$122,500",
               "3",
@@ -1131,12 +1131,12 @@
         "toggleCol": 6,
         "toggleHeader": "",
         "extraHeader": "Proposals Out",
-        "headerRow": 42,
+        "headerRow": 44,
         "rows": [
           {
             "label": "HG Retainer",
             "total": false,
-            "row": 43,
+            "row": 45,
             "cells": [
               "4",
               "0",
@@ -1147,16 +1147,16 @@
             "raw": "Off Track",
             "extra": "6",
             "toggle": {
-              "cell": "G43",
+              "cell": "G45",
               "state": "off",
-              "countCell": "H43",
+              "countCell": "H45",
               "count": 6
             }
           },
           {
             "label": "Hybrid Partnership",
             "total": false,
-            "row": 44,
+            "row": 46,
             "cells": [
               "1",
               "0",
@@ -1167,16 +1167,16 @@
             "raw": "Off Track",
             "extra": "0",
             "toggle": {
-              "cell": "G44",
+              "cell": "G46",
               "state": "off",
-              "countCell": "H44",
+              "countCell": "H46",
               "count": 0
             }
           },
           {
             "label": "Ascension",
             "total": false,
-            "row": 45,
+            "row": 47,
             "cells": [
               "1",
               "0",
@@ -1187,16 +1187,16 @@
             "raw": "On Track",
             "extra": "1",
             "toggle": {
-              "cell": "G45",
+              "cell": "G47",
               "state": "on",
-              "countCell": "H45",
+              "countCell": "H47",
               "count": 1
             }
           },
           {
             "label": "PV Lite",
             "total": false,
-            "row": 46,
+            "row": 48,
             "cells": [
               "1",
               "0",
@@ -1207,16 +1207,16 @@
             "raw": "Off Track",
             "extra": "1",
             "toggle": {
-              "cell": "G46",
+              "cell": "G48",
               "state": "off",
-              "countCell": "H46",
+              "countCell": "H48",
               "count": 1
             }
           },
           {
             "label": "Total:",
             "total": true,
-            "row": 47,
+            "row": 49,
             "cells": [
               "6",
               "0",
@@ -1227,9 +1227,9 @@
             "raw": "Off Track",
             "extra": "8",
             "toggle": {
-              "cell": "G47",
+              "cell": "G49",
               "state": "off",
-              "countCell": "H47",
+              "countCell": "H49",
               "count": 8
             }
           }
@@ -1256,12 +1256,12 @@
         "toggleCol": 6,
         "toggleHeader": "",
         "extraHeader": "Proposals Out",
-        "headerRow": 49,
+        "headerRow": 51,
         "rows": [
           {
             "label": "HG Retainer",
             "total": false,
-            "row": 50,
+            "row": 52,
             "cells": [
               "4",
               "0",
@@ -1272,16 +1272,16 @@
             "raw": "Off Track",
             "extra": "6",
             "toggle": {
-              "cell": "G50",
+              "cell": "G52",
               "state": "off",
-              "countCell": "H50",
+              "countCell": "H52",
               "count": 6
             }
           },
           {
             "label": "Hybrid Partnership",
             "total": false,
-            "row": 51,
+            "row": 53,
             "cells": [
               "1",
               "0",
@@ -1292,16 +1292,16 @@
             "raw": "Off Track",
             "extra": "0",
             "toggle": {
-              "cell": "G51",
+              "cell": "G53",
               "state": "off",
-              "countCell": "H51",
+              "countCell": "H53",
               "count": 0
             }
           },
           {
             "label": "Ascension",
             "total": false,
-            "row": 52,
+            "row": 54,
             "cells": [
               "1",
               "1",
@@ -1312,16 +1312,16 @@
             "raw": "On Track",
             "extra": "1",
             "toggle": {
-              "cell": "G52",
+              "cell": "G54",
               "state": "on",
-              "countCell": "H52",
+              "countCell": "H54",
               "count": 1
             }
           },
           {
             "label": "PV Lite",
             "total": false,
-            "row": 53,
+            "row": 55,
             "cells": [
               "1",
               "0",
@@ -1332,16 +1332,16 @@
             "raw": "Off Track",
             "extra": "1",
             "toggle": {
-              "cell": "G53",
+              "cell": "G55",
               "state": "off",
-              "countCell": "H53",
+              "countCell": "H55",
               "count": 1
             }
           },
           {
             "label": "Total:",
             "total": true,
-            "row": 54,
+            "row": 56,
             "cells": [
               "6",
               "1",
@@ -1352,9 +1352,9 @@
             "raw": "Off Track",
             "extra": "8",
             "toggle": {
-              "cell": "G54",
+              "cell": "G56",
               "state": "off",
-              "countCell": "H54",
+              "countCell": "H56",
               "count": 8
             }
           }
@@ -1381,12 +1381,12 @@
         "toggleCol": 6,
         "toggleHeader": "",
         "extraHeader": "",
-        "headerRow": 56,
+        "headerRow": 58,
         "rows": [
           {
             "label": "HG Retainer",
             "total": false,
-            "row": 57,
+            "row": 59,
             "cells": [
               "0",
               "0",
@@ -1397,16 +1397,16 @@
             "raw": "Off Track",
             "extra": "",
             "toggle": {
-              "cell": "G57",
+              "cell": "G59",
               "state": "off",
-              "countCell": "H57",
+              "countCell": "H59",
               "count": null
             }
           },
           {
             "label": "Hybrid Partnership",
             "total": false,
-            "row": 58,
+            "row": 60,
             "cells": [
               "4",
               "0",
@@ -1417,16 +1417,16 @@
             "raw": "",
             "extra": "",
             "toggle": {
-              "cell": "G58",
+              "cell": "G60",
               "state": "off",
-              "countCell": "H58",
+              "countCell": "H60",
               "count": null
             }
           },
           {
             "label": "Ascension",
             "total": false,
-            "row": 59,
+            "row": 61,
             "cells": [
               "3",
               "2",
@@ -1437,16 +1437,16 @@
             "raw": "On Track",
             "extra": "",
             "toggle": {
-              "cell": "G59",
+              "cell": "G61",
               "state": "on",
-              "countCell": "H59",
+              "countCell": "H61",
               "count": null
             }
           },
           {
             "label": "PV Lite",
             "total": false,
-            "row": 60,
+            "row": 62,
             "cells": [
               "1",
               "2",
@@ -1457,16 +1457,16 @@
             "raw": "On Track",
             "extra": "",
             "toggle": {
-              "cell": "G60",
+              "cell": "G62",
               "state": "on",
-              "countCell": "H60",
+              "countCell": "H62",
               "count": null
             }
           },
           {
             "label": "Total:",
             "total": true,
-            "row": 61,
+            "row": 63,
             "cells": [
               "6",
               "4",
@@ -1477,9 +1477,9 @@
             "raw": "Off Track",
             "extra": "",
             "toggle": {
-              "cell": "G61",
+              "cell": "G63",
               "state": "off",
-              "countCell": "H61",
+              "countCell": "H63",
               "count": null
             }
           }
@@ -1526,7 +1526,7 @@
     "monthlyResults": [
       {
         "label": "Monthly : October",
-        "row": 63,
+        "row": 65,
         "target": "$154,500",
         "actual": "$135,697",
         "pct": "87.83%",
@@ -1534,7 +1534,7 @@
       },
       {
         "label": "Monthly : November",
-        "row": 64,
+        "row": 66,
         "target": "$179,500",
         "actual": "$135,539",
         "pct": "75.51%",
