@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T09:07:16Z",
+  "lastUpdated": "2026-12-04T15:19:31Z",
   "currentMonth": "2026-12",
   "monthLabel": "December 2026",
   "dayOfMonth": 4,
@@ -375,7 +375,7 @@
           0,
           0,
           0,
-          5130
+          16245
         ]
       },
       {
@@ -1610,7 +1610,7 @@
           0,
           0,
           0,
-          3598
+          13703
         ]
       },
       {
@@ -3014,7 +3014,7 @@
           "account": "Keeps - Ed",
           "type": "cpa",
           "purchases": 0,
-          "adSpend": 222549,
+          "adSpend": 232654,
           "cpa": null,
           "cpaTarget": null,
           "pl": null
