@@ -177,6 +177,16 @@ def find_blocks(grid: list[list[Any]]) -> list[dict]:
     return blocks
 
 
+def tab_month(title: str) -> tuple[int, int] | None:
+    """(year, month) from a tab named like 'December | 2026', else None."""
+    m = re.match(r"\s*([A-Za-z]+)\s*\|\s*(\d{4})\s*$", title or "")
+    if not m:
+        return None
+    names = {n.lower(): i for i, n in enumerate(calendar.month_name) if n}
+    mon = names.get(m.group(1).lower())
+    return (int(m.group(2)), mon) if mon else None
+
+
 def read_block_rows(grid: list[list[Any]], block: dict) -> list[dict]:
     """Read the dated rows of one block, stopping at the totals footer."""
     cols = block["columns"]
@@ -368,8 +378,16 @@ def collect(service, tracker: list[dict]) -> tuple[dict, dict, dict]:
 
                 key = (config["buyer_id"], config["account"])
 
+                tm = tab_month(tab_title)
                 for record in read_block_rows(grid, block):
                     date = record["date"]
+                    # A monthly tab copied forward can keep last month's dates
+                    # (e.g. 11/01 on the December tab): trust the tab name.
+                    if tm and (date.year, date.month) != tm:
+                        try:
+                            date = dt.date(tm[0], tm[1], date.day)
+                        except ValueError:
+                            continue
                     month = f"{date.year:04d}-{date.month:02d}"
 
                     revenue = record["revenue"] or 0.0
