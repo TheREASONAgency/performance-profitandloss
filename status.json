@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:17:15.404Z",
+  "generatedAt": "2026-12-04T16:18:51.048Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -794,21 +794,31 @@
                 "value": 213.86
               }
             ]
-          },
-          {
-            "label": "PVs",
-            "total": false,
-            "row": 20,
-            "cells": [
-              "Target CPA",
-              "CPA",
-              "Starting Spend",
-              "Total Spend"
-            ],
-            "raw": "",
-            "extra": "",
-            "toggle": null
-          },
+          }
+        ],
+        "color": "#cccccc",
+        "kind": "profit",
+        "spendCol": -1,
+        "remainCol": -1,
+        "startCol": -1,
+        "actualCol": 1,
+        "cpaCol": 3
+      },
+      {
+        "section": "Retention",
+        "tone": "purple",
+        "firstColLabel": "PVs",
+        "headers": [
+          "Target CPA",
+          "CPA",
+          "Starting Spend",
+          "Total Spend"
+        ],
+        "toggleCol": 5,
+        "toggleHeader": "",
+        "extraHeader": "",
+        "headerRow": 20,
+        "rows": [
           {
             "label": "GAL",
             "total": false,
@@ -817,7 +827,7 @@
               "$400",
               "$645",
               "$20,000",
-              "$645"
+              "$8,200"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -829,9 +839,14 @@
             },
             "filled": [
               {
-                "col": 3,
-                "source": "Monday L7D CPA (display)",
+                "col": 1,
+                "source": "Monday (L7D CPA)",
                 "value": 645
+              },
+              {
+                "col": 3,
+                "source": "Monday (MTD Spend)",
+                "value": 8200
               }
             ]
           },
@@ -841,9 +856,9 @@
             "row": 22,
             "cells": [
               "$325",
-              "$967",
+              "$967.08",
               "$20,000",
-              "$967.08"
+              "$21,507.67"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -855,9 +870,14 @@
             },
             "filled": [
               {
-                "col": 3,
-                "source": "Monday L7D CPA (display)",
+                "col": 1,
+                "source": "Monday (L7D CPA)",
                 "value": 967.08
+              },
+              {
+                "col": 3,
+                "source": "Monday (MTD Spend)",
+                "value": 21507.67
               }
             ]
           },
@@ -867,9 +887,9 @@
             "row": 23,
             "cells": [
               "$320",
-              "$497",
+              "$496.99",
               "$20,000",
-              "$496.99"
+              "$10,722.11"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -881,9 +901,14 @@
             },
             "filled": [
               {
-                "col": 3,
-                "source": "Monday L7D CPA (display)",
+                "col": 1,
+                "source": "Monday (L7D CPA)",
                 "value": 496.99
+              },
+              {
+                "col": 3,
+                "source": "Monday (MTD Spend)",
+                "value": 10722.11
               }
             ]
           },
@@ -895,7 +920,7 @@
               "$200",
               "$325",
               "$25,000",
-              "$325"
+              "$2,012.82"
             ],
             "raw": "On Hold",
             "extra": "",
@@ -907,9 +932,14 @@
             },
             "filled": [
               {
-                "col": 3,
-                "source": "Monday L7D CPA (display)",
+                "col": 1,
+                "source": "Monday (L7D CPA)",
                 "value": 325
+              },
+              {
+                "col": 3,
+                "source": "Monday (MTD Spend)",
+                "value": 2012.82
               }
             ]
           },
@@ -919,9 +949,9 @@
             "row": 25,
             "cells": [
               "$65",
-              "$577",
+              "$576.64",
               "$20,000",
-              "$576.64"
+              "$1,654.70"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -933,9 +963,14 @@
             },
             "filled": [
               {
-                "col": 3,
-                "source": "Monday L7D CPA (display)",
+                "col": 1,
+                "source": "Monday (L7D CPA)",
                 "value": 576.64
+              },
+              {
+                "col": 3,
+                "source": "Monday (MTD Spend)",
+                "value": 1654.7
               }
             ]
           },
@@ -960,12 +995,12 @@
           }
         ],
         "color": "#cccccc",
-        "kind": "profit",
-        "spendCol": -1,
+        "kind": "pv",
+        "spendCol": 3,
         "remainCol": -1,
-        "startCol": -1,
-        "actualCol": 1,
-        "cpaCol": 3
+        "startCol": 2,
+        "actualCol": -1,
+        "cpaCol": 1
       },
       {
         "section": "Acquisition",
