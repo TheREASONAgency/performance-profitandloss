@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:15:52.443Z",
+  "generatedAt": "2026-12-04T16:17:15.404Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -894,12 +894,17 @@
             "cells": [
               "$200",
               "$325",
-              "",
+              "$25,000",
               "$325"
             ],
-            "raw": "",
+            "raw": "On Hold",
             "extra": "",
-            "toggle": null,
+            "toggle": {
+              "cell": "F24",
+              "state": "hold",
+              "countCell": "G24",
+              "count": null
+            },
             "filled": [
               {
                 "col": 3,
@@ -915,14 +920,14 @@
             "cells": [
               "$65",
               "$577",
-              "$25,000",
+              "$20,000",
               "$576.64"
             ],
-            "raw": "On Hold",
+            "raw": "On Track",
             "extra": "1",
             "toggle": {
               "cell": "F25",
-              "state": "hold",
+              "state": "on",
               "countCell": "G25",
               "count": 1
             },
