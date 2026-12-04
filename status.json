@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:07:32.425Z",
+  "generatedAt": "2026-12-04T15:19:48.453Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -59,7 +59,7 @@
         "status": "paused",
         "rawLabel": "N/A",
         "cpaTarget": 200,
-        "cpaToday": null,
+        "cpaToday": 209.17,
         "cpaL7d": 325,
         "cpaGap": 125,
         "adSpend": 63.73
@@ -185,9 +185,9 @@
         "status": "unknown",
         "rawLabel": "CPA Trending Down",
         "cpaTarget": 400,
-        "cpaToday": 116.69,
-        "cpaL7d": 1515.77,
-        "cpaGap": 1115.77,
+        "cpaToday": null,
+        "cpaL7d": 645,
+        "cpaGap": 245,
         "adSpend": 104.29
       },
       {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-04T09:07:16Z",
+    "dataUpdated": "2026-12-04T15:19:31Z",
     "monthLabel": "December 2026",
     "daysElapsed": 4,
     "daysBasis": 30,
@@ -740,7 +740,7 @@
             "row": 15,
             "cells": [
               "$40,000",
-              "$2,806.77",
+              "$3,816.77",
               "$240",
               "$213.86"
             ],
@@ -794,7 +794,7 @@
             "row": 21,
             "cells": [
               "$400",
-              "$1,515.77",
+              "$645",
               "$20,000",
               "$19,895.71"
             ],
@@ -810,7 +810,7 @@
               {
                 "col": 1,
                 "source": "Monday (L7D CPA)",
-                "value": 1515.77
+                "value": 645
               },
               {
                 "col": 3,
@@ -1498,7 +1498,7 @@
           "label": "Monthly Goal",
           "row": 3,
           "revenue": "$192,000",
-          "actual": "$37,230",
+          "actual": "$45,044",
           "toggle": {
             "cell": "E3",
             "state": "on"
