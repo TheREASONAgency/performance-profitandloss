@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:32:39.053Z",
+  "generatedAt": "2026-12-04T16:04:09.646Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -918,13 +918,25 @@
             "row": 25,
             "cells": [
               "$200",
-              "N/A",
+              "$325",
               "",
-              ""
+              "$99,936.27"
             ],
             "raw": "",
             "extra": "",
-            "toggle": null
+            "toggle": null,
+            "filled": [
+              {
+                "col": 1,
+                "source": "Monday (L7D CPA)",
+                "value": 325
+              },
+              {
+                "col": 3,
+                "source": "Monday (Remaining Spend)",
+                "value": 99936.27
+              }
+            ]
           },
           {
             "label": "REV",
@@ -967,11 +979,11 @@
               "",
               ""
             ],
-            "raw": "On Hold",
+            "raw": "Off Track",
             "extra": "1",
             "toggle": {
               "cell": "F27",
-              "state": "hold",
+              "state": "off",
               "countCell": "G27",
               "count": 1
             }
