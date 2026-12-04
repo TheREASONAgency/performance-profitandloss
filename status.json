@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:24:49.539Z",
+  "generatedAt": "2026-12-04T15:30:26.529Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -1006,9 +1006,9 @@
             "total": false,
             "row": 34,
             "cells": [
-              "$5,000",
+              "$0",
               "0",
-              "1",
+              "0",
               "230",
               "60"
             ],
