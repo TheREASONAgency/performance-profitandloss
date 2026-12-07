@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:07:34.882Z",
+  "generatedAt": "2026-12-07T14:47:48.265Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-07T09:07:20Z",
+    "dataUpdated": "2026-12-07T14:47:28Z",
     "monthLabel": "December 2026",
     "daysElapsed": 7,
     "daysBasis": 30,
@@ -581,7 +581,7 @@
       "label": "Quarterly Goal",
       "row": 2,
       "revenue": "$583,000",
-      "actual": "$316,280",
+      "actual": "$325,044",
       "toggle": {
         "cell": "E2",
         "state": "off"
@@ -771,7 +771,7 @@
             "row": 16,
             "cells": [
               "$40,000",
-              "$3,816.77",
+              "$5,616.47",
               "$240",
               "$213.86"
             ],
@@ -1504,7 +1504,7 @@
           "label": "Quarterly Goal",
           "row": 2,
           "revenue": "$583,000",
-          "actual": "$316,280",
+          "actual": "$325,044",
           "toggle": {
             "cell": "E2",
             "state": "off"
@@ -1515,7 +1515,7 @@
           "label": "Monthly Goal",
           "row": 3,
           "revenue": "$192,000",
-          "actual": "$45,044",
+          "actual": "$48,550",
           "toggle": {
             "cell": "E3",
             "state": "on"
@@ -1536,8 +1536,8 @@
         "label": "Monthly : November",
         "row": 66,
         "target": "$179,500",
-        "actual": "$135,539",
-        "pct": "75.51%",
+        "actual": "$140,797",
+        "pct": "78.44%",
         "status": "Off Track"
       }
     ]
