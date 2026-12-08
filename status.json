@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:47:48.265Z",
+  "generatedAt": "2026-12-08T03:18:59.547Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -23,6 +23,34 @@
     "ok": true,
     "rows": [
       {
+        "id": "12968522996",
+        "name": "EDE ($200)",
+        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12968522996",
+        "platform": "Meta",
+        "group": "Break/Fix HQ",
+        "status": "off_track",
+        "rawLabel": "Over",
+        "cpaTarget": 200,
+        "cpaToday": null,
+        "cpaL7d": 2171.91,
+        "cpaGap": 1971.9099999999999,
+        "adSpend": 63.73
+      },
+      {
+        "id": "12409786926",
+        "name": "GAL (<$400)",
+        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12409786926",
+        "platform": "Meta",
+        "group": "Break/Fix HQ",
+        "status": "off_track",
+        "rawLabel": "Over",
+        "cpaTarget": 400,
+        "cpaToday": null,
+        "cpaL7d": 2196.61,
+        "cpaGap": 1796.6100000000001,
+        "adSpend": 104.29
+      },
+      {
         "id": "13358920419",
         "name": "REV RH ($65)",
         "url": "https://reason-agency.monday.com/boards/9386705349/pulses/13358920419",
@@ -32,8 +60,8 @@
         "rawLabel": "Over",
         "cpaTarget": 65,
         "cpaToday": null,
-        "cpaL7d": 576.64,
-        "cpaGap": 511.64,
+        "cpaL7d": 387.04,
+        "cpaGap": 322.04,
         "adSpend": 78.75
       },
       {
@@ -49,20 +77,6 @@
         "cpaL7d": null,
         "cpaGap": null,
         "adSpend": null
-      },
-      {
-        "id": "12968522996",
-        "name": "EDE ($200)",
-        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12968522996",
-        "platform": "Meta",
-        "group": "Break/Fix HQ",
-        "status": "paused",
-        "rawLabel": "N/A",
-        "cpaTarget": 200,
-        "cpaToday": 209.17,
-        "cpaL7d": 325,
-        "cpaGap": 125,
-        "adSpend": 63.73
       },
       {
         "id": "12703976002",
@@ -130,8 +144,8 @@
         "rawLabel": "N/A",
         "cpaTarget": 325,
         "cpaToday": null,
-        "cpaL7d": 967.08,
-        "cpaGap": 642.08,
+        "cpaL7d": 956.05,
+        "cpaGap": 631.05,
         "adSpend": 763.19
       },
       {
@@ -177,20 +191,6 @@
         "adSpend": null
       },
       {
-        "id": "12409786926",
-        "name": "GAL (<$400)",
-        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12409786926",
-        "platform": "Meta",
-        "group": "Break/Fix HQ",
-        "status": "unknown",
-        "rawLabel": "CPA Trending Down",
-        "cpaTarget": 400,
-        "cpaToday": null,
-        "cpaL7d": 645,
-        "cpaGap": 245,
-        "adSpend": 104.29
-      },
-      {
         "id": "13276477296",
         "name": "GAL (<$400)",
         "url": "https://reason-agency.monday.com/boards/9386705349/pulses/13276477296",
@@ -227,9 +227,9 @@
         "status": "unknown",
         "rawLabel": "CPA Trending Down",
         "cpaTarget": 320,
-        "cpaToday": 413.46,
-        "cpaL7d": 496.99,
-        "cpaGap": 176.99,
+        "cpaToday": null,
+        "cpaL7d": 576.62,
+        "cpaGap": 256.62,
         "adSpend": 623.7
       },
       {
@@ -249,9 +249,9 @@
     ],
     "counts": {
       "on_track": 0,
-      "off_track": 1,
-      "paused": 10,
-      "unknown": 5
+      "off_track": 3,
+      "paused": 9,
+      "unknown": 4
     }
   },
   "managed": {
@@ -567,10 +567,10 @@
       ]
     },
     "accounts": {
-      "active": 8,
+      "active": 10,
       "onTrack": 4,
-      "offTrack": 4,
-      "paused": 18,
+      "offTrack": 6,
+      "paused": 17,
       "total": 32
     }
   },
@@ -643,7 +643,7 @@
               "$100,000",
               "$34,390",
               "$350 CPMQL",
-              "$246"
+              "#N/A"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -825,7 +825,7 @@
             "row": 23,
             "cells": [
               "$400",
-              "$645",
+              "$2,196.61",
               "$20,000",
               "$8,200"
             ],
@@ -841,7 +841,7 @@
               {
                 "col": 1,
                 "source": "Monday (L7D CPA)",
-                "value": 645
+                "value": 2196.61
               },
               {
                 "col": 3,
@@ -856,7 +856,7 @@
             "row": 24,
             "cells": [
               "$325",
-              "$967.08",
+              "$956.05",
               "$20,000",
               "$21,507.67"
             ],
@@ -872,7 +872,7 @@
               {
                 "col": 1,
                 "source": "Monday (L7D CPA)",
-                "value": 967.08
+                "value": 956.05
               },
               {
                 "col": 3,
@@ -887,7 +887,7 @@
             "row": 25,
             "cells": [
               "$320",
-              "$496.99",
+              "$576.62",
               "$20,000",
               "$10,722.11"
             ],
@@ -903,7 +903,7 @@
               {
                 "col": 1,
                 "source": "Monday (L7D CPA)",
-                "value": 496.99
+                "value": 576.62
               },
               {
                 "col": 3,
@@ -918,7 +918,7 @@
             "row": 26,
             "cells": [
               "$200",
-              "$325",
+              "$2,171.91",
               "$25,000",
               "$2,012.82"
             ],
@@ -934,7 +934,7 @@
               {
                 "col": 1,
                 "source": "Monday (L7D CPA)",
-                "value": 325
+                "value": 2171.91
               },
               {
                 "col": 3,
@@ -949,7 +949,7 @@
             "row": 27,
             "cells": [
               "$65",
-              "$576.64",
+              "$387.04",
               "$20,000",
               "$1,654.70"
             ],
@@ -965,7 +965,7 @@
               {
                 "col": 1,
                 "source": "Monday (L7D CPA)",
-                "value": 576.64
+                "value": 387.04
               },
               {
                 "col": 3,
