@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:59:24.658Z",
+  "generatedAt": "2026-12-09T15:03:09.588Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-09T14:59:06Z",
+    "dataUpdated": "2026-12-09T15:02:53Z",
     "monthLabel": "December 2026",
     "daysElapsed": 9,
     "daysBasis": 30,
@@ -1028,7 +1028,7 @@
             "total": false,
             "row": 35,
             "cells": [
-              "$75,001",
+              "$7,500",
               "0",
               "0",
               "230",
@@ -1166,7 +1166,7 @@
               "1",
               "1",
               "$7,500",
-              "$75,001",
+              "$7,500",
               "1"
             ],
             "raw": "Off Track",
@@ -1226,7 +1226,7 @@
               "6",
               "0",
               "$57,500",
-              "$75,001",
+              "$7,500",
               "4"
             ],
             "raw": "Off Track",
