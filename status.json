@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:21:49.506Z",
+  "generatedAt": "2026-12-09T14:39:18.121Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -421,14 +421,14 @@
         "buyer": "Travis",
         "platform": "Meta",
         "monthlyTarget": 50000,
-        "profit": 8175,
+        "profit": 7614,
         "live": true,
-        "lastEntry": "2026-12-06",
-        "daysElapsed": 8,
+        "lastEntry": "2026-12-08",
+        "daysElapsed": 9,
         "dailyTarget": 1666.6666666666667,
-        "expectedToDate": 13333.333333333334,
-        "delta": -5158.333333333334,
-        "pacingPct": 61.31249999999999,
+        "expectedToDate": 15000,
+        "delta": -7386,
+        "pacingPct": 50.760000000000005,
         "status": "off_track"
       },
       {
@@ -536,9 +536,9 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-08T09:07:16Z",
+    "dataUpdated": "2026-12-09T14:39:01Z",
     "monthLabel": "December 2026",
-    "daysElapsed": 8,
+    "daysElapsed": 9,
     "daysBasis": 30,
     "warnings": []
   },
@@ -547,12 +547,12 @@
       "label": "Q4 2026",
       "headlineTarget": 760000,
       "progressTarget": 240000,
-      "qtdPl": 75978,
-      "daysElapsed": 69,
+      "qtdPl": 75417,
+      "daysElapsed": 70,
       "daysInQuarter": 92,
-      "proratedTarget": 180000,
-      "progressPct": 31.6575,
-      "pacingPct": 42.21,
+      "proratedTarget": 182608.69565217392,
+      "progressPct": 31.423750000000002,
+      "pacingPct": 41.29978571428571,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
@@ -581,7 +581,7 @@
       "label": "Quarterly Goal",
       "row": 2,
       "revenue": "$583,000",
-      "actual": "$332,544",
+      "actual": "$341,350",
       "toggle": {
         "cell": "E2",
         "state": "off"
@@ -610,7 +610,7 @@
             "row": 6,
             "cells": [
               "$100,000",
-              "$1,141.89",
+              "$11,883.66",
               "$65",
               "$68.95"
             ],
@@ -631,7 +631,7 @@
               {
                 "col": 1,
                 "source": "Monday (MTD Spend)",
-                "value": 1141.89
+                "value": 11883.66
               }
             ]
           },
@@ -686,7 +686,7 @@
             "row": 10,
             "cells": [
               "$100,000",
-              "$46.82",
+              "$379.19",
               "$150",
               "$924.25"
             ],
@@ -707,7 +707,7 @@
               {
                 "col": 1,
                 "source": "Monday (MTD Spend)",
-                "value": 46.82
+                "value": 379.19
               }
             ]
           }
@@ -741,7 +741,7 @@
             "row": 14,
             "cells": [
               "$40,000",
-              "$8,175",
+              "$7,614",
               "$240",
               "$251.12"
             ],
@@ -1023,7 +1023,7 @@
             "total": false,
             "row": 35,
             "cells": [
-              "$0",
+              "$75,001",
               "0",
               "0",
               "230",
@@ -1083,9 +1083,9 @@
             "total": false,
             "row": 40,
             "cells": [
-              "$32,000",
+              "$39,500",
               "2",
-              "3",
+              "4",
               "230",
               "60"
             ],
@@ -1159,10 +1159,10 @@
             "row": 46,
             "cells": [
               "1",
-              "0",
+              "1",
               "$7,500",
-              "$0",
-              "0"
+              "$75,001",
+              "1"
             ],
             "raw": "Off Track",
             "extra": "0",
@@ -1221,8 +1221,8 @@
               "6",
               "0",
               "$57,500",
-              "$0",
-              "3"
+              "$75,001",
+              "4"
             ],
             "raw": "Off Track",
             "extra": "8",
@@ -1504,7 +1504,7 @@
           "label": "Quarterly Goal",
           "row": 2,
           "revenue": "$583,000",
-          "actual": "$332,544",
+          "actual": "$341,350",
           "toggle": {
             "cell": "E2",
             "state": "off"
@@ -1515,7 +1515,7 @@
           "label": "Monthly Goal",
           "row": 3,
           "revenue": "$192,000",
-          "actual": "$56,050",
+          "actual": "$64,856",
           "toggle": {
             "cell": "E3",
             "state": "on"
