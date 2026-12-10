@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:52:01.224Z",
+  "generatedAt": "2026-12-10T09:07:18.749Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -424,11 +424,11 @@
         "profit": 7614,
         "live": true,
         "lastEntry": "2026-12-08",
-        "daysElapsed": 9,
+        "daysElapsed": 10,
         "dailyTarget": 1666.6666666666667,
-        "expectedToDate": 15000,
-        "delta": -7386,
-        "pacingPct": 50.760000000000005,
+        "expectedToDate": 16666.666666666668,
+        "delta": -9052.666666666668,
+        "pacingPct": 45.684,
         "status": "off_track"
       },
       {
@@ -536,9 +536,9 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-09T15:04:59Z",
+    "dataUpdated": "2026-12-10T09:07:04Z",
     "monthLabel": "December 2026",
-    "daysElapsed": 9,
+    "daysElapsed": 10,
     "daysBasis": 30,
     "warnings": []
   },
@@ -548,11 +548,11 @@
       "headlineTarget": 760000,
       "progressTarget": 240000,
       "qtdPl": 75417,
-      "daysElapsed": 70,
+      "daysElapsed": 71,
       "daysInQuarter": 92,
-      "proratedTarget": 182608.69565217392,
+      "proratedTarget": 185217.39130434784,
       "progressPct": 31.423750000000002,
-      "pacingPct": 41.29978571428571,
+      "pacingPct": 40.71809859154929,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
