@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T15:05:18.982Z",
+  "generatedAt": "2026-12-10T04:52:01.224Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -641,7 +641,7 @@
             "row": 7,
             "cells": [
               "$100,000",
-              "$34,390",
+              "$16,590",
               "$350 CPMQL",
               "#N/A"
             ],
@@ -652,7 +652,14 @@
               "state": "on",
               "countCell": "G7",
               "count": 1
-            }
+            },
+            "filled": [
+              {
+                "col": 1,
+                "source": "Monday (MTD Spend)",
+                "value": 16590
+              }
+            ]
           },
           {
             "label": "UAC",
