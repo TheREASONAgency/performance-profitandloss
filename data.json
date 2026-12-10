@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-09T15:04:59Z",
+  "lastUpdated": "2026-12-10T09:07:04Z",
   "currentMonth": "2026-12",
   "monthLabel": "December 2026",
-  "dayOfMonth": 9,
+  "dayOfMonth": 10,
   "daysInMonth": 31,
   "currentQuarter": "Q4 2026",
   "currentYear": 2026,
@@ -20,7 +20,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 4354.84,
+          "proratedTarget": 4838.71,
           "pacingPct": 0.0
         },
         {
@@ -32,7 +32,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 4354.84,
+          "proratedTarget": 4838.71,
           "pacingPct": 0.0
         },
         {
@@ -75,8 +75,8 @@
           "revenue": 42300,
           "adSpend": 34686,
           "pl": 7614,
-          "proratedTarget": 11612.9,
-          "pacingPct": 65.6
+          "proratedTarget": 12903.23,
+          "pacingPct": 59.0
         }
       ],
       "sheetId": "1BYDzXHh2wlM0CwfYHpK1guJokWdCletwTj9ijBypbu8",
@@ -96,7 +96,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 4354.84,
+          "proratedTarget": 4838.71,
           "pacingPct": 0.0
         },
         {
@@ -108,7 +108,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 4354.84,
+          "proratedTarget": 4838.71,
           "pacingPct": 0.0
         },
         {
@@ -120,7 +120,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 4354.84,
+          "proratedTarget": 4838.71,
           "pacingPct": 0.0
         }
       ],
@@ -141,7 +141,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 4354.84,
+          "proratedTarget": 4838.71,
           "pacingPct": 0.0
         },
         {
@@ -153,7 +153,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 4354.84,
+          "proratedTarget": 4838.71,
           "pacingPct": 0.0
         }
       ],
@@ -174,7 +174,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 4354.84,
+          "proratedTarget": 4838.71,
           "pacingPct": 0.0
         }
       ],
@@ -195,7 +195,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 4354.84,
+          "proratedTarget": 4838.71,
           "pacingPct": 0.0
         },
         {
