@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:16:42.179Z",
+  "generatedAt": "2026-12-11T15:19:40.393Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-11T15:16:16Z",
+    "dataUpdated": "2026-12-11T15:19:26Z",
     "monthLabel": "December 2026",
     "daysElapsed": 11,
     "daysBasis": 30,
