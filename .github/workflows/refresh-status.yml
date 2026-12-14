@@ -1,7 +1,7 @@
 name: Refresh Account Status
 
 # Rebuilds status.json (the Overview tab). It runs right after "Refresh Pacing
-# Dashboard" finishes, which is Monday at 8:45 AM and Wednesday and Friday at 9:00 AM Central,
+# Dashboard" finishes, which is Monday and Wednesday at 8:45 AM and Friday at 9:00 AM Central,
 # so every tab updates together and the profit rows match the CPA Overview.
 on:
   workflow_run:
