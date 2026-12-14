@@ -73,7 +73,10 @@ async function fetchMondayItems() {
     const meta = await mondayQuery(token, `query ($b: [ID!]) { boards(ids: $b) { columns { id title } } }`, { b: [config.monday.boardId] });
     console.log("Monday spend-like columns: " + JSON.stringify(((meta.boards && meta.boards[0] && meta.boards[0].columns) || []).filter((c) => /spend|remaining|conversion/i.test(c.title))));
     const cols = (meta.boards && meta.boards[0] && meta.boards[0].columns) || [];
-    console.log("Monday CPA-like columns: " + JSON.stringify(cols.filter((c) => /cpa|cpql|cpl|cost|qualif/i.test(c.title))));
+    const dbgCols = cols.filter((c) => /cpa|cpql|cpl|cost|qualif/i.test(c.title));
+    console.log("Monday CPA-like columns: " + JSON.stringify(dbgCols));
+    dbgCols.forEach((c, i) => { config.monday.columns["dbg" + i] = c.id; });
+    global.__dbgCols = dbgCols;
     // Prefer this month's own column ("Dec MTD Spend" / "December MTD Spend"), then "Current MTD Spend".
     const mon = new Date().toLocaleString("en-US", { month: "long", timeZone: "America/Chicago" });
     const monRe = new RegExp("^(" + mon + "|" + mon.slice(0, 3) + ")\\.?\\s+mtd\\s+spend", "i");
@@ -111,6 +114,8 @@ async function fetchMondayItems() {
     page = next.next_items_page;
     items.push(...page.items);
   }
+  (global.__dbgCols || []).length && items.filter((it) => /^(LFA|KEE ED)/i.test(it.name)).forEach((it) =>
+    console.log("DBG " + it.name + ": " + (global.__dbgCols).map((c) => c.title + "=" + ((it.column_values.find((v) => v.id === c.id) || {}).text || "")).join(" | ")));
   return items;
 }
 
