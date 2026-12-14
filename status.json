@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:54:12.234Z",
+  "generatedAt": "2026-12-14T09:09:15.326Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -421,14 +421,14 @@
         "buyer": "Travis",
         "platform": "Meta",
         "monthlyTarget": 50000,
-        "profit": 7849,
+        "profit": 7224,
         "live": true,
-        "lastEntry": "2026-12-09",
-        "daysElapsed": 11,
+        "lastEntry": "2026-12-11",
+        "daysElapsed": 14,
         "dailyTarget": 1666.6666666666667,
-        "expectedToDate": 18333.333333333336,
-        "delta": -10484.333333333336,
-        "pacingPct": 42.81272727272727,
+        "expectedToDate": 23333.333333333336,
+        "delta": -16109.333333333336,
+        "pacingPct": 30.959999999999997,
         "status": "off_track"
       },
       {
@@ -536,9 +536,9 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-11T15:19:26Z",
+    "dataUpdated": "2026-12-14T09:09:01Z",
     "monthLabel": "December 2026",
-    "daysElapsed": 11,
+    "daysElapsed": 14,
     "daysBasis": 30,
     "warnings": []
   },
@@ -547,12 +547,12 @@
       "label": "Q4 2026",
       "headlineTarget": 760000,
       "progressTarget": 240000,
-      "qtdPl": 75652,
-      "daysElapsed": 72,
+      "qtdPl": 75027,
+      "daysElapsed": 75,
       "daysInQuarter": 92,
-      "proratedTarget": 187826.08695652173,
-      "progressPct": 31.521666666666665,
-      "pacingPct": 40.277685185185184,
+      "proratedTarget": 195652.1739130435,
+      "progressPct": 31.26125,
+      "pacingPct": 38.34713333333333,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
@@ -753,7 +753,7 @@
             "row": 14,
             "cells": [
               "$40,000",
-              "$7,849",
+              "$7,224",
               "$240",
               "$251.12"
             ],
@@ -783,7 +783,7 @@
             "row": 16,
             "cells": [
               "$40,000",
-              "$14,171.75",
+              "$16,747.89",
               "$240",
               "$213.86"
             ],
