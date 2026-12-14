@@ -7,7 +7,8 @@ candidate UTC hours for each target and this guard lets exactly one through —
 the one that is really the wanted local time in America/Chicago.
 
 Targets:
-  * Monday, Wednesday and Friday at 09:00 Central
+  * Monday at 08:45 Central
+  * Wednesday and Friday at 09:00 Central
 
 Exits 0 and prints "run" when the run should proceed, otherwise prints "skip".
 Manual runs (workflow_dispatch) never reach this script.
@@ -21,13 +22,18 @@ from zoneinfo import ZoneInfo
 
 ZONE = ZoneInfo("America/Chicago")
 
-# (weekday, hour) in local Central time. Monday is 0.
-TARGETS = {(0, 9), (2, 9), (4, 9)}   # Mon / Wed / Fri at 9 AM Central
+# weekday -> (hour, minute) in local Central time. Monday is 0.
+TARGETS = {0: (8, 45), 2: (9, 0), 4: (9, 0)}   # Mon 8:45 AM, Wed / Fri 9:00 AM Central
+WINDOW_MIN = 30   # GitHub cron can start late; a run counts if it starts within this many minutes of the target
 
 
 def should_run(now_utc: dt.datetime) -> bool:
     local = now_utc.astimezone(ZONE)
-    return (local.weekday(), local.hour) in TARGETS
+    target = TARGETS.get(local.weekday())
+    if not target:
+        return False
+    late = (local.hour * 60 + local.minute) - (target[0] * 60 + target[1])
+    return 0 <= late < WINDOW_MIN
 
 
 def main() -> None:

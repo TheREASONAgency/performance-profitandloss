@@ -340,16 +340,19 @@ class TestPayload(unittest.TestCase):
 class TestSchedule(unittest.TestCase):
     """The DST gate. GitHub cron is UTC-only, so the workflow fires at both
     candidate hours and should_run() must let exactly one through.
-    Everything refreshes Mon/Wed/Fri at 9:00 AM Central."""
+    Monday refreshes at 8:45 AM Central; Wednesday and Friday at 9:00 AM."""
 
     UTC = dt.timezone.utc
 
     def _fires(self, year):
-        """Exactly what the cron line in the workflow fires: 14:00 and 15:00 UTC Mon/Wed/Fri."""
+        """Exactly what the cron lines fire: Mon 13:45 and 14:45 UTC; Wed/Fri 14:00 and 15:00 UTC."""
         day = dt.datetime(year, 1, 1, tzinfo=self.UTC)
         end = dt.datetime(year + 1, 1, 1, tzinfo=self.UTC)
         while day < end:
-            if day.isoweekday() in (1, 3, 5):
+            if day.isoweekday() == 1:
+                yield day.replace(hour=13, minute=45)
+                yield day.replace(hour=14, minute=45)
+            elif day.isoweekday() in (3, 5):
                 yield day.replace(hour=14)
                 yield day.replace(hour=15)
             day += dt.timedelta(days=1)
@@ -367,8 +370,10 @@ class TestSchedule(unittest.TestCase):
         )
         self.assertEqual(len(counts), expected)
 
-    def test_always_9am_central_and_no_other_days(self):
-        self.assertTrue(all(l.hour == 9 and l.weekday() in (0, 2, 4) for l in self._allowed()))
+    def test_always_on_time_central_and_no_other_days(self):
+        self.assertTrue(all(
+            (l.hour, l.minute) == ((8, 45) if l.weekday() == 0 else (9, 0)) and l.weekday() in (0, 2, 4)
+            for l in self._allowed()))
 
     def test_gate_halves_the_firings(self):
         self.assertEqual(len(self._allowed()) * 2, len(list(self._fires(2026))))
