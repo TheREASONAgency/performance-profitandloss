@@ -365,3 +365,14 @@ test("KEE profit rows come from this month's daily revenue - spend in the P&L tr
   assert.strictEqual(src2.profitByLabel["kee-ed"], 1730);
   assert.ok(src2.profitForce.has("kee-ed"));
 });
+
+test("plCpa: CPA from the buyer's P&L = spend / (revenue / payout) over the last 7 days with spend", () => {
+  const cols = [{ buyerId: "travis", account: "Keeps" }];
+  const dates = ["2026-12-01", "2026-12-02", "2026-12-03"];
+  const data = {
+    dailyRevenue: { columns: cols, rows: dates.map((date) => ({ date, revenue: [600] })) },
+    dailySpend: { columns: cols, rows: dates.map((date, i) => ({ date, spend: [i < 2 ? 1000 : 0] })) },
+  };
+  assert.equal(sb.plCpa(data, { buyers: [["travis", "Keeps"]], payout: 300 }), 500); // 2000 spend / 4 purchases (day 3 has no spend)
+  assert.equal(sb.plCpa(data, { buyers: [["nobody", "x"]], payout: 300 }), null);
+});

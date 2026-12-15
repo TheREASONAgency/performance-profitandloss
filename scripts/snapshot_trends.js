@@ -22,7 +22,9 @@ async function main() {
   const mondayAll = logic.buildMondayRows(await fetchMondayItems(), config).all;
   const key = process.env[config.board.serviceAccountEnv];
   const model = sheetBoard.parseBoard(await sheets.getValues(key, config.board.sheetId, config.board.range), config.board);
-  const sources = sheetBoard.buildSources({ cpaRows: [], mondayAll, matchesAny: logic.matchesAny, board: config.board, goalAmount: config.managed.goal.amount });
+  let plData = null;
+  try { plData = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data.json"), "utf8")); } catch (_) {}
+  const sources = sheetBoard.buildSources({ data: plData, cpaRows: [], mondayAll, matchesAny: logic.matchesAny, board: config.board, goalAmount: config.managed.goal.amount });
   sheetBoard.fillActuals(model, sources);
 
   const snap = {};
@@ -32,7 +34,7 @@ async function main() {
       const label = r.label;
       const m = sources.mondayByLabel[sheetBoard.norm(label)];
       const num = (i) => (i >= 0 ? sheetBoard.parseMoneyText(r.cells[i]) : null);
-      const mtd = g.kind === "spend" ? num(g.actualCol) : g.kind === "pv" ? (g.spendCol >= 0 ? num(g.spendCol) : (num(g.startCol) != null && num(g.remainCol) != null ? num(g.startCol) - num(g.remainCol) : null)) : (m && m.spend > 0 ? m.spend : null);
+      const mtd = g.kind === "spend" ? num(g.actualCol) : g.kind === "pv" ? (g.spendCol >= 0 ? num(g.spendCol) : (num(g.startCol) != null && num(g.remainCol) != null ? num(g.startCol) - num(g.remainCol) : null)) : ((config.board.plCpa || {})[label] ? null : (m && m.spend > 0 ? m.spend : null));
       const cpa = num(g.cpaCol);
       if (mtd == null && cpa == null) return;
       snap[label] = { mtd: mtd == null ? null : mtd, cpa: cpa != null && cpa > 0 ? cpa : null };
@@ -55,16 +57,13 @@ async function main() {
   } catch (e) { console.warn("Meta Daily tab not read:", e.message); }
   // Offers tracked in the buyers' P&L sheets (data.json) have real daily ad spend, which beats Monday's MTD snapshots.
   try {
-    const ds = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data.json"), "utf8")).dailySpend;
-    const SRC = { "KEE-ED": [["Rory", "Keeps - Ed"]], "KEE-HL": [["Joe", "Keeps"], ["Travis", "Keeps"]] };
-    Object.entries(SRC).forEach(([label, accts]) => {
-      if (metaDaily[label]) return; // Meta's own numbers win
-      const idx = accts.map(([b, a]) => ds.columns.findIndex((c) => c.buyer === b && c.account === a)).filter((i) => i >= 0);
-      if (!idx.length) return;
-      ds.rows.filter((r) => r.date < today).forEach((r) => {
-        const spend = idx.reduce((t, i) => t + (Number(r.spend[i]) || 0), 0);
-        if (spend > 0 || metaDaily[label]) (metaDaily[label] = metaDaily[label] || {})[r.date] = { spend, results: 0 };
-      });
+    const full = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data.json"), "utf8"));
+    // P&L-tracked offers: daily spend + purchases (revenue / payout) from the buyer's tracker; these never use Meta Daily or Monday.
+    Object.entries(config.board.plCpa || {}).forEach(([label, spec]) => {
+      const rows = sheetBoard.plDaily(full, spec).filter((r) => r.date < today && r.spend > 0);
+      if (!rows.length) return;
+      metaDaily[label] = {};
+      rows.forEach((r) => { metaDaily[label][r.date] = { spend: r.spend, results: r.purchases }; });
     });
   } catch (e) { console.warn("data.json daily spend not read:", e.message); }
   const out = { generatedAt: now.toISOString(), today, days, summary: trends.summarizeAll(days, today, metaDaily) };
