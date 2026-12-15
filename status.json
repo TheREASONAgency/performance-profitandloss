@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:45:57.987Z",
+  "generatedAt": "2026-12-15T09:07:36.981Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -32,23 +32,9 @@
         "rawLabel": "Over",
         "cpaTarget": 200,
         "cpaToday": null,
-        "cpaL7d": 2171.91,
-        "cpaGap": 1971.9099999999999,
+        "cpaL7d": 1165.71,
+        "cpaGap": 965.71,
         "adSpend": 2287.15
-      },
-      {
-        "id": "12409786926",
-        "name": "GAL (<$400)",
-        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12409786926",
-        "platform": "Meta",
-        "group": "Break/Fix HQ",
-        "status": "off_track",
-        "rawLabel": "Over",
-        "cpaTarget": 400,
-        "cpaToday": null,
-        "cpaL7d": 2196.61,
-        "cpaGap": 1796.6100000000001,
-        "adSpend": 4768.55
       },
       {
         "id": "13358920419",
@@ -60,8 +46,8 @@
         "rawLabel": "Over",
         "cpaTarget": 65,
         "cpaToday": null,
-        "cpaL7d": 387.04,
-        "cpaGap": 322.04,
+        "cpaL7d": 593.54,
+        "cpaGap": 528.54,
         "adSpend": 1731.19
       },
       {
@@ -79,6 +65,20 @@
         "adSpend": null
       },
       {
+        "id": "12409786926",
+        "name": "GAL (<$400)",
+        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12409786926",
+        "platform": "Meta",
+        "group": "Break/Fix HQ",
+        "status": "paused",
+        "rawLabel": "N/A",
+        "cpaTarget": 400,
+        "cpaToday": null,
+        "cpaL7d": null,
+        "cpaGap": null,
+        "adSpend": 4768.55
+      },
+      {
         "id": "12703976002",
         "name": "HOA (prev HEY FEELS) ($225)",
         "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12703976002",
@@ -91,6 +91,20 @@
         "cpaL7d": null,
         "cpaGap": null,
         "adSpend": null
+      },
+      {
+        "id": "12231962344",
+        "name": "HUM (<$320)",
+        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12231962344",
+        "platform": "Meta",
+        "group": "Break/Fix HQ",
+        "status": "paused",
+        "rawLabel": "N/A",
+        "cpaTarget": 320,
+        "cpaToday": null,
+        "cpaL7d": null,
+        "cpaGap": null,
+        "adSpend": 4796.76
       },
       {
         "id": "12279646763",
@@ -144,8 +158,8 @@
         "rawLabel": "N/A",
         "cpaTarget": 325,
         "cpaToday": null,
-        "cpaL7d": 956.05,
-        "cpaGap": 631.05,
+        "cpaL7d": null,
+        "cpaGap": null,
         "adSpend": 3309.85
       },
       {
@@ -219,20 +233,6 @@
         "adSpend": null
       },
       {
-        "id": "12231962344",
-        "name": "HUM (<$320)",
-        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12231962344",
-        "platform": "Meta",
-        "group": "Break/Fix HQ",
-        "status": "unknown",
-        "rawLabel": "CPA Trending Down",
-        "cpaTarget": 320,
-        "cpaToday": null,
-        "cpaL7d": 576.62,
-        "cpaGap": 256.62,
-        "adSpend": 4796.76
-      },
-      {
         "id": "13276477300",
         "name": "HUM (<$320)",
         "url": "https://reason-agency.monday.com/boards/9386705349/pulses/13276477300",
@@ -249,9 +249,9 @@
     ],
     "counts": {
       "on_track": 0,
-      "off_track": 3,
-      "paused": 9,
-      "unknown": 4
+      "off_track": 2,
+      "paused": 11,
+      "unknown": 3
     }
   },
   "managed": {
@@ -421,14 +421,14 @@
         "buyer": "Travis",
         "platform": "Meta",
         "monthlyTarget": 50000,
-        "profit": 7224,
+        "profit": 9104,
         "live": true,
-        "lastEntry": "2026-12-11",
-        "daysElapsed": 14,
+        "lastEntry": "2026-12-13",
+        "daysElapsed": 15,
         "dailyTarget": 1666.6666666666667,
-        "expectedToDate": 23333.333333333336,
-        "delta": -16109.333333333336,
-        "pacingPct": 30.959999999999997,
+        "expectedToDate": 25000,
+        "delta": -15896,
+        "pacingPct": 36.416,
         "status": "off_track"
       },
       {
@@ -536,9 +536,9 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-14T14:40:17Z",
+    "dataUpdated": "2026-12-15T09:07:14Z",
     "monthLabel": "December 2026",
-    "daysElapsed": 14,
+    "daysElapsed": 15,
     "daysBasis": 30,
     "warnings": []
   },
@@ -547,12 +547,12 @@
       "label": "Q4 2026",
       "headlineTarget": 760000,
       "progressTarget": 240000,
-      "qtdPl": 75027,
-      "daysElapsed": 75,
+      "qtdPl": 76907,
+      "daysElapsed": 76,
       "daysInQuarter": 92,
-      "proratedTarget": 195652.1739130435,
-      "progressPct": 31.26125,
-      "pacingPct": 38.34713333333333,
+      "proratedTarget": 198260.86956521738,
+      "progressPct": 32.044583333333335,
+      "pacingPct": 38.790811403508776,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
@@ -567,10 +567,10 @@
       ]
     },
     "accounts": {
-      "active": 10,
+      "active": 9,
       "onTrack": 4,
-      "offTrack": 6,
-      "paused": 17,
+      "offTrack": 5,
+      "paused": 19,
       "total": 32
     }
   },
@@ -612,7 +612,7 @@
               "$100,000",
               "$11,922.18",
               "$65",
-              "$68.95"
+              "$117"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -626,7 +626,7 @@
               {
                 "col": 3,
                 "source": "Monday (L7D CPA)",
-                "value": 68.95
+                "value": 117
               },
               {
                 "col": 1,
@@ -700,7 +700,7 @@
               "$100,000",
               "$1,196.90",
               "$150",
-              "$924.25"
+              "$924"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -711,11 +711,6 @@
               "count": 1
             },
             "filled": [
-              {
-                "col": 3,
-                "source": "Monday (L7D CPA)",
-                "value": 924.25
-              },
               {
                 "col": 1,
                 "source": "Monday (MTD Spend)",
@@ -753,9 +748,9 @@
             "row": 14,
             "cells": [
               "$40,000",
-              "$7,224",
+              "$9,104",
               "$240",
-              "$251.12"
+              "$290.75"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -773,7 +768,7 @@
               {
                 "col": 3,
                 "source": "Monday L7D CPA (display)",
-                "value": 251.12
+                "value": 290.75
               }
             ]
           },
@@ -785,7 +780,7 @@
               "$40,000",
               "$22,960.31",
               "$240",
-              "$213.86"
+              "$223"
             ],
             "raw": "On Track",
             "extra": "",
@@ -803,7 +798,7 @@
               {
                 "col": 3,
                 "source": "Monday L7D CPA (display)",
-                "value": 213.86
+                "value": 223
               }
             ]
           }
@@ -837,7 +832,7 @@
             "row": 23,
             "cells": [
               "$400",
-              "$2,196.61",
+              "$2,197",
               "$20,000",
               "$11,518.40"
             ],
@@ -851,11 +846,6 @@
             },
             "filled": [
               {
-                "col": 1,
-                "source": "Monday (L7D CPA)",
-                "value": 2196.61
-              },
-              {
                 "col": 3,
                 "source": "Monday (MTD Spend)",
                 "value": 11518.4
@@ -868,7 +858,7 @@
             "row": 24,
             "cells": [
               "$325",
-              "$956.05",
+              "$956",
               "$20,000",
               "$23,344.01"
             ],
@@ -882,11 +872,6 @@
             },
             "filled": [
               {
-                "col": 1,
-                "source": "Monday (L7D CPA)",
-                "value": 956.05
-              },
-              {
                 "col": 3,
                 "source": "Monday (MTD Spend)",
                 "value": 23344.01
@@ -899,7 +884,7 @@
             "row": 25,
             "cells": [
               "$320",
-              "$576.62",
+              "$577",
               "$20,000",
               "$13,674.55"
             ],
@@ -913,11 +898,6 @@
             },
             "filled": [
               {
-                "col": 1,
-                "source": "Monday (L7D CPA)",
-                "value": 576.62
-              },
-              {
                 "col": 3,
                 "source": "Monday (MTD Spend)",
                 "value": 13674.55
@@ -930,7 +910,7 @@
             "row": 26,
             "cells": [
               "$200",
-              "$2,171.91",
+              "$1,165.71",
               "$25,000",
               "$3,914.19"
             ],
@@ -946,7 +926,7 @@
               {
                 "col": 1,
                 "source": "Monday (L7D CPA)",
-                "value": 2171.91
+                "value": 1165.71
               },
               {
                 "col": 3,
@@ -961,7 +941,7 @@
             "row": 27,
             "cells": [
               "$65",
-              "$387.04",
+              "$593.54",
               "$20,000",
               "$2,636.82"
             ],
@@ -977,7 +957,7 @@
               {
                 "col": 1,
                 "source": "Monday (L7D CPA)",
-                "value": 387.04
+                "value": 593.54
               },
               {
                 "col": 3,
@@ -1038,8 +1018,8 @@
               "$7,500",
               "0",
               "1",
-              "230",
-              "60"
+              "280",
+              "70"
             ],
             "raw": "12",
             "extra": "",
@@ -1098,8 +1078,8 @@
               "$39,500",
               "2",
               "4",
-              "230",
-              "60"
+              "280",
+              "70"
             ],
             "raw": "",
             "extra": "",
