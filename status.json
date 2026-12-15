@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:44:56.794Z",
+  "generatedAt": "2026-12-15T20:45:49.902Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-15T09:07:14Z",
+    "dataUpdated": "2026-12-15T20:45:31Z",
     "monthLabel": "December 2026",
     "daysElapsed": 15,
     "daysBasis": 30,
@@ -750,7 +750,7 @@
               "$40,000",
               "$9,104",
               "$240",
-              "$290.75"
+              "$285.92"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -767,8 +767,8 @@
               },
               {
                 "col": 3,
-                "source": "Monday L7D CPA (display)",
-                "value": 290.75
+                "source": "P&L CPA (display)",
+                "value": 285.92424242424244
               }
             ]
           },
@@ -780,7 +780,7 @@
               "$40,000",
               "$27,926.99",
               "$240",
-              "$223"
+              "$222.79"
             ],
             "raw": "On Track",
             "extra": "",
@@ -797,8 +797,8 @@
               },
               {
                 "col": 3,
-                "source": "Monday L7D CPA (display)",
-                "value": 223
+                "source": "P&L CPA (display)",
+                "value": 222.78854625550662
               }
             ]
           }
