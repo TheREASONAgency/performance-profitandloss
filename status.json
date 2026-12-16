@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:50:35.009Z",
+  "generatedAt": "2026-12-16T21:56:14.101Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -581,7 +581,7 @@
       "label": "Quarterly Goal",
       "row": 2,
       "revenue": "$583,000",
-      "actual": "$359,140",
+      "actual": "$366,640",
       "toggle": {
         "cell": "E2",
         "state": "off"
@@ -950,11 +950,11 @@
               "$20,000",
               "$3,643.35"
             ],
-            "raw": "On Track",
+            "raw": "Off Track",
             "extra": "1",
             "toggle": {
               "cell": "F27",
-              "state": "on",
+              "state": "off",
               "countCell": "G27",
               "count": 1
             },
@@ -981,11 +981,11 @@
               "",
               ""
             ],
-            "raw": "Off Track",
+            "raw": "On Hold",
             "extra": "1",
             "toggle": {
               "cell": "F28",
-              "state": "off",
+              "state": "hold",
               "countCell": "G28",
               "count": 1
             }
@@ -1501,7 +1501,7 @@
           "label": "Quarterly Goal",
           "row": 2,
           "revenue": "$583,000",
-          "actual": "$359,140",
+          "actual": "$366,640",
           "toggle": {
             "cell": "E2",
             "state": "off"
@@ -1512,7 +1512,7 @@
           "label": "Monthly Goal",
           "row": 3,
           "revenue": "$192,000",
-          "actual": "$82,646",
+          "actual": "$90,146",
           "toggle": {
             "cell": "E3",
             "state": "on"
