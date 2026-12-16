@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T09:06:57Z",
+  "lastUpdated": "2026-12-16T14:50:20Z",
   "currentMonth": "2026-12",
   "monthLabel": "December 2026",
   "dayOfMonth": 16,
@@ -212,12 +212,12 @@
         {
           "name": "Keeps - Ed",
           "status": "Active",
-          "lastEntry": "2026-12-15",
+          "lastEntry": "2026-12-16",
           "liveThisMonth": true,
           "type": "cpa",
           "cpaTarget": null,
           "purchases": 0,
-          "adSpend": 140223,
+          "adSpend": 151384,
           "cpa": null
         }
       ],
@@ -1173,7 +1173,7 @@
           0,
           0,
           0,
-          3705
+          15960
         ]
       },
       {
@@ -1192,7 +1192,7 @@
           0,
           0,
           0,
-          0
+          3135
         ]
       },
       {
@@ -2389,7 +2389,7 @@
           0,
           0,
           0,
-          9243
+          9252
         ]
       },
       {
@@ -2408,7 +2408,7 @@
           0,
           0,
           0,
-          2247
+          11825
         ]
       },
       {
@@ -2427,7 +2427,7 @@
           0,
           0,
           0,
-          0
+          1574
         ]
       },
       {
@@ -3073,7 +3073,7 @@
           "account": "Keeps - Ed",
           "type": "cpa",
           "purchases": 0,
-          "adSpend": 140223,
+          "adSpend": 151384,
           "cpa": null,
           "cpaTarget": null,
           "pl": null
