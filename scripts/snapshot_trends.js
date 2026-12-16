@@ -58,12 +58,13 @@ async function main() {
   // Offers tracked in the buyers' P&L sheets (data.json) have real daily ad spend, which beats Monday's MTD snapshots.
   try {
     const full = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data.json"), "utf8"));
-    // P&L-tracked offers: daily spend + purchases (revenue / payout) from the buyer's tracker; these never use Meta Daily or Monday.
+    // P&L-tracked offers: daily spend + purchases (revenue / payout) from the buyer's tracker, with Meta Daily spend as the back-up; never Monday.
     Object.entries(config.board.plCpa || {}).forEach(([label, spec]) => {
-      const rows = sheetBoard.plDaily(full, spec).filter((r) => r.date < today && r.spend > 0);
-      if (!rows.length) return;
+      const merged = sheetBoard.plMergedDaily(full, spec, metaDaily[label]);
+      const dates = Object.keys(merged).filter((d) => d < today);
+      if (!dates.length) return;
       metaDaily[label] = {};
-      rows.forEach((r) => { metaDaily[label][r.date] = { spend: r.spend, results: r.purchases }; });
+      dates.forEach((d) => { metaDaily[label][d] = { spend: merged[d].spend, results: merged[d].results }; });
     });
   } catch (e) { console.warn("data.json daily spend not read:", e.message); }
   const out = { generatedAt: now.toISOString(), today, days, summary: trends.summarizeAll(days, today, metaDaily) };
