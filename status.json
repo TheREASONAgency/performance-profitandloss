@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:07:18.001Z",
+  "generatedAt": "2026-12-16T14:50:35.009Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-16T09:06:57Z",
+    "dataUpdated": "2026-12-16T14:50:20Z",
     "monthLabel": "December 2026",
     "daysElapsed": 16,
     "daysBasis": 30,
@@ -581,7 +581,7 @@
       "label": "Quarterly Goal",
       "row": 2,
       "revenue": "$583,000",
-      "actual": "$349,679",
+      "actual": "$359,140",
       "toggle": {
         "cell": "E2",
         "state": "off"
@@ -778,9 +778,9 @@
             "row": 16,
             "cells": [
               "$40,000",
-              "$27,926.99",
+              "$32,156.26",
               "$240",
-              "$222.79"
+              "$212.82"
             ],
             "raw": "On Track",
             "extra": "",
@@ -798,7 +798,7 @@
               {
                 "col": 3,
                 "source": "P&L CPA (display)",
-                "value": 222.78854625550662
+                "value": 212.82008368200837
               }
             ]
           }
@@ -1501,7 +1501,7 @@
           "label": "Quarterly Goal",
           "row": 2,
           "revenue": "$583,000",
-          "actual": "$349,679",
+          "actual": "$359,140",
           "toggle": {
             "cell": "E2",
             "state": "off"
@@ -1512,7 +1512,7 @@
           "label": "Monthly Goal",
           "row": 3,
           "revenue": "$192,000",
-          "actual": "$73,185",
+          "actual": "$82,646",
           "toggle": {
             "cell": "E3",
             "state": "on"
