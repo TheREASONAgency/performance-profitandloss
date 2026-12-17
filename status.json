@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:08:27.330Z",
+  "generatedAt": "2026-12-17T15:00:21.848Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-17T09:08:11Z",
+    "dataUpdated": "2026-12-17T14:59:58Z",
     "monthLabel": "December 2026",
     "daysElapsed": 17,
     "daysBasis": 30,
@@ -610,9 +610,9 @@
             "row": 6,
             "cells": [
               "$100,000",
-              "$18,762.31",
+              "$19,577.66",
               "$65",
-              "N/A"
+              "$12.45"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -630,7 +630,7 @@
               {
                 "col": 3,
                 "source": "Meta L7D CPA (display)",
-                "value": null
+                "value": 12.446074600355242
               }
             ]
           },
@@ -671,9 +671,9 @@
             "row": 8,
             "cells": [
               "$100,000",
-              "$26,549.30",
+              "$28,929.01",
               "$30 CPL",
-              "$127.98"
+              "$21.28"
             ],
             "raw": "On Track",
             "extra": "",
@@ -691,7 +691,7 @@
               {
                 "col": 3,
                 "source": "Meta L7D CPA (display)",
-                "value": 127.97848101265822
+                "value": 21.284908350305496
               }
             ]
           },
@@ -781,9 +781,9 @@
             "row": 16,
             "cells": [
               "$40,000",
-              "$32,156.26",
+              "$39,557.77",
               "$240",
-              "$212.82"
+              "$192.34"
             ],
             "raw": "On Track",
             "extra": "",
@@ -801,7 +801,7 @@
               {
                 "col": 3,
                 "source": "P&L CPA (display)",
-                "value": 212.82008368200837
+                "value": 192.336917562724
               }
             ]
           }
@@ -949,7 +949,7 @@
             "row": 27,
             "cells": [
               "$65",
-              "N/A",
+              "$200.54",
               "$20,000",
               "$3,643.35"
             ],
@@ -965,7 +965,7 @@
               {
                 "col": 1,
                 "source": "Meta L7D CPA (display)",
-                "value": null
+                "value": 200.54333333333338
               },
               {
                 "col": 3,
