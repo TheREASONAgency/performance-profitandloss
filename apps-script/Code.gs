@@ -7,7 +7,7 @@ const CONFIG = {
   // sheet label -> exact Meta ad account ID and the conversion event to count (blank event = step06, else purchases)
   accounts: {
     'OOO':    { id: '1037595558708513', event: 'step06' },
-    'LFA':    { id: '4473563092902681', event: '' },
+    'LFA':    { id: '4473563092902681', event: 'Qualified Lead' },
     'UAC':    { id: '1279763958713303', event: 'Website Completed Registration' },
     'ELE':    { id: '1330604450139037', event: 'purchases' },
     'KEE-HL': { id: '1288223980119767', event: 'TO_05' },
