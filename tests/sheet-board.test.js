@@ -377,15 +377,16 @@ test("plCpa: CPA from the buyer's P&L = spend / (revenue / payout) over the last
   assert.equal(sb.plCpa(data, { buyers: [["nobody", "x"]], payout: 300 }), null);
 });
 
-test("plMergedDaily: Meta is the spend back-up for P&L days that are missing or partial", () => {
+test("plMergedDaily: spend comes from Meta, the P&L is the back-up", () => {
   const cols = [{ buyerId: "rory", account: "Keeps - Ed" }];
   const data = {
-    dailyRevenue: { columns: cols, rows: [{ date: "2026-12-01", revenue: [2850] }, { date: "2026-12-02", revenue: [1425] }, { date: "2026-12-03", revenue: [0] }] },
-    dailySpend: { columns: cols, rows: [{ date: "2026-12-01", spend: [2000] }, { date: "2026-12-02", spend: [500] }, { date: "2026-12-03", spend: [0] }] },
+    dailyRevenue: { columns: cols, rows: [{ date: "2026-12-01", revenue: [2850] }, { date: "2026-12-02", revenue: [1425] }, { date: "2026-12-03", revenue: [0] }, { date: "2026-12-04", revenue: [570] }] },
+    dailySpend: { columns: cols, rows: [{ date: "2026-12-01", spend: [2000] }, { date: "2026-12-02", spend: [500] }, { date: "2026-12-03", spend: [0] }, { date: "2026-12-04", spend: [400] }] },
   };
   const meta = { "2026-12-01": { spend: 2000 }, "2026-12-02": { spend: 1000 }, "2026-12-03": { spend: 400 } };
   const m = sb.plMergedDaily(data, { buyers: [["rory", "Keeps - Ed"]], payout: 285 }, meta);
-  assert.deepEqual(m["2026-12-01"], { spend: 2000, results: 10, src: "P&L" });
-  assert.equal(m["2026-12-02"].spend, 1000); assert.equal(m["2026-12-02"].src, "P&L+Meta"); assert.equal(m["2026-12-02"].results, 10); // 5 purchases scaled x2
-  assert.equal(m["2026-12-03"].src, "Meta"); assert.ok(Math.abs(m["2026-12-03"].results - 2.4) < 1e-9); // 400 / trailing CPA (2500 spend / 15 purchases)
+  assert.deepEqual(m["2026-12-01"], { spend: 2000, results: 10, src: "Meta" });
+  assert.equal(m["2026-12-02"].spend, 1000); assert.equal(m["2026-12-02"].results, 10); // 5 purchases scaled x2
+  assert.equal(m["2026-12-03"].src, "Meta (est. purchases)"); assert.ok(Math.abs(m["2026-12-03"].results - 400 / (2900 / 17)) < 1e-9); // trailing P&L CPA = 2900 spend / 17 purchases
+  assert.deepEqual(m["2026-12-04"], { spend: 400, results: 2, src: "P&L" }); // no Meta row: P&L back-up
 });
