@@ -138,7 +138,7 @@ function countEvent_(acts, label, acct) {
     acts.forEach(x => {
       const m = /^offsite_conversion\.custom\.(\d+)$/.exec(x.action_type);
       const nm = m ? cc[m[1]] : null;
-      if ((nm && norm_(nm) === key) || norm_(x.action_type).indexOf(key) >= 0) best = Math.max(best, val(x));
+      if ((nm && norm_(nm).indexOf(key) >= 0) || norm_(x.action_type).indexOf(key) >= 0) best = Math.max(best, val(x));
     });
     return best;
   }
