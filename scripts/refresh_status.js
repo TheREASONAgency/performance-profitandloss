@@ -257,7 +257,7 @@ async function run() {
       const writes = sheetBoard.mondayWrites(model);
       for (const w of writes) {
         await sheets.setCell(process.env[config.board.serviceAccountEnv], config.board.sheetId, config.board.tab, w.a1, w.value, "USER_ENTERED");
-        console.log(`Sheet ${w.a1} (${w.label}) <- Monday MTD spend`);
+        console.log(`Sheet ${w.a1} (${w.label}) <- written by refresh`);
       }
     } catch (e) { console.warn("Could not write Monday spend into the sheet:", e.message); }
     out.board = { ok: true, ...model };
