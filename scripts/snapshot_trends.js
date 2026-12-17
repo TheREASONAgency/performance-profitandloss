@@ -22,9 +22,20 @@ async function main() {
   const mondayAll = logic.buildMondayRows(await fetchMondayItems(), config).all;
   const key = process.env[config.board.serviceAccountEnv];
   const model = sheetBoard.parseBoard(await sheets.getValues(key, config.board.sheetId, config.board.range), config.board);
+  // Meta's own daily spend/results ("Meta Daily" tab, written by the Apps Script) for exact 7d/28d windows.
+  const metaDaily = {};
+  try {
+    const rows = await sheets.getValues(key, config.board.sheetId, "'Meta Daily'!A2:D2000");
+    rows.forEach(([date, label, spend, results]) => {
+      if (!date || !label) return;
+      const n = (v) => Number(String(v == null ? "" : v).replace(/[$,\s]/g, "")) || 0;
+      (metaDaily[label] = metaDaily[label] || {})[String(date).slice(0, 10)] = { spend: n(spend), results: n(results) };
+    });
+    console.log(`Meta Daily: ${Object.keys(metaDaily).length} account(s)`);
+  } catch (e) { console.warn("Meta Daily tab not read:", e.message); }
   let plData = null;
   try { plData = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data.json"), "utf8")); } catch (_) {}
-  const sources = sheetBoard.buildSources({ data: plData, cpaRows: [], mondayAll, matchesAny: logic.matchesAny, board: config.board, goalAmount: config.managed.goal.amount });
+  const sources = sheetBoard.buildSources({ metaDaily, data: plData, cpaRows: [], mondayAll, matchesAny: logic.matchesAny, board: config.board, goalAmount: config.managed.goal.amount });
   sheetBoard.fillActuals(model, sources);
 
   const snap = {};
@@ -44,17 +55,6 @@ async function main() {
   let prev = {};
   try { prev = JSON.parse(fs.readFileSync(OUT, "utf8")); } catch (_) {}
   const days = trends.record(prev.days, today, snap);
-  // Meta's own daily spend/results ("Meta Daily" tab, written by the Apps Script) for exact 7d/28d windows.
-  const metaDaily = {};
-  try {
-    const rows = await sheets.getValues(key, config.board.sheetId, "'Meta Daily'!A2:D2000");
-    rows.forEach(([date, label, spend, results]) => {
-      if (!date || !label) return;
-      const n = (v) => Number(String(v == null ? "" : v).replace(/[$,\s]/g, "")) || 0;
-      (metaDaily[label] = metaDaily[label] || {})[String(date).slice(0, 10)] = { spend: n(spend), results: n(results) };
-    });
-    console.log(`Meta Daily: ${Object.keys(metaDaily).length} account(s)`);
-  } catch (e) { console.warn("Meta Daily tab not read:", e.message); }
   // Offers tracked in the buyers' P&L sheets (data.json) have real daily ad spend, which beats Monday's MTD snapshots.
   try {
     const full = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data.json"), "utf8"));
