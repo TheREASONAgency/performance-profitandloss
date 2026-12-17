@@ -12,6 +12,11 @@ const CONFIG = {
     'ELE':    { id: '1330604450139037', event: 'purchases' },
     'KEE-HL': { id: '1288223980119767', event: 'TO_05' },
     'KEE-ED': { id: '2288904745242922', event: 'TO_05' },
+    // PVs (blank event = each campaign's own Results column)
+    'WIN':    { id: '28178024671792492', event: '' },
+    'HUM':    { id: '1675259040556527', event: '' },
+    'EDEN':   { id: '1472115830895927', event: '' },
+    'GAL':    { id: '1477569894238438', event: '' },
   },
 };
 
