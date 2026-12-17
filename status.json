@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:34:29.991Z",
+  "generatedAt": "2026-12-17T09:08:27.330Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -536,7 +536,7 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-17T00:34:13Z",
+    "dataUpdated": "2026-12-17T09:08:11Z",
     "monthLabel": "December 2026",
     "daysElapsed": 17,
     "daysBasis": 30,
@@ -642,7 +642,7 @@
               "$100,000",
               "$16,590",
               "$350 CPMQL",
-              "#N/A"
+              "$302"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -653,6 +653,11 @@
               "count": 1
             },
             "filled": [
+              {
+                "col": 3,
+                "source": "Monday (L7D CPA)",
+                "value": 302
+              },
               {
                 "col": 1,
                 "source": "Monday (MTD Spend)",
