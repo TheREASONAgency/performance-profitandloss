@@ -239,8 +239,16 @@ async function run() {
         else console.warn(`Profit ${label}: '${tab}'!${c.cell} is empty`);
       } catch (e) { console.warn(`Profit ${label} not read: ${e.message}`); }
     }
+    // Meta's own daily spend + conversions (the "Meta Daily" tab written by the Apps Script).
+    const metaDaily = {};
+    try {
+      const mrows = await sheets.getValues(process.env[config.board.serviceAccountEnv], config.board.sheetId, "'Meta Daily'!A2:D2000");
+      const num = (v) => Number(String(v == null ? "" : v).replace(/[$,\s]/g, "")) || 0;
+      mrows.forEach(([date, label, spend, results]) => { if (date && label) (metaDaily[label] = metaDaily[label] || {})[String(date).slice(0, 10)] = { spend: num(spend), results: num(results) }; });
+      console.log(`Meta Daily: ${Object.keys(metaDaily).join(", ")}`);
+    } catch (e) { console.warn("Meta Daily not read (partners/PVs use Monday):", e.message); }
     sheetBoard.fillActuals(model, sheetBoard.buildSources({
-      cpaRows: out.cpa.rows, mondayAll, matchesAny: logic.matchesAny,
+      metaDaily, cpaRows: out.cpa.rows, mondayAll, matchesAny: logic.matchesAny,
       board: config.board, goalAmount: config.managed.goal.amount, data, cellProfit,
     }));
     // Monday is the second data source for the sheet: write its MTD Spend into blank/$0
