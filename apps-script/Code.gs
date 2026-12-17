@@ -149,11 +149,20 @@ function countEvent_(acts, label, acct) {
   return 0;
 }
 
-// Insights call that also asks for Meta's "results" column; retries without it if the API rejects the field.
+// Campaign-level insights (so each campaign's own "Results" column counts), all pages. Returns an array of rows.
+// Retries without the results field if the API rejects it.
 function insights_(acct, params) {
-  const base = 'act_' + acct.id + '/insights?fields=spend,actions';
-  try { return graph_(base + ',results&' + params, acct.token); }
-  catch (e) { return graph_(base + '&' + params, acct.token); }
+  const base = 'act_' + acct.id + '/insights?level=campaign&limit=500&fields=spend,actions';
+  let r;
+  try { r = graph_(base + ',results&' + params, acct.token); }
+  catch (e) { r = graph_(base + '&' + params, acct.token); }
+  const rows = (r.data || []).slice();
+  while (r.paging && r.paging.next) {
+    r = JSON.parse(UrlFetchApp.fetch(r.paging.next, { muteHttpExceptions: true }).getContentText());
+    if (r.error) break;
+    (r.data || []).forEach(x => rows.push(x));
+  }
+  return rows;
 }
 
 // Meta's own "Results" column value for a row (the campaign objective's result).
@@ -165,11 +174,10 @@ function monthToDate_(accts, label) {
   let spend = 0, results = 0;
   accts.forEach(acct => {
     try {
-      const r = insights_(acct, 'date_preset=this_month');
-      const d = (r.data || [])[0];
-      if (!d) return;
-      spend += Number(d.spend) || 0;
-      results += countResults_(d.actions || [], label, acct, d);
+      insights_(acct, 'date_preset=this_month').forEach(d => {
+        spend += Number(d.spend) || 0;
+        results += countResults_(d.actions || [], label, acct, d);
+      });
     } catch (e) { Logger.log(acct.name + ': ' + e.message); }
   });
   return { spend: spend, results: results };
@@ -249,8 +257,8 @@ function refreshSpendDaily() {
     const byDate = {};
     findAccounts_(a, accounts).forEach(acct => {
       try {
-        const r = insights_(acct, 'time_increment=1&limit=100&time_range=' + encodeURIComponent(range));
-        (r.data || []).forEach(d => {
+        const r = insights_(acct, 'time_increment=1&time_range=' + encodeURIComponent(range));
+        r.forEach(d => {
           const e = byDate[d.date_start] || (byDate[d.date_start] = { spend: 0, results: 0 });
           e.spend += Number(d.spend) || 0;
           e.results += countResults_(d.actions || [], a, acct, d);
@@ -293,10 +301,11 @@ function debugConversions() {
     if (!found.length) { Logger.log(label + ': ad account not found by any token'); return; }
     found.forEach(a => {
       try {
-        const r = insights_(a, 'date_preset=last_7d');
-        const d = (r.data || [])[0] || {};
-        const acts = d.actions || [];
-        Logger.log(label + ' | ' + a.name + ' | spend ' + d.spend + ' | counted "' + CONFIG.accounts[label].event + '" = ' + countResults_(acts, label, a, d) +
+        const rows = insights_(a, 'date_preset=last_7d');
+        let spend = 0, counted = 0;
+        rows.forEach(d => { spend += Number(d.spend) || 0; counted += countResults_(d.actions || [], label, a, d); });
+        const acts = (rows[0] && rows[0].actions) || [];
+        Logger.log(label + ' | ' + a.name + ' | ' + rows.length + ' campaigns | spend ' + spend.toFixed(2) + ' | counted "' + CONFIG.accounts[label].event + '" = ' + counted +
           '\n  ACTIONS: ' + JSON.stringify(acts.map(x => x.action_type + '=' + x.value)) +
           '\n  CUSTOM CONVERSIONS: ' + JSON.stringify(customConversions_(a)));
       } catch (e) { Logger.log(label + ' ERROR ' + e.message); }
