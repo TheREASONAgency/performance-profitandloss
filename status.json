@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:56:14.101Z",
+  "generatedAt": "2026-12-17T00:34:29.991Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -424,11 +424,11 @@
         "profit": 10166,
         "live": true,
         "lastEntry": "2026-12-14",
-        "daysElapsed": 16,
+        "daysElapsed": 17,
         "dailyTarget": 1666.6666666666667,
-        "expectedToDate": 26666.666666666668,
-        "delta": -16500.666666666668,
-        "pacingPct": 38.122499999999995,
+        "expectedToDate": 28333.333333333336,
+        "delta": -18167.333333333336,
+        "pacingPct": 35.879999999999995,
         "status": "off_track"
       },
       {
@@ -536,9 +536,9 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-16T14:50:20Z",
+    "dataUpdated": "2026-12-17T00:34:13Z",
     "monthLabel": "December 2026",
-    "daysElapsed": 16,
+    "daysElapsed": 17,
     "daysBasis": 30,
     "warnings": []
   },
@@ -548,11 +548,11 @@
       "headlineTarget": 760000,
       "progressTarget": 240000,
       "qtdPl": 77969,
-      "daysElapsed": 77,
+      "daysElapsed": 78,
       "daysInQuarter": 92,
-      "proratedTarget": 200869.5652173913,
+      "proratedTarget": 203478.26086956522,
       "progressPct": 32.48708333333333,
-      "pacingPct": 38.81573593073593,
+      "pacingPct": 38.31809829059829,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
@@ -610,9 +610,9 @@
             "row": 6,
             "cells": [
               "$100,000",
-              "$18,305.81",
+              "$18,762.31",
               "$65",
-              "$117"
+              "N/A"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -624,14 +624,13 @@
             },
             "filled": [
               {
-                "col": 3,
-                "source": "Monday (L7D CPA)",
-                "value": 117
+                "col": 1,
+                "source": "Meta (MTD spend)"
               },
               {
-                "col": 1,
-                "source": "Monday (MTD Spend)",
-                "value": 18305.81
+                "col": 3,
+                "source": "Meta L7D CPA (display)",
+                "value": null
               }
             ]
           },
@@ -667,9 +666,9 @@
             "row": 8,
             "cells": [
               "$100,000",
-              "$16,847.88",
+              "$26,549.30",
               "$30 CPL",
-              "$22.03"
+              "$127.98"
             ],
             "raw": "On Track",
             "extra": "",
@@ -681,14 +680,13 @@
             },
             "filled": [
               {
-                "col": 3,
-                "source": "Monday (L7D CPA)",
-                "value": 22.03
+                "col": 1,
+                "source": "Meta (MTD spend)"
               },
               {
-                "col": 1,
-                "source": "Monday (MTD Spend)",
-                "value": 16847.88
+                "col": 3,
+                "source": "Meta L7D CPA (display)",
+                "value": 127.97848101265822
               }
             ]
           },
@@ -946,7 +944,7 @@
             "row": 27,
             "cells": [
               "$65",
-              "$593.54",
+              "N/A",
               "$20,000",
               "$3,643.35"
             ],
@@ -961,8 +959,8 @@
             "filled": [
               {
                 "col": 1,
-                "source": "Monday (L7D CPA)",
-                "value": 593.54
+                "source": "Meta L7D CPA (display)",
+                "value": null
               },
               {
                 "col": 3,
