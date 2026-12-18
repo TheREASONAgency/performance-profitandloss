@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:05:36.608Z",
+  "generatedAt": "2026-12-18T18:40:20.052Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -705,11 +705,11 @@
               "$150",
               "$924"
             ],
-            "raw": "On Track",
+            "raw": "Off Track",
             "extra": "1",
             "toggle": {
               "cell": "F10",
-              "state": "on",
+              "state": "off",
               "countCell": "G10",
               "count": 1
             },
@@ -872,11 +872,11 @@
               "$20,000",
               "$24,719.47"
             ],
-            "raw": "On Track",
+            "raw": "Off Track",
             "extra": "1",
             "toggle": {
               "cell": "F24",
-              "state": "on",
+              "state": "off",
               "countCell": "G24",
               "count": 1
             },
