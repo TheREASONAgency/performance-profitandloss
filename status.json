@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:33:46.884Z",
+  "generatedAt": "2026-12-18T09:07:19.094Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -23,32 +23,18 @@
     "ok": true,
     "rows": [
       {
-        "id": "12968522996",
-        "name": "EDE ($200)",
-        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12968522996",
+        "id": "12409786926",
+        "name": "GAL (<$400)",
+        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12409786926",
         "platform": "Meta",
         "group": "Break/Fix HQ",
         "status": "off_track",
         "rawLabel": "Over",
-        "cpaTarget": 200,
+        "cpaTarget": 400,
         "cpaToday": null,
-        "cpaL7d": 1165.71,
-        "cpaGap": 965.71,
-        "adSpend": 4670.82
-      },
-      {
-        "id": "13358920419",
-        "name": "REV RH ($65)",
-        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/13358920419",
-        "platform": "Meta",
-        "group": "Break/Fix HQ",
-        "status": "off_track",
-        "rawLabel": "Over",
-        "cpaTarget": 65,
-        "cpaToday": null,
-        "cpaL7d": 593.54,
-        "cpaGap": 528.54,
-        "adSpend": 2737.72
+        "cpaL7d": 1188.13,
+        "cpaGap": 788.1300000000001,
+        "adSpend": 5840.17
       },
       {
         "id": "13097050406",
@@ -63,20 +49,6 @@
         "cpaL7d": null,
         "cpaGap": null,
         "adSpend": null
-      },
-      {
-        "id": "12409786926",
-        "name": "GAL (<$400)",
-        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12409786926",
-        "platform": "Meta",
-        "group": "Break/Fix HQ",
-        "status": "paused",
-        "rawLabel": "N/A",
-        "cpaTarget": 400,
-        "cpaToday": null,
-        "cpaL7d": null,
-        "cpaGap": null,
-        "adSpend": 5840.17
       },
       {
         "id": "12703976002",
@@ -149,20 +121,6 @@
         "adSpend": null
       },
       {
-        "id": "12414815129",
-        "name": "WIN ($325)",
-        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12414815129",
-        "platform": "Meta",
-        "group": "Break/Fix HQ",
-        "status": "paused",
-        "rawLabel": "N/A",
-        "cpaTarget": 325,
-        "cpaToday": null,
-        "cpaL7d": 362.11,
-        "cpaGap": 37.110000000000014,
-        "adSpend": 4685.31
-      },
-      {
         "id": "12501823440",
         "name": "YMD ($350)",
         "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12501823440",
@@ -205,6 +163,20 @@
         "adSpend": null
       },
       {
+        "id": "12968522996",
+        "name": "EDE ($200)",
+        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12968522996",
+        "platform": "Meta",
+        "group": "Break/Fix HQ",
+        "status": "unknown",
+        "rawLabel": "CPA Trending Down",
+        "cpaTarget": 200,
+        "cpaToday": null,
+        "cpaL7d": 470.82,
+        "cpaGap": 270.82,
+        "adSpend": 4670.82
+      },
+      {
         "id": "13276477296",
         "name": "GAL (<$400)",
         "url": "https://reason-agency.monday.com/boards/9386705349/pulses/13276477296",
@@ -245,13 +217,41 @@
         "cpaL7d": null,
         "cpaGap": null,
         "adSpend": null
+      },
+      {
+        "id": "13358920419",
+        "name": "REV RH ($65)",
+        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/13358920419",
+        "platform": "Meta",
+        "group": "Break/Fix HQ",
+        "status": "unknown",
+        "rawLabel": "CPA Trending Down",
+        "cpaTarget": 65,
+        "cpaToday": null,
+        "cpaL7d": 90.04,
+        "cpaGap": 25.040000000000006,
+        "adSpend": 2737.72
+      },
+      {
+        "id": "12414815129",
+        "name": "WIN ($325)",
+        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12414815129",
+        "platform": "Meta",
+        "group": "Break/Fix HQ",
+        "status": "unknown",
+        "rawLabel": "CPA Trending Down",
+        "cpaTarget": 325,
+        "cpaToday": null,
+        "cpaL7d": 375.97,
+        "cpaGap": 50.97000000000003,
+        "adSpend": 4685.31
       }
     ],
     "counts": {
       "on_track": 0,
-      "off_track": 2,
-      "paused": 11,
-      "unknown": 3
+      "off_track": 1,
+      "paused": 9,
+      "unknown": 6
     }
   },
   "managed": {
@@ -424,11 +424,11 @@
         "profit": 13004,
         "live": true,
         "lastEntry": "2026-12-16",
-        "daysElapsed": 17,
+        "daysElapsed": 18,
         "dailyTarget": 1666.6666666666667,
-        "expectedToDate": 28333.333333333336,
-        "delta": -15329.333333333336,
-        "pacingPct": 45.89647058823529,
+        "expectedToDate": 30000,
+        "delta": -16996,
+        "pacingPct": 43.346666666666664,
         "status": "off_track"
       },
       {
@@ -536,9 +536,9 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-17T15:33:32Z",
+    "dataUpdated": "2026-12-18T09:07:02Z",
     "monthLabel": "December 2026",
-    "daysElapsed": 17,
+    "daysElapsed": 18,
     "daysBasis": 30,
     "warnings": []
   },
@@ -548,11 +548,11 @@
       "headlineTarget": 760000,
       "progressTarget": 240000,
       "qtdPl": 80807,
-      "daysElapsed": 78,
+      "daysElapsed": 79,
       "daysInQuarter": 92,
-      "proratedTarget": 203478.26086956522,
+      "proratedTarget": 206086.95652173914,
       "progressPct": 33.669583333333335,
-      "pacingPct": 39.712841880341884,
+      "pacingPct": 39.21014767932489,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
@@ -567,10 +567,10 @@
       ]
     },
     "accounts": {
-      "active": 9,
+      "active": 8,
       "onTrack": 4,
-      "offTrack": 5,
-      "paused": 19,
+      "offTrack": 4,
+      "paused": 17,
       "total": 32
     }
   },
@@ -993,7 +993,7 @@
             "cells": [
               "TBD",
               "N/A",
-              "",
+              "$20,000",
               ""
             ],
             "raw": "On Hold",
@@ -1035,8 +1035,8 @@
             "total": false,
             "row": 35,
             "cells": [
-              "$7,500",
-              "0",
+              "$15,000",
+              "1",
               "1",
               "280",
               "70"
@@ -1211,10 +1211,10 @@
             "row": 48,
             "cells": [
               "1",
-              "0",
+              "1",
               "$7,500",
-              "$0",
-              "2"
+              "$7,500",
+              "3"
             ],
             "raw": "Off Track",
             "extra": "1",
@@ -1233,8 +1233,8 @@
               "6",
               "0",
               "$57,500",
-              "$7,500",
-              "4"
+              "$15,000",
+              "5"
             ],
             "raw": "Off Track",
             "extra": "8",
