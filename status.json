@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:19:23.415Z",
+  "generatedAt": "2026-12-21T14:37:15.345Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -32,8 +32,8 @@
         "rawLabel": "Over",
         "cpaTarget": 400,
         "cpaToday": null,
-        "cpaL7d": 1188.13,
-        "cpaGap": 788.1300000000001,
+        "cpaL7d": null,
+        "cpaGap": null,
         "adSpend": 5840.17
       },
       {
@@ -172,8 +172,8 @@
         "rawLabel": "CPA Trending Down",
         "cpaTarget": 200,
         "cpaToday": null,
-        "cpaL7d": 470.82,
-        "cpaGap": 270.82,
+        "cpaL7d": null,
+        "cpaGap": null,
         "adSpend": 4670.82
       },
       {
@@ -228,8 +228,8 @@
         "rawLabel": "CPA Trending Down",
         "cpaTarget": 65,
         "cpaToday": null,
-        "cpaL7d": 90.04,
-        "cpaGap": 25.040000000000006,
+        "cpaL7d": null,
+        "cpaGap": null,
         "adSpend": 2737.72
       },
       {
@@ -242,8 +242,8 @@
         "rawLabel": "CPA Trending Down",
         "cpaTarget": 325,
         "cpaToday": null,
-        "cpaL7d": 375.97,
-        "cpaGap": 50.97000000000003,
+        "cpaL7d": null,
+        "cpaGap": null,
         "adSpend": 4685.31
       }
     ],
@@ -287,7 +287,7 @@
         "status": "off_track",
         "rawLabel": "Over",
         "cpaTarget": 224,
-        "cpaToday": 246.99,
+        "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
         "adSpend": null,
@@ -308,7 +308,7 @@
         "status": "on_track",
         "rawLabel": "On Target",
         "cpaTarget": 300,
-        "cpaToday": 157.18,
+        "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
         "adSpend": null,
@@ -329,7 +329,7 @@
         "status": "on_track",
         "rawLabel": "On Target",
         "cpaTarget": 300,
-        "cpaToday": 178.23,
+        "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
         "adSpend": null,
@@ -350,7 +350,7 @@
         "status": "on_track",
         "rawLabel": "On Target",
         "cpaTarget": 650,
-        "cpaToday": 506.14,
+        "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
         "adSpend": null,
@@ -371,7 +371,7 @@
         "status": "on_track",
         "rawLabel": "On Target",
         "cpaTarget": 250,
-        "cpaToday": 136.51,
+        "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
         "adSpend": null,
@@ -430,6 +430,22 @@
         "delta": -9578,
         "pacingPct": 72.63428571428572,
         "status": "off_track"
+      },
+      {
+        "id": "rory:Keeps - Ed",
+        "name": "Keeps - Ed",
+        "buyer": "Rory",
+        "platform": "Meta",
+        "monthlyTarget": 75000,
+        "profit": 66105,
+        "live": true,
+        "lastEntry": "2026-12-21",
+        "daysElapsed": 21,
+        "dailyTarget": 2500,
+        "expectedToDate": 52500,
+        "delta": 13605,
+        "pacingPct": 125.91428571428571,
+        "status": "on_track"
       },
       {
         "id": "kurt:AltRx",
@@ -531,12 +547,12 @@
       }
     ],
     "counts": {
-      "on_track": 0,
+      "on_track": 1,
       "off_track": 1,
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-21T14:18:41Z",
+    "dataUpdated": "2026-12-21T14:36:59Z",
     "monthLabel": "December 2026",
     "daysElapsed": 21,
     "daysBasis": 30,
@@ -567,11 +583,11 @@
       ]
     },
     "accounts": {
-      "active": 8,
-      "onTrack": 4,
+      "active": 9,
+      "onTrack": 5,
       "offTrack": 4,
       "paused": 17,
-      "total": 32
+      "total": 33
     }
   },
   "board": {
