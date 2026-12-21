@@ -120,11 +120,31 @@ function customConversions_(acct) {
 }
 
 // Conversions for one day/period of one account: the event set for the label in CONFIG.accounts.
-function countResults_(acts, label, acct, row) {
-  const n = countEvent_(acts, label, acct);
-  if (n > 0) return n;
-  for (const t of CONFIG.resultActions) { const h = acts.find(x => x.action_type === t); if (h && Number(h.value) > 0) return Number(h.value); }
-  return row ? resultsCol_(row) : 0;
+// Conversions per row (campaign / campaign-day) of one account. The counting method is chosen once for the whole
+// account so campaigns are never mixed: the configured event if any campaign has it, else purchases, else Meta's
+// own Results column.
+function rowCounts_(rows, label, acct) {
+  const ev = rows.map(d => countEvent_(d.actions || [], label, acct));
+  if (ev.some(n => n > 0)) return ev;
+  const cfg = acctCfg_(label);
+  if (cfg && cfg.event) {
+    // Named event with no action match: use Meta's Results column, but only for campaigns whose result IS that event
+    // (judged by the result's indicator). If Meta gives no indicator at all, the whole column is used.
+    const key = norm_(cfg.event), cc = customConversions_(acct);
+    const ind = rows.map(d => String((d.results && d.results[0] && d.results[0].indicator) || ''));
+    if (ind.every(x => !x)) return rows.map(resultsCol_);
+    return rows.map((d, i) => {
+      const m = /custom\.(\d+)/.exec(ind[i]);
+      const nm = m ? cc[m[1]] : '';
+      return (norm_(ind[i]).indexOf(key) >= 0 || (nm && norm_(nm).indexOf(key) >= 0)) ? resultsCol_(d) : 0;
+    });
+  }
+  const pu = rows.map(d => {
+    for (const t of CONFIG.resultActions) { const h = (d.actions || []).find(x => x.action_type === t); if (h) return Number(h.value) || 0; }
+    return 0;
+  });
+  if (pu.some(n => n > 0)) return pu;
+  return rows.map(resultsCol_);
 }
 
 function countEvent_(acts, label, acct) {
@@ -179,10 +199,9 @@ function monthToDate_(accts, label) {
   let spend = 0, results = 0;
   accts.forEach(acct => {
     try {
-      insights_(acct, 'date_preset=this_month').forEach(d => {
-        spend += Number(d.spend) || 0;
-        results += countResults_(d.actions || [], label, acct, d);
-      });
+      const rows = insights_(acct, 'date_preset=this_month');
+      const cnt = rowCounts_(rows, label, acct);
+      rows.forEach((d, i) => { spend += Number(d.spend) || 0; results += cnt[i]; });
     } catch (e) { Logger.log(acct.name + ': ' + e.message); }
   });
   return { spend: spend, results: results };
@@ -263,10 +282,11 @@ function refreshSpendDaily() {
     findAccounts_(a, accounts).forEach(acct => {
       try {
         const r = insights_(acct, 'time_increment=1&time_range=' + encodeURIComponent(range));
-        r.forEach(d => {
+        const cnt = rowCounts_(r, a, acct);
+        r.forEach((d, i) => {
           const e = byDate[d.date_start] || (byDate[d.date_start] = { spend: 0, results: 0 });
           e.spend += Number(d.spend) || 0;
-          e.results += countResults_(d.actions || [], a, acct, d);
+          e.results += cnt[i];
         });
       } catch (e) { Logger.log(a + ' / ' + acct.name + ': ' + e.message); }
     });
@@ -307,11 +327,15 @@ function debugConversions() {
     found.forEach(a => {
       try {
         const rows = insights_(a, 'date_preset=last_7d');
+        const cnt = rowCounts_(rows, label, a);
         let spend = 0, counted = 0;
-        rows.forEach(d => { spend += Number(d.spend) || 0; counted += countResults_(d.actions || [], label, a, d); });
-        const acts = (rows[0] && rows[0].actions) || [];
+        rows.forEach((d, i) => { spend += Number(d.spend) || 0; counted += cnt[i]; });
+        const tot = {};
+        rows.forEach(d => (d.actions || []).forEach(x => { tot[x.action_type] = (tot[x.action_type] || 0) + (Number(x.value) || 0); }));
+        const keep = Object.keys(tot).filter(k => /custom|purchase|lead|registration|step|to_|conversion\.|complete/i.test(k) && !/post_|page_|video|like|comment|link_click|landing/i.test(k));
         Logger.log(label + ' | ' + a.name + ' | ' + rows.length + ' campaigns | spend ' + spend.toFixed(2) + ' | counted "' + CONFIG.accounts[label].event + '" = ' + counted +
-          '\n  ACTIONS: ' + JSON.stringify(acts.map(x => x.action_type + '=' + x.value)) +
+          '\n  CONVERSION ACTION TOTALS (all campaigns): ' + JSON.stringify(keep.map(k => k + '=' + tot[k])) +
+          '\n  RESULTS COLUMN per campaign (spend, results, indicator): ' + JSON.stringify(rows.filter(d => Number(d.spend) > 0).map(d => [Math.round(d.spend), resultsCol_(d), (d.results && d.results[0] && d.results[0].indicator) || '', cnt[rows.indexOf(d)]])) +
           '\n  CUSTOM CONVERSIONS: ' + JSON.stringify(customConversions_(a)));
       } catch (e) { Logger.log(label + ' ERROR ' + e.message); }
     });
