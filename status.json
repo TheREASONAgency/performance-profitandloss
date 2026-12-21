@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:51:11.158Z",
+  "generatedAt": "2026-12-21T21:51:34.318Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -23,20 +23,6 @@
     "ok": true,
     "rows": [
       {
-        "id": "12409786926",
-        "name": "GAL (<$400)",
-        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12409786926",
-        "platform": "Meta",
-        "group": "Break/Fix HQ",
-        "status": "off_track",
-        "rawLabel": "Over",
-        "cpaTarget": 400,
-        "cpaToday": null,
-        "cpaL7d": null,
-        "cpaGap": null,
-        "adSpend": 5840.17
-      },
-      {
         "id": "13097050406",
         "name": "DME_NAD+ ($280) (ADV + PT)",
         "url": "https://reason-agency.monday.com/boards/9386705349/pulses/13097050406",
@@ -49,6 +35,20 @@
         "cpaL7d": null,
         "cpaGap": null,
         "adSpend": null
+      },
+      {
+        "id": "12409786926",
+        "name": "GAL (<$400)",
+        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12409786926",
+        "platform": "Meta",
+        "group": "Break/Fix HQ",
+        "status": "paused",
+        "rawLabel": "N/A",
+        "cpaTarget": 400,
+        "cpaToday": null,
+        "cpaL7d": null,
+        "cpaGap": null,
+        "adSpend": 5840.17
       },
       {
         "id": "12703976002",
@@ -119,6 +119,20 @@
         "cpaL7d": null,
         "cpaGap": null,
         "adSpend": null
+      },
+      {
+        "id": "12414815129",
+        "name": "WIN ($325)",
+        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12414815129",
+        "platform": "Meta",
+        "group": "Break/Fix HQ",
+        "status": "paused",
+        "rawLabel": "N/A",
+        "cpaTarget": 325,
+        "cpaToday": null,
+        "cpaL7d": null,
+        "cpaGap": null,
+        "adSpend": 4685.31
       },
       {
         "id": "12501823440",
@@ -231,27 +245,13 @@
         "cpaL7d": null,
         "cpaGap": null,
         "adSpend": 2737.72
-      },
-      {
-        "id": "12414815129",
-        "name": "WIN ($325)",
-        "url": "https://reason-agency.monday.com/boards/9386705349/pulses/12414815129",
-        "platform": "Meta",
-        "group": "Break/Fix HQ",
-        "status": "unknown",
-        "rawLabel": "CPA Trending Down",
-        "cpaTarget": 325,
-        "cpaToday": null,
-        "cpaL7d": null,
-        "cpaGap": null,
-        "adSpend": 4685.31
       }
     ],
     "counts": {
       "on_track": 0,
-      "off_track": 1,
-      "paused": 9,
-      "unknown": 6
+      "off_track": 0,
+      "paused": 11,
+      "unknown": 5
     }
   },
   "managed": {
@@ -583,10 +583,10 @@
       ]
     },
     "accounts": {
-      "active": 9,
+      "active": 8,
       "onTrack": 5,
-      "offTrack": 4,
-      "paused": 17,
+      "offTrack": 3,
+      "paused": 19,
       "total": 33
     }
   },
@@ -826,11 +826,11 @@
               "$20,000",
               "$16,450.09"
             ],
-            "raw": "On Track",
+            "raw": "On Hold",
             "extra": "1",
             "toggle": {
               "cell": "F22",
-              "state": "on",
+              "state": "hold",
               "countCell": "G22",
               "count": 1
             },
@@ -857,11 +857,11 @@
               "$20,000",
               "$24,719.47"
             ],
-            "raw": "Off Track",
+            "raw": "On Hold",
             "extra": "1",
             "toggle": {
               "cell": "F23",
-              "state": "off",
+              "state": "hold",
               "countCell": "G23",
               "count": 1
             },
@@ -945,13 +945,13 @@
               "$20,000",
               "$3,643.35"
             ],
-            "raw": "Off Track",
-            "extra": "1",
+            "raw": "On Track",
+            "extra": "2",
             "toggle": {
               "cell": "F26",
-              "state": "off",
+              "state": "on",
               "countCell": "G26",
-              "count": 1
+              "count": 2
             },
             "filled": [
               {
@@ -1019,7 +1019,7 @@
               "1",
               "1",
               "350",
-              "70"
+              "79"
             ],
             "raw": "12",
             "extra": "",
@@ -1079,7 +1079,7 @@
               "2",
               "4",
               "350",
-              "70"
+              "79"
             ],
             "raw": "",
             "extra": "",
