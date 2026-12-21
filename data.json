@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T14:14:50Z",
+  "lastUpdated": "2026-12-21T14:18:41Z",
   "currentMonth": "2026-12",
   "monthLabel": "December 2026",
   "dayOfMonth": 21,
@@ -214,11 +214,12 @@
           "status": "Active",
           "lastEntry": "2026-12-21",
           "liveThisMonth": true,
-          "type": "cpa",
-          "cpaTarget": null,
-          "purchases": 0,
+          "monthlyTarget": null,
+          "revenue": 270750,
           "adSpend": 204645,
-          "cpa": null
+          "pl": 66105,
+          "proratedTarget": null,
+          "pacingPct": null
         }
       ],
       "sheetId": "1Y9zRlpXSpr2i8WpUNhrEVhCAZV-aNqPPM1sZYnq1ZtQ",
@@ -3033,23 +3034,20 @@
       "status": "complete",
       "accounts": [
         {
+          "buyer": "Rory",
+          "buyerId": "rory",
+          "account": "Keeps - Ed",
+          "revenue": 271035,
+          "adSpend": 201986,
+          "pl": 69049
+        },
+        {
           "buyer": "Travis",
           "buyerId": "travis",
           "account": "Keeps",
           "revenue": 126000,
           "adSpend": 110858,
           "pl": 15142
-        },
-        {
-          "buyer": "Rory",
-          "buyerId": "rory",
-          "account": "Keeps - Ed",
-          "type": "cpa",
-          "purchases": 0,
-          "adSpend": 201986,
-          "cpa": null,
-          "cpaTarget": null,
-          "pl": null
         }
       ]
     },
@@ -3060,23 +3058,20 @@
       "status": "in-progress",
       "accounts": [
         {
+          "buyer": "Rory",
+          "buyerId": "rory",
+          "account": "Keeps - Ed",
+          "revenue": 270750,
+          "adSpend": 204645,
+          "pl": 66105
+        },
+        {
           "buyer": "Travis",
           "buyerId": "travis",
           "account": "Keeps",
           "revenue": 100200,
           "adSpend": 74778,
           "pl": 25422
-        },
-        {
-          "buyer": "Rory",
-          "buyerId": "rory",
-          "account": "Keeps - Ed",
-          "type": "cpa",
-          "purchases": 0,
-          "adSpend": 204645,
-          "cpa": null,
-          "cpaTarget": null,
-          "pl": null
         }
       ]
     }
