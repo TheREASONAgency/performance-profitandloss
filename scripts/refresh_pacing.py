@@ -349,7 +349,7 @@ def collect(service, tracker: list[dict]) -> tuple[dict, dict, dict]:
     """
     monthly: dict = defaultdict(lambda: defaultdict(
         lambda: {"revenue": 0.0, "spend": 0.0, "pl": 0.0, "purchases": 0.0,
-                 "has_data": False}
+                 "has_data": False, "revenue_block": False}
     ))
     daily: dict = defaultdict(lambda: defaultdict(
         lambda: {"revenue": 0.0, "spend": 0.0}
@@ -409,6 +409,9 @@ def collect(service, tracker: list[dict]) -> tuple[dict, dict, dict]:
                     )
                     if touched:
                         bucket["has_data"] = True
+                        if ("revenue" in block["columns"]
+                                or "purchases" not in block["columns"]):
+                            bucket["revenue_block"] = True
                         prior = last_entry.get(key)
                         if prior is None or date > prior:
                             last_entry[key] = date
@@ -592,7 +595,11 @@ def build_payload(tracker: list[dict], monthly: dict, daily: dict,
                 "buyerId": row["buyer_id"],
                 "account": row["account"],
             }
-            if row["type"] == "cpa":
+            # An offer can move from CPA to P&L tracking between months
+            # (Rory/Keeps - Ed, Nov 2026). A month whose block only had
+            # purchases has no revenue to report, so it stays a CPA month
+            # instead of showing its whole spend as a loss.
+            if row["type"] == "cpa" or not bucket.get("revenue_block", True):
                 purchases = int(bucket["purchases"])
                 spend = round(bucket["spend"])
                 record.update(

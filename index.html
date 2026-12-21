@@ -445,16 +445,17 @@ function render(d) {
 
 /* ---------------- Overview ---------------- */
 function renderTiles(d) {
-  let pl = 0, target = 0, active = 0, spend = 0;
+  // Pacing compares only offers that have a target; P&L still counts them all.
+  let pl = 0, paced = 0, target = 0, active = 0, spend = 0;
   d.buyers.forEach(b => b.accounts.forEach(a => {
     if (!a.liveThisMonth) return;
     active++;
     spend += a.adSpend || 0;
     if (a.type === "cpa") return;
     pl += a.pl || 0;
-    if (a.proratedTarget) target += a.proratedTarget;
+    if (a.proratedTarget) { target += a.proratedTarget; paced += a.pl || 0; }
   }));
-  const pace = target ? (pl / target * 100) : null;
+  const pace = target ? (paced / target * 100) : null;
   const holder = document.getElementById("tiles");
   holder.innerHTML = "";
   [
@@ -477,13 +478,13 @@ function renderTiles(d) {
    dormant offer's target inflates the denominator and drags the buyer down
    for something nobody is running. */
 function buyerTotals(b) {
-  let pl = 0, target = 0;
+  let pl = 0, paced = 0, target = 0;
   b.accounts.forEach(a => {
     if (a.type === "cpa" || !a.liveThisMonth) return;
     pl += a.pl || 0;
-    if (a.proratedTarget) target += a.proratedTarget;
+    if (a.proratedTarget) { target += a.proratedTarget; paced += a.pl || 0; }
   });
-  return { pl, target, pace: target ? pl / target * 100 : null };
+  return { pl, target, pace: target ? paced / target * 100 : null };
 }
 
 /* The Overview only shows offers that are live in the active month — decided

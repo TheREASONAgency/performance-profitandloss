@@ -393,5 +393,49 @@ class TestSchedule(unittest.TestCase):
         self.assertFalse(sr.should_run(dt.datetime(2026,11,4,14,tzinfo=self.UTC)))
 
 
+class OfferSwitchesFromCpaToRevenue(unittest.TestCase):
+    """Rory's Keeps - Ed: Purchases/CPA in October, Revenue/P&L from November."""
+
+    def _payload(self, offer_type):
+        grids = {
+            "October | 2026": [
+                ["Keeps - Ed"] * 4,
+                ["DATE", "Purchases", "AD SPEND", "CPA"],
+                ["10/18/2026", "2", "$962", "$480.93"],
+            ],
+            "November | 2026": [
+                ["Keeps ED"] * 4,
+                ["DATE", "Revenue", "AD SPEND", "P/L"],
+                ["11/02/2026", "$5,700.00", "$3,531", "$2,169.17"],
+            ],
+        }
+        tracker = [{
+            "buyer_id": "rory", "buyer_name": "Rory", "sheet_id": "x",
+            "account": "Keeps - Ed", "label_key": rp.normalize("Keeps - Ed"),
+            "status": "Active", "type": offer_type,
+            "monthly_target": None, "cpa_target": None,
+        }]
+        original = rp.fetch_all_tabs
+        rp.fetch_all_tabs = lambda service, sheet_id: grids
+        try:
+            data = rp.collect(None, tracker)
+        finally:
+            rp.fetch_all_tabs = original
+        return rp.build_payload(tracker, *data, dt.date(2026, 11, 3))
+
+    def test_revenue_months_are_pl_and_purchase_months_stay_cpa(self):
+        p = self._payload("pl")
+        live = p["buyers"][0]["accounts"][0]
+        self.assertEqual((live["revenue"], live["adSpend"], live["pl"]),
+                         (5700, 3531, 2169))
+        by_month = {m["month"]: m["accounts"][0] for m in p["months"]
+                    if m["accounts"]}
+        self.assertEqual(by_month["2026-10"]["type"], "cpa")
+        self.assertEqual(by_month["2026-10"]["cpa"], 481)
+        self.assertIsNone(by_month["2026-10"]["pl"])
+        self.assertNotIn("type", by_month["2026-11"])
+        self.assertEqual(by_month["2026-11"]["pl"], 2169)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
