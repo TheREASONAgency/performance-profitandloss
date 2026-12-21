@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:40:20.052Z",
+  "generatedAt": "2026-12-21T09:07:38.424Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -421,14 +421,14 @@
         "buyer": "Travis",
         "platform": "Meta",
         "monthlyTarget": 50000,
-        "profit": 13004,
+        "profit": 25422,
         "live": true,
-        "lastEntry": "2026-12-16",
-        "daysElapsed": 18,
+        "lastEntry": "2026-12-20",
+        "daysElapsed": 21,
         "dailyTarget": 1666.6666666666667,
-        "expectedToDate": 30000,
-        "delta": -16996,
-        "pacingPct": 43.346666666666664,
+        "expectedToDate": 35000,
+        "delta": -9578,
+        "pacingPct": 72.63428571428572,
         "status": "off_track"
       },
       {
@@ -536,9 +536,9 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-18T15:05:17Z",
+    "dataUpdated": "2026-12-21T09:07:20Z",
     "monthLabel": "December 2026",
-    "daysElapsed": 18,
+    "daysElapsed": 21,
     "daysBasis": 30,
     "warnings": []
   },
@@ -547,12 +547,12 @@
       "label": "Q4 2026",
       "headlineTarget": 760000,
       "progressTarget": 240000,
-      "qtdPl": 80807,
-      "daysElapsed": 79,
+      "qtdPl": 93225,
+      "daysElapsed": 82,
       "daysInQuarter": 92,
-      "proratedTarget": 206086.95652173914,
-      "progressPct": 33.669583333333335,
-      "pacingPct": 39.21014767932489,
+      "proratedTarget": 213913.04347826086,
+      "progressPct": 38.84375,
+      "pacingPct": 43.58079268292683,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
@@ -610,9 +610,9 @@
             "row": 6,
             "cells": [
               "$100,000",
-              "$20,496.63",
+              "$22,350.50",
               "$65",
-              "$12.49"
+              "$10.68"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -630,57 +630,26 @@
               {
                 "col": 3,
                 "source": "Meta L7D CPA (display)",
-                "value": 12.48568345323741
-              }
-            ]
-          },
-          {
-            "label": "LFA",
-            "total": false,
-            "row": 7,
-            "cells": [
-              "$100,000",
-              "$16,590",
-              "$350 CPMQL",
-              "$302"
-            ],
-            "raw": "On Track",
-            "extra": "1",
-            "toggle": {
-              "cell": "F7",
-              "state": "on",
-              "countCell": "G7",
-              "count": 1
-            },
-            "filled": [
-              {
-                "col": 3,
-                "source": "Monday (L7D CPA)",
-                "value": 302
-              },
-              {
-                "col": 1,
-                "source": "Monday (MTD Spend)",
-                "value": 16590
+                "value": 10.679619565217392
               }
             ]
           },
           {
             "label": "UAC",
             "total": false,
-            "row": 8,
+            "row": 7,
             "cells": [
               "$100,000",
-              "$30,729.93",
+              "$33,282.72",
               "$30 CPL",
-              "$22.88"
+              "$23.45"
             ],
             "raw": "On Track",
             "extra": "",
             "toggle": {
-              "cell": "F8",
+              "cell": "F7",
               "state": "on",
-              "countCell": "G8",
+              "countCell": "G7",
               "count": null
             },
             "filled": [
@@ -691,14 +660,14 @@
               {
                 "col": 3,
                 "source": "Meta L7D CPA (display)",
-                "value": 22.875557986870895
+                "value": 23.45418386491557
               }
             ]
           },
           {
             "label": "ELE",
             "total": false,
-            "row": 10,
+            "row": 9,
             "cells": [
               "$100,000",
               "$3,868.50",
@@ -708,9 +677,9 @@
             "raw": "Off Track",
             "extra": "1",
             "toggle": {
-              "cell": "F10",
+              "cell": "F9",
               "state": "off",
-              "countCell": "G10",
+              "countCell": "G9",
               "count": 1
             },
             "filled": [
@@ -743,67 +712,67 @@
         "toggleCol": 5,
         "toggleHeader": "CPA Stable and Spend Increasing",
         "extraHeader": "",
-        "headerRow": 13,
+        "headerRow": 12,
         "rows": [
           {
             "label": "KEE-HL",
             "total": false,
-            "row": 14,
+            "row": 13,
             "cells": [
               "$40,000",
-              "$13,004",
+              "$25,422",
               "$240",
-              "$229.38"
+              "$190.46"
             ],
             "raw": "On Track",
             "extra": "1",
             "toggle": {
-              "cell": "F14",
+              "cell": "F13",
               "state": "on",
-              "countCell": "G14",
+              "countCell": "G13",
               "count": 1
             },
             "filled": [
               {
                 "col": 1,
                 "source": "P&L tracker",
-                "value": 13004
+                "value": 25422
               },
               {
                 "col": 3,
                 "source": "P&L CPA (display)",
-                "value": 229.3835616438356
+                "value": 190.46052631578948
               }
             ]
           },
           {
             "label": "KEE-ED",
             "total": false,
-            "row": 16,
+            "row": 15,
             "cells": [
               "$40,000",
-              "$48,063.85",
+              "$59,500.68",
               "$240",
-              "$183.05"
+              "$180.55"
             ],
             "raw": "On Track",
             "extra": "",
             "toggle": {
-              "cell": "F16",
+              "cell": "F15",
               "state": "on",
-              "countCell": "G16",
+              "countCell": "G15",
               "count": null
             },
             "filled": [
               {
                 "col": 1,
                 "source": "P&L tracker",
-                "value": 48063.85
+                "value": 59500.68
               },
               {
                 "col": 3,
                 "source": "P&L CPA (display)",
-                "value": 183.05095541401275
+                "value": 180.54775280898878
               }
             ]
           }
@@ -829,31 +798,31 @@
         "toggleCol": 5,
         "toggleHeader": "",
         "extraHeader": "",
-        "headerRow": 22,
+        "headerRow": 21,
         "rows": [
           {
             "label": "GAL",
             "total": false,
-            "row": 23,
+            "row": 22,
             "cells": [
               "$400",
-              "$1,311.75",
+              "$1,640.28",
               "$20,000",
               "$16,450.09"
             ],
             "raw": "On Track",
             "extra": "1",
             "toggle": {
-              "cell": "F23",
+              "cell": "F22",
               "state": "on",
-              "countCell": "G23",
+              "countCell": "G22",
               "count": 1
             },
             "filled": [
               {
                 "col": 1,
                 "source": "Meta L7D CPA (display)",
-                "value": 1311.75
+                "value": 1640.28
               },
               {
                 "col": 3,
@@ -865,26 +834,26 @@
           {
             "label": "WIN",
             "total": false,
-            "row": 24,
+            "row": 23,
             "cells": [
               "$325",
-              "$68.02",
+              "$72.88",
               "$20,000",
               "$24,719.47"
             ],
             "raw": "Off Track",
             "extra": "1",
             "toggle": {
-              "cell": "F24",
+              "cell": "F23",
               "state": "off",
-              "countCell": "G24",
+              "countCell": "G23",
               "count": 1
             },
             "filled": [
               {
                 "col": 1,
                 "source": "Meta L7D CPA (display)",
-                "value": 68.02166666666666
+                "value": 72.88416666666667
               },
               {
                 "col": 3,
@@ -896,7 +865,7 @@
           {
             "label": "HUM",
             "total": false,
-            "row": 25,
+            "row": 24,
             "cells": [
               "$320",
               "$577",
@@ -906,9 +875,9 @@
             "raw": "On Hold",
             "extra": "1",
             "toggle": {
-              "cell": "F25",
+              "cell": "F24",
               "state": "hold",
-              "countCell": "G25",
+              "countCell": "G24",
               "count": 1
             },
             "filled": [
@@ -922,26 +891,26 @@
           {
             "label": "EDEN",
             "total": false,
-            "row": 26,
+            "row": 25,
             "cells": [
               "$200",
-              "$729.44",
+              "$516.22",
               "$25,000",
               "$6,297.86"
             ],
             "raw": "On Track",
             "extra": "1",
             "toggle": {
-              "cell": "F26",
+              "cell": "F25",
               "state": "on",
-              "countCell": "G26",
+              "countCell": "G25",
               "count": 1
             },
             "filled": [
               {
                 "col": 1,
                 "source": "Meta L7D CPA (display)",
-                "value": 729.4433333333333
+                "value": 516.22
               },
               {
                 "col": 3,
@@ -953,26 +922,26 @@
           {
             "label": "REV",
             "total": false,
-            "row": 27,
+            "row": 26,
             "cells": [
               "$65",
-              "$184.80",
+              "$190.59",
               "$20,000",
               "$3,643.35"
             ],
             "raw": "Off Track",
             "extra": "1",
             "toggle": {
-              "cell": "F27",
+              "cell": "F26",
               "state": "off",
-              "countCell": "G27",
+              "countCell": "G26",
               "count": 1
             },
             "filled": [
               {
                 "col": 1,
                 "source": "Meta L7D CPA (display)",
-                "value": 184.7957142857143
+                "value": 190.59142857142857
               },
               {
                 "col": 3,
@@ -984,7 +953,7 @@
           {
             "label": "SHED",
             "total": false,
-            "row": 28,
+            "row": 27,
             "cells": [
               "TBD",
               "N/A",
@@ -994,9 +963,9 @@
             "raw": "On Hold",
             "extra": "1",
             "toggle": {
-              "cell": "F28",
+              "cell": "F27",
               "state": "hold",
-              "countCell": "G28",
+              "countCell": "G27",
               "count": 1
             }
           }
@@ -1023,12 +992,12 @@
         "toggleCol": 6,
         "toggleHeader": "Proposals Out",
         "extraHeader": "",
-        "headerRow": 34,
+        "headerRow": 33,
         "rows": [
           {
             "label": "Actual",
             "total": false,
-            "row": 35,
+            "row": 34,
             "cells": [
               "$15,000",
               "1",
@@ -1039,16 +1008,16 @@
             "raw": "12",
             "extra": "",
             "toggle": {
-              "cell": "G35",
+              "cell": "G34",
               "state": null,
-              "countCell": "H35",
+              "countCell": "H34",
               "count": null
             }
           },
           {
             "label": "Target",
             "total": false,
-            "row": 36,
+            "row": 35,
             "cells": [
               "$37,500",
               "2",
@@ -1083,12 +1052,12 @@
         "toggleCol": 6,
         "toggleHeader": "",
         "extraHeader": "",
-        "headerRow": 39,
+        "headerRow": 38,
         "rows": [
           {
             "label": "Actual",
             "total": false,
-            "row": 40,
+            "row": 39,
             "cells": [
               "$39,500",
               "2",
@@ -1103,7 +1072,7 @@
           {
             "label": "Target",
             "total": false,
-            "row": 41,
+            "row": 40,
             "cells": [
               "$122,500",
               "3",
@@ -1138,12 +1107,12 @@
         "toggleCol": 6,
         "toggleHeader": "",
         "extraHeader": "Proposals Out",
-        "headerRow": 44,
+        "headerRow": 43,
         "rows": [
           {
             "label": "HG Retainer",
             "total": false,
-            "row": 45,
+            "row": 44,
             "cells": [
               "4",
               "0",
@@ -1154,16 +1123,16 @@
             "raw": "Off Track",
             "extra": "6",
             "toggle": {
-              "cell": "G45",
+              "cell": "G44",
               "state": "off",
-              "countCell": "H45",
+              "countCell": "H44",
               "count": 6
             }
           },
           {
             "label": "Hybrid Partnership",
             "total": false,
-            "row": 46,
+            "row": 45,
             "cells": [
               "1",
               "1",
@@ -1174,16 +1143,16 @@
             "raw": "Off Track",
             "extra": "0",
             "toggle": {
-              "cell": "G46",
+              "cell": "G45",
               "state": "off",
-              "countCell": "H46",
+              "countCell": "H45",
               "count": 0
             }
           },
           {
             "label": "Ascension",
             "total": false,
-            "row": 47,
+            "row": 46,
             "cells": [
               "1",
               "0",
@@ -1194,16 +1163,16 @@
             "raw": "On Track",
             "extra": "1",
             "toggle": {
-              "cell": "G47",
+              "cell": "G46",
               "state": "on",
-              "countCell": "H47",
+              "countCell": "H46",
               "count": 1
             }
           },
           {
             "label": "PV Lite",
             "total": false,
-            "row": 48,
+            "row": 47,
             "cells": [
               "1",
               "1",
@@ -1214,16 +1183,16 @@
             "raw": "Off Track",
             "extra": "1",
             "toggle": {
-              "cell": "G48",
+              "cell": "G47",
               "state": "off",
-              "countCell": "H48",
+              "countCell": "H47",
               "count": 1
             }
           },
           {
             "label": "Total:",
             "total": true,
-            "row": 49,
+            "row": 48,
             "cells": [
               "6",
               "0",
@@ -1234,9 +1203,9 @@
             "raw": "Off Track",
             "extra": "8",
             "toggle": {
-              "cell": "G49",
+              "cell": "G48",
               "state": "off",
-              "countCell": "H49",
+              "countCell": "H48",
               "count": 8
             }
           }
@@ -1263,12 +1232,12 @@
         "toggleCol": 6,
         "toggleHeader": "",
         "extraHeader": "Proposals Out",
-        "headerRow": 51,
+        "headerRow": 50,
         "rows": [
           {
             "label": "HG Retainer",
             "total": false,
-            "row": 52,
+            "row": 51,
             "cells": [
               "4",
               "0",
@@ -1279,16 +1248,16 @@
             "raw": "Off Track",
             "extra": "6",
             "toggle": {
-              "cell": "G52",
+              "cell": "G51",
               "state": "off",
-              "countCell": "H52",
+              "countCell": "H51",
               "count": 6
             }
           },
           {
             "label": "Hybrid Partnership",
             "total": false,
-            "row": 53,
+            "row": 52,
             "cells": [
               "1",
               "0",
@@ -1299,16 +1268,16 @@
             "raw": "Off Track",
             "extra": "0",
             "toggle": {
-              "cell": "G53",
+              "cell": "G52",
               "state": "off",
-              "countCell": "H53",
+              "countCell": "H52",
               "count": 0
             }
           },
           {
             "label": "Ascension",
             "total": false,
-            "row": 54,
+            "row": 53,
             "cells": [
               "1",
               "1",
@@ -1319,16 +1288,16 @@
             "raw": "On Track",
             "extra": "1",
             "toggle": {
-              "cell": "G54",
+              "cell": "G53",
               "state": "on",
-              "countCell": "H54",
+              "countCell": "H53",
               "count": 1
             }
           },
           {
             "label": "PV Lite",
             "total": false,
-            "row": 55,
+            "row": 54,
             "cells": [
               "1",
               "0",
@@ -1339,16 +1308,16 @@
             "raw": "Off Track",
             "extra": "1",
             "toggle": {
-              "cell": "G55",
+              "cell": "G54",
               "state": "off",
-              "countCell": "H55",
+              "countCell": "H54",
               "count": 1
             }
           },
           {
             "label": "Total:",
             "total": true,
-            "row": 56,
+            "row": 55,
             "cells": [
               "6",
               "1",
@@ -1359,9 +1328,9 @@
             "raw": "Off Track",
             "extra": "8",
             "toggle": {
-              "cell": "G56",
+              "cell": "G55",
               "state": "off",
-              "countCell": "H56",
+              "countCell": "H55",
               "count": 8
             }
           }
@@ -1388,12 +1357,12 @@
         "toggleCol": 6,
         "toggleHeader": "",
         "extraHeader": "",
-        "headerRow": 58,
+        "headerRow": 57,
         "rows": [
           {
             "label": "HG Retainer",
             "total": false,
-            "row": 59,
+            "row": 58,
             "cells": [
               "0",
               "0",
@@ -1404,16 +1373,16 @@
             "raw": "Off Track",
             "extra": "",
             "toggle": {
-              "cell": "G59",
+              "cell": "G58",
               "state": "off",
-              "countCell": "H59",
+              "countCell": "H58",
               "count": null
             }
           },
           {
             "label": "Hybrid Partnership",
             "total": false,
-            "row": 60,
+            "row": 59,
             "cells": [
               "4",
               "0",
@@ -1424,21 +1393,41 @@
             "raw": "",
             "extra": "",
             "toggle": {
-              "cell": "G60",
+              "cell": "G59",
               "state": "off",
-              "countCell": "H60",
+              "countCell": "H59",
               "count": null
             }
           },
           {
             "label": "Ascension",
             "total": false,
-            "row": 61,
+            "row": 60,
             "cells": [
               "3",
               "2",
               "$7,500",
               "$12,500",
+              "2"
+            ],
+            "raw": "On Track",
+            "extra": "",
+            "toggle": {
+              "cell": "G60",
+              "state": "on",
+              "countCell": "H60",
+              "count": null
+            }
+          },
+          {
+            "label": "PV Lite",
+            "total": false,
+            "row": 61,
+            "cells": [
+              "1",
+              "2",
+              "$7,500",
+              "$14,500",
               "2"
             ],
             "raw": "On Track",
@@ -1451,29 +1440,9 @@
             }
           },
           {
-            "label": "PV Lite",
-            "total": false,
-            "row": 62,
-            "cells": [
-              "1",
-              "2",
-              "$7,500",
-              "$14,500",
-              "2"
-            ],
-            "raw": "On Track",
-            "extra": "",
-            "toggle": {
-              "cell": "G62",
-              "state": "on",
-              "countCell": "H62",
-              "count": null
-            }
-          },
-          {
             "label": "Total:",
             "total": true,
-            "row": 63,
+            "row": 62,
             "cells": [
               "6",
               "4",
@@ -1484,9 +1453,9 @@
             "raw": "Off Track",
             "extra": "",
             "toggle": {
-              "cell": "G63",
+              "cell": "G62",
               "state": "off",
-              "countCell": "H63",
+              "countCell": "H62",
               "count": null
             }
           }
@@ -1533,7 +1502,7 @@
     "monthlyResults": [
       {
         "label": "Monthly : October",
-        "row": 65,
+        "row": 64,
         "target": "$154,500",
         "actual": "$135,697",
         "pct": "87.83%",
@@ -1541,7 +1510,7 @@
       },
       {
         "label": "Monthly : November",
-        "row": 66,
+        "row": 65,
         "target": "$179,500",
         "actual": "$140,797",
         "pct": "78.44%",
