@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:51:34.318Z",
+  "generatedAt": "2026-12-22T09:07:35.722Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -424,11 +424,11 @@
         "profit": 25422,
         "live": true,
         "lastEntry": "2026-12-20",
-        "daysElapsed": 21,
+        "daysElapsed": 22,
         "dailyTarget": 1666.6666666666667,
-        "expectedToDate": 35000,
-        "delta": -9578,
-        "pacingPct": 72.63428571428572,
+        "expectedToDate": 36666.66666666667,
+        "delta": -11244.666666666672,
+        "pacingPct": 69.33272727272727,
         "status": "off_track"
       },
       {
@@ -440,11 +440,11 @@
         "profit": 66105,
         "live": true,
         "lastEntry": "2026-12-21",
-        "daysElapsed": 21,
+        "daysElapsed": 22,
         "dailyTarget": 2500,
-        "expectedToDate": 52500,
-        "delta": 13605,
-        "pacingPct": 125.91428571428571,
+        "expectedToDate": 55000,
+        "delta": 11105,
+        "pacingPct": 120.19090909090909,
         "status": "on_track"
       },
       {
@@ -552,9 +552,9 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-21T14:50:52Z",
+    "dataUpdated": "2026-12-22T09:07:17Z",
     "monthLabel": "December 2026",
-    "daysElapsed": 21,
+    "daysElapsed": 22,
     "daysBasis": 30,
     "warnings": []
   },
@@ -564,11 +564,11 @@
       "headlineTarget": 760000,
       "progressTarget": 240000,
       "qtdPl": 228379,
-      "daysElapsed": 82,
+      "daysElapsed": 83,
       "daysInQuarter": 92,
-      "proratedTarget": 213913.04347826086,
+      "proratedTarget": 216521.73913043478,
       "progressPct": 95.15791666666667,
-      "pacingPct": 106.7625406504065,
+      "pacingPct": 105.47624497991967,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
