@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:07:35.722Z",
+  "generatedAt": "2026-12-23T09:08:03.127Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -421,14 +421,14 @@
         "buyer": "Travis",
         "platform": "Meta",
         "monthlyTarget": 50000,
-        "profit": 25422,
+        "profit": 25878,
         "live": true,
-        "lastEntry": "2026-12-20",
-        "daysElapsed": 22,
+        "lastEntry": "2026-12-21",
+        "daysElapsed": 23,
         "dailyTarget": 1666.6666666666667,
-        "expectedToDate": 36666.66666666667,
-        "delta": -11244.666666666672,
-        "pacingPct": 69.33272727272727,
+        "expectedToDate": 38333.333333333336,
+        "delta": -12455.333333333336,
+        "pacingPct": 67.50782608695651,
         "status": "off_track"
       },
       {
@@ -437,14 +437,14 @@
         "buyer": "Rory",
         "platform": "Meta",
         "monthlyTarget": 75000,
-        "profit": 66105,
+        "profit": 68458,
         "live": true,
-        "lastEntry": "2026-12-21",
-        "daysElapsed": 22,
+        "lastEntry": "2026-12-22",
+        "daysElapsed": 23,
         "dailyTarget": 2500,
-        "expectedToDate": 55000,
-        "delta": 11105,
-        "pacingPct": 120.19090909090909,
+        "expectedToDate": 57500,
+        "delta": 10958,
+        "pacingPct": 119.05739130434783,
         "status": "on_track"
       },
       {
@@ -552,9 +552,9 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-22T09:07:17Z",
+    "dataUpdated": "2026-12-23T09:07:24Z",
     "monthLabel": "December 2026",
-    "daysElapsed": 22,
+    "daysElapsed": 23,
     "daysBasis": 30,
     "warnings": []
   },
@@ -563,12 +563,12 @@
       "label": "Q4 2026",
       "headlineTarget": 760000,
       "progressTarget": 240000,
-      "qtdPl": 228379,
-      "daysElapsed": 83,
+      "qtdPl": 231188,
+      "daysElapsed": 84,
       "daysInQuarter": 92,
-      "proratedTarget": 216521.73913043478,
-      "progressPct": 95.15791666666667,
-      "pacingPct": 105.47624497991967,
+      "proratedTarget": 219130.4347826087,
+      "progressPct": 96.32833333333333,
+      "pacingPct": 105.5024603174603,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
@@ -597,7 +597,7 @@
       "label": "Quarterly Goal",
       "row": 2,
       "revenue": "$583,000",
-      "actual": "$421,654",
+      "actual": "$426,595",
       "toggle": {
         "cell": "E2",
         "state": "off"
@@ -626,9 +626,9 @@
             "row": 6,
             "cells": [
               "$100,000",
-              "$23,016.67",
+              "$23,659.28",
               "$65",
-              "$141.98"
+              "$123.71"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -646,7 +646,7 @@
               {
                 "col": 3,
                 "source": "Meta L7D CPA (display)",
-                "value": 141.98200000000003
+                "value": 123.70977777777777
               }
             ]
           },
@@ -656,9 +656,9 @@
             "row": 7,
             "cells": [
               "$100,000",
-              "$34,838.05",
+              "$36,311.57",
               "$30 CPL",
-              "$23.68"
+              "$23.22"
             ],
             "raw": "On Track",
             "extra": "",
@@ -676,7 +676,7 @@
               {
                 "col": 3,
                 "source": "Meta L7D CPA (display)",
-                "value": 23.684701627486437
+                "value": 23.224342857142855
               }
             ]
           },
@@ -686,9 +686,9 @@
             "row": 9,
             "cells": [
               "$100,000",
-              "$3,868.50",
+              "$1,290.51",
               "$150",
-              ""
+              "N/A"
             ],
             "raw": "Off Track",
             "extra": "1",
@@ -701,8 +701,12 @@
             "filled": [
               {
                 "col": 1,
-                "source": "Monday (MTD Spend)",
-                "value": 3868.5
+                "source": "Meta (MTD spend)"
+              },
+              {
+                "col": 3,
+                "source": "Meta L7D CPA (display)",
+                "value": null
               }
             ]
           }
@@ -736,9 +740,9 @@
             "row": 13,
             "cells": [
               "$40,000",
-              "$25,422",
+              "$25,878",
               "$240",
-              "$190.46"
+              "$205.81"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -752,12 +756,12 @@
               {
                 "col": 1,
                 "source": "P&L tracker",
-                "value": 25422
+                "value": 25878
               },
               {
                 "col": 3,
                 "source": "P&L CPA (display)",
-                "value": 190.46052631578948
+                "value": 205.8109756097561
               }
             ]
           },
@@ -767,9 +771,9 @@
             "row": 15,
             "cells": [
               "$40,000",
-              "$66,105.19",
+              "$68,457.92",
               "$240",
-              "$178.71"
+              "$180.61"
             ],
             "raw": "On Track",
             "extra": "",
@@ -783,12 +787,12 @@
               {
                 "col": 1,
                 "source": "P&L tracker",
-                "value": 66105.19
+                "value": 68457.92
               },
               {
                 "col": 3,
                 "source": "P&L CPA (display)",
-                "value": 178.71045576407508
+                "value": 180.61432506887053
               }
             ]
           }
@@ -822,7 +826,7 @@
             "row": 22,
             "cells": [
               "$400",
-              "$1,028.56",
+              "$939.10",
               "$20,000",
               "$16,450.09"
             ],
@@ -838,7 +842,7 @@
               {
                 "col": 1,
                 "source": "Meta L7D CPA (display)",
-                "value": 1028.555
+                "value": 939.095
               },
               {
                 "col": 3,
@@ -853,7 +857,7 @@
             "row": 23,
             "cells": [
               "$325",
-              "$73.73",
+              "$75.40",
               "$20,000",
               "$24,719.47"
             ],
@@ -869,7 +873,7 @@
               {
                 "col": 1,
                 "source": "Meta L7D CPA (display)",
-                "value": 73.73347826086956
+                "value": 75.39521739130434
               },
               {
                 "col": 3,
@@ -910,7 +914,7 @@
             "row": 25,
             "cells": [
               "$200",
-              "$957.76",
+              "$1,006",
               "$25,000",
               "$6,297.86"
             ],
@@ -926,7 +930,7 @@
               {
                 "col": 1,
                 "source": "Meta L7D CPA (display)",
-                "value": 957.7600000000001
+                "value": 1006
               },
               {
                 "col": 3,
@@ -941,7 +945,7 @@
             "row": 26,
             "cells": [
               "$65",
-              "$191.61",
+              "$250.81",
               "$20,000",
               "$3,643.35"
             ],
@@ -957,7 +961,7 @@
               {
                 "col": 1,
                 "source": "Meta L7D CPA (display)",
-                "value": 191.61285714285714
+                "value": 250.81400000000002
               },
               {
                 "col": 3,
@@ -1496,7 +1500,7 @@
           "label": "Quarterly Goal",
           "row": 2,
           "revenue": "$583,000",
-          "actual": "$421,654",
+          "actual": "$426,595",
           "toggle": {
             "cell": "E2",
             "state": "off"
@@ -1507,7 +1511,7 @@
           "label": "Monthly Goal",
           "row": 3,
           "revenue": "$192,000",
-          "actual": "$145,160",
+          "actual": "$150,101",
           "toggle": {
             "cell": "E3",
             "state": "on"
