@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:43:24.144Z",
+  "generatedAt": "2026-12-24T09:07:55.559Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -421,14 +421,14 @@
         "buyer": "Travis",
         "platform": "Meta",
         "monthlyTarget": 50000,
-        "profit": 25878,
+        "profit": 26886,
         "live": true,
-        "lastEntry": "2026-12-21",
-        "daysElapsed": 23,
+        "lastEntry": "2026-12-22",
+        "daysElapsed": 24,
         "dailyTarget": 1666.6666666666667,
-        "expectedToDate": 38333.333333333336,
-        "delta": -12455.333333333336,
-        "pacingPct": 67.50782608695651,
+        "expectedToDate": 40000,
+        "delta": -13114,
+        "pacingPct": 67.215,
         "status": "off_track"
       },
       {
@@ -440,11 +440,11 @@
         "profit": 69526,
         "live": true,
         "lastEntry": "2026-12-23",
-        "daysElapsed": 23,
+        "daysElapsed": 24,
         "dailyTarget": 2500,
-        "expectedToDate": 57500,
-        "delta": 12026,
-        "pacingPct": 120.91478260869566,
+        "expectedToDate": 60000,
+        "delta": 9526,
+        "pacingPct": 115.87666666666667,
         "status": "on_track"
       },
       {
@@ -552,9 +552,9 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-23T14:52:52Z",
+    "dataUpdated": "2026-12-24T09:07:18Z",
     "monthLabel": "December 2026",
-    "daysElapsed": 23,
+    "daysElapsed": 24,
     "daysBasis": 30,
     "warnings": []
   },
@@ -563,12 +563,12 @@
       "label": "Q4 2026",
       "headlineTarget": 760000,
       "progressTarget": 240000,
-      "qtdPl": 232256,
-      "daysElapsed": 84,
+      "qtdPl": 233264,
+      "daysElapsed": 85,
       "daysInQuarter": 92,
-      "proratedTarget": 219130.4347826087,
-      "progressPct": 96.77333333333334,
-      "pacingPct": 105.98984126984125,
+      "proratedTarget": 221739.13043478262,
+      "progressPct": 97.19333333333333,
+      "pacingPct": 105.19749019607842,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
@@ -740,9 +740,9 @@
             "row": 13,
             "cells": [
               "$40,000",
-              "$25,878",
+              "$26,886",
               "$240",
-              "$205.81"
+              "$210.84"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -756,12 +756,12 @@
               {
                 "col": 1,
                 "source": "P&L tracker",
-                "value": 25878
+                "value": 26886
               },
               {
                 "col": 3,
                 "source": "P&L CPA (display)",
-                "value": 205.8109756097561
+                "value": 210.84393063583815
               }
             ]
           },
