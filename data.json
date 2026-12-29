@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-28T09:07:21Z",
+  "lastUpdated": "2026-12-29T09:08:49Z",
   "currentMonth": "2026-12",
   "monthLabel": "December 2026",
-  "dayOfMonth": 28,
+  "dayOfMonth": 29,
   "daysInMonth": 31,
   "currentQuarter": "Q4 2026",
   "currentYear": 2026,
@@ -20,7 +20,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 13548.39,
+          "proratedTarget": 14032.26,
           "pacingPct": 0.0
         },
         {
@@ -32,7 +32,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 13548.39,
+          "proratedTarget": 14032.26,
           "pacingPct": 0.0
         },
         {
@@ -69,14 +69,14 @@
         {
           "name": "Keeps",
           "status": "Active",
-          "lastEntry": "2026-12-26",
+          "lastEntry": "2026-12-28",
           "liveThisMonth": true,
           "monthlyTarget": 40000.0,
-          "revenue": 143100,
-          "adSpend": 109390,
-          "pl": 33710,
-          "proratedTarget": 36129.03,
-          "pacingPct": 93.3
+          "revenue": 163200,
+          "adSpend": 124941,
+          "pl": 38259,
+          "proratedTarget": 37419.35,
+          "pacingPct": 102.2
         }
       ],
       "sheetId": "1BYDzXHh2wlM0CwfYHpK1guJokWdCletwTj9ijBypbu8",
@@ -96,7 +96,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 13548.39,
+          "proratedTarget": 14032.26,
           "pacingPct": 0.0
         },
         {
@@ -108,7 +108,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 13548.39,
+          "proratedTarget": 14032.26,
           "pacingPct": 0.0
         },
         {
@@ -120,7 +120,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 13548.39,
+          "proratedTarget": 14032.26,
           "pacingPct": 0.0
         }
       ],
@@ -141,7 +141,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 13548.39,
+          "proratedTarget": 14032.26,
           "pacingPct": 0.0
         },
         {
@@ -153,7 +153,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 13548.39,
+          "proratedTarget": 14032.26,
           "pacingPct": 0.0
         }
       ],
@@ -174,7 +174,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 13548.39,
+          "proratedTarget": 14032.26,
           "pacingPct": 0.0
         }
       ],
@@ -195,7 +195,7 @@
           "revenue": 0,
           "adSpend": 0,
           "pl": 0,
-          "proratedTarget": 13548.39,
+          "proratedTarget": 14032.26,
           "pacingPct": 0.0
         },
         {
@@ -212,14 +212,14 @@
         {
           "name": "Keeps - Ed",
           "status": "Active",
-          "lastEntry": "2026-12-27",
+          "lastEntry": "2026-12-28",
           "liveThisMonth": true,
           "monthlyTarget": 75000.0,
-          "revenue": 348270,
-          "adSpend": 266761,
-          "pl": 81509,
-          "proratedTarget": 67741.94,
-          "pacingPct": 120.3
+          "revenue": 364800,
+          "adSpend": 277382,
+          "pl": 87418,
+          "proratedTarget": 70161.29,
+          "pacingPct": 124.6
         }
       ],
       "sheetId": "1Y9zRlpXSpr2i8WpUNhrEVhCAZV-aNqPPM1sZYnq1ZtQ",
@@ -1392,6 +1392,7 @@
           0,
           0,
           0,
+          9900,
           0,
           0,
           0,
@@ -1401,8 +1402,7 @@
           0,
           0,
           0,
-          0,
-          1995
+          17955
         ]
       },
       {
@@ -1411,6 +1411,7 @@
           0,
           0,
           0,
+          10200,
           0,
           0,
           0,
@@ -1420,8 +1421,7 @@
           0,
           0,
           0,
-          0,
-          0
+          570
         ]
       },
       {
@@ -2618,7 +2618,7 @@
           0,
           0,
           0,
-          9852
+          9853
         ]
       },
       {
@@ -2627,6 +2627,7 @@
           0,
           0,
           0,
+          8565,
           0,
           0,
           0,
@@ -2636,8 +2637,7 @@
           0,
           0,
           0,
-          0,
-          1407
+          10560
         ]
       },
       {
@@ -2646,6 +2646,7 @@
           0,
           0,
           0,
+          6986,
           0,
           0,
           0,
@@ -2655,8 +2656,7 @@
           0,
           0,
           0,
-          0,
-          0
+          1468
         ]
       },
       {
@@ -3061,17 +3061,17 @@
           "buyer": "Rory",
           "buyerId": "rory",
           "account": "Keeps - Ed",
-          "revenue": 348270,
-          "adSpend": 266761,
-          "pl": 81509
+          "revenue": 364800,
+          "adSpend": 277382,
+          "pl": 87418
         },
         {
           "buyer": "Travis",
           "buyerId": "travis",
           "account": "Keeps",
-          "revenue": 143100,
-          "adSpend": 109390,
-          "pl": 33710
+          "revenue": 163200,
+          "adSpend": 124941,
+          "pl": 38259
         }
       ]
     }
