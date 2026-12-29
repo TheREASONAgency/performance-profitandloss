@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:31:57.803Z",
+  "generatedAt": "2026-12-29T09:09:04.815Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -421,14 +421,14 @@
         "buyer": "Travis",
         "platform": "Meta",
         "monthlyTarget": 50000,
-        "profit": 33710,
+        "profit": 38259,
         "live": true,
-        "lastEntry": "2026-12-26",
-        "daysElapsed": 28,
+        "lastEntry": "2026-12-28",
+        "daysElapsed": 29,
         "dailyTarget": 1666.6666666666667,
-        "expectedToDate": 46666.66666666667,
-        "delta": -12956.666666666672,
-        "pacingPct": 72.23571428571428,
+        "expectedToDate": 48333.333333333336,
+        "delta": -10074.333333333336,
+        "pacingPct": 79.15655172413793,
         "status": "off_track"
       },
       {
@@ -437,14 +437,14 @@
         "buyer": "Rory",
         "platform": "Meta",
         "monthlyTarget": 75000,
-        "profit": 81509,
+        "profit": 87418,
         "live": true,
-        "lastEntry": "2026-12-27",
-        "daysElapsed": 28,
+        "lastEntry": "2026-12-28",
+        "daysElapsed": 29,
         "dailyTarget": 2500,
-        "expectedToDate": 70000,
-        "delta": 11509,
-        "pacingPct": 116.44142857142856,
+        "expectedToDate": 72500,
+        "delta": 14918,
+        "pacingPct": 120.57655172413793,
         "status": "on_track"
       },
       {
@@ -552,9 +552,9 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-28T09:07:21Z",
+    "dataUpdated": "2026-12-29T09:08:49Z",
     "monthLabel": "December 2026",
-    "daysElapsed": 28,
+    "daysElapsed": 29,
     "daysBasis": 30,
     "warnings": []
   },
@@ -563,12 +563,12 @@
       "label": "Q4 2026",
       "headlineTarget": 760000,
       "progressTarget": 240000,
-      "qtdPl": 252071,
-      "daysElapsed": 89,
+      "qtdPl": 262529,
+      "daysElapsed": 90,
       "daysInQuarter": 92,
-      "proratedTarget": 232173.91304347827,
-      "progressPct": 105.02958333333335,
-      "pacingPct": 108.5699063670412,
+      "proratedTarget": 234782.60869565216,
+      "progressPct": 109.38708333333334,
+      "pacingPct": 111.81790740740742,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
@@ -740,9 +740,9 @@
             "row": 13,
             "cells": [
               "$40,000",
-              "$33,710",
+              "$38,259",
               "$240",
-              "$235.84"
+              "$233.79"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -756,12 +756,12 @@
               {
                 "col": 1,
                 "source": "P&L tracker",
-                "value": 33710
+                "value": 38259
               },
               {
                 "col": 3,
                 "source": "P&L CPA (display)",
-                "value": 235.8388888888889
+                "value": 233.79144385026737
               }
             ]
           },
@@ -773,7 +773,7 @@
               "$40,000",
               "$87,418.09",
               "$240",
-              "$226.52"
+              "$222.11"
             ],
             "raw": "On Track",
             "extra": "",
@@ -792,7 +792,7 @@
               {
                 "col": 3,
                 "source": "P&L CPA (display)",
-                "value": 226.52313167259786
+                "value": 222.10763888888889
               }
             ]
           }
