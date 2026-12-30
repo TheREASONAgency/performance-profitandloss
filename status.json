@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:10:58.677Z",
+  "generatedAt": "2026-12-30T20:27:48.786Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -600,7 +600,7 @@
       "actual": "$480,536",
       "toggle": {
         "cell": "E2",
-        "state": "off"
+        "state": "on"
       }
     },
     "sections": [],
@@ -1493,7 +1493,7 @@
           "actual": "$480,536",
           "toggle": {
             "cell": "E2",
-            "state": "off"
+            "state": "on"
           }
         },
         {
