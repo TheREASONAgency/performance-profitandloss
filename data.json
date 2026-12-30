@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T09:07:15Z",
+  "lastUpdated": "2026-12-30T17:10:37Z",
   "currentMonth": "2026-12",
   "monthLabel": "December 2026",
   "dayOfMonth": 30,
@@ -212,14 +212,14 @@
         {
           "name": "Keeps - Ed",
           "status": "Active",
-          "lastEntry": "2026-12-29",
+          "lastEntry": "2026-12-30",
           "liveThisMonth": true,
           "monthlyTarget": 75000.0,
-          "revenue": 382470,
-          "adSpend": 288222,
-          "pl": 94249,
+          "revenue": 412110,
+          "adSpend": 301710,
+          "pl": 110400,
           "proratedTarget": 72580.65,
-          "pacingPct": 129.9
+          "pacingPct": 152.1
         }
       ],
       "sheetId": "1Y9zRlpXSpr2i8WpUNhrEVhCAZV-aNqPPM1sZYnq1ZtQ",
@@ -1440,7 +1440,7 @@
           0,
           0,
           0,
-          1995
+          27645
         ]
       },
       {
@@ -1459,7 +1459,7 @@
           0,
           0,
           0,
-          0
+          3990
         ]
       },
       {
@@ -2656,7 +2656,7 @@
           0,
           0,
           0,
-          10632
+          10647
         ]
       },
       {
@@ -2675,7 +2675,7 @@
           0,
           0,
           0,
-          1657
+          13052
         ]
       },
       {
@@ -2694,7 +2694,7 @@
           0,
           0,
           0,
-          0
+          2079
         ]
       },
       {
@@ -3061,9 +3061,9 @@
           "buyer": "Rory",
           "buyerId": "rory",
           "account": "Keeps - Ed",
-          "revenue": 382470,
-          "adSpend": 288222,
-          "pl": 94249
+          "revenue": 412110,
+          "adSpend": 301710,
+          "pl": 110400
         },
         {
           "buyer": "Travis",
