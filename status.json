@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:27:48.786Z",
+  "generatedAt": "2026-12-31T09:07:50.529Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -421,14 +421,14 @@
         "buyer": "Travis",
         "platform": "Meta",
         "monthlyTarget": 50000,
-        "profit": 38197,
+        "profit": 39866,
         "live": true,
-        "lastEntry": "2026-12-28",
+        "lastEntry": "2026-12-29",
         "daysElapsed": 30,
         "dailyTarget": 1666.6666666666667,
         "expectedToDate": 50000,
-        "delta": -11803,
-        "pacingPct": 76.39399999999999,
+        "delta": -10134,
+        "pacingPct": 79.732,
         "status": "off_track"
       },
       {
@@ -552,9 +552,9 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2026-12-30T17:10:37Z",
+    "dataUpdated": "2026-12-31T09:07:36Z",
     "monthLabel": "December 2026",
-    "daysElapsed": 30,
+    "daysElapsed": 31,
     "daysBasis": 30,
     "warnings": []
   },
@@ -563,12 +563,12 @@
       "label": "Q4 2026",
       "headlineTarget": 760000,
       "progressTarget": 240000,
-      "qtdPl": 285449,
-      "daysElapsed": 91,
+      "qtdPl": 287118,
+      "daysElapsed": 92,
       "daysInQuarter": 92,
-      "proratedTarget": 237391.30434782608,
-      "progressPct": 118.93708333333333,
-      "pacingPct": 120.24408424908427,
+      "proratedTarget": 240000,
+      "progressPct": 119.63250000000001,
+      "pacingPct": 119.63250000000001,
       "targetSource": "config",
       "progressLabel": "CPA",
       "groups": [
@@ -597,7 +597,7 @@
       "label": "Quarterly Goal",
       "row": 2,
       "revenue": "$516,500",
-      "actual": "$480,536",
+      "actual": "$482,144",
       "toggle": {
         "cell": "E2",
         "state": "on"
@@ -740,9 +740,9 @@
             "row": 13,
             "cells": [
               "$40,000",
-              "$38,197",
+              "$39,866",
               "$240",
-              "$234.12"
+              "$233.78"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -756,12 +756,12 @@
               {
                 "col": 1,
                 "source": "P&L tracker",
-                "value": 38197
+                "value": 39866
               },
               {
                 "col": 3,
                 "source": "P&L CPA (display)",
-                "value": 234.12299465240642
+                "value": 233.77551020408163
               }
             ]
           },
@@ -1490,7 +1490,7 @@
           "label": "Quarterly Goal",
           "row": 2,
           "revenue": "$516,500",
-          "actual": "$480,536",
+          "actual": "$482,144",
           "toggle": {
             "cell": "E2",
             "state": "on"
@@ -1501,7 +1501,7 @@
           "label": "Monthly Goal",
           "row": 3,
           "revenue": "$192,000",
-          "actual": "$204,042",
+          "actual": "$205,650",
           "toggle": {
             "cell": "E3",
             "state": "on"
