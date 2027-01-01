@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:38:09.172Z",
+  "generatedAt": "2027-01-01T09:08:01.344Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -34,7 +34,7 @@
         "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
-        "adSpend": null
+        "adSpend": 11196.83
       },
       {
         "id": "12409786926",
@@ -48,7 +48,7 @@
         "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
-        "adSpend": 5840.17
+        "adSpend": 812.7
       },
       {
         "id": "12703976002",
@@ -76,7 +76,7 @@
         "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
-        "adSpend": 12063.72
+        "adSpend": 75
       },
       {
         "id": "12279646763",
@@ -132,7 +132,7 @@
         "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
-        "adSpend": 4685.31
+        "adSpend": 3350.72
       },
       {
         "id": "12501823440",
@@ -146,7 +146,7 @@
         "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
-        "adSpend": null
+        "adSpend": 600.05
       },
       {
         "id": "13516146631",
@@ -188,7 +188,7 @@
         "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
-        "adSpend": 4670.82
+        "adSpend": null
       },
       {
         "id": "13276477296",
@@ -202,7 +202,7 @@
         "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
-        "adSpend": null
+        "adSpend": 800.29
       },
       {
         "id": "13276477249",
@@ -216,7 +216,7 @@
         "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
-        "adSpend": null
+        "adSpend": 600.05
       },
       {
         "id": "13276477300",
@@ -230,7 +230,7 @@
         "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
-        "adSpend": null
+        "adSpend": 75
       },
       {
         "id": "13358920419",
@@ -244,7 +244,7 @@
         "cpaToday": null,
         "cpaL7d": null,
         "cpaGap": null,
-        "adSpend": 2737.72
+        "adSpend": null
       }
     ],
     "counts": {
@@ -518,13 +518,11 @@
       "paused": 8,
       "unknown": 0
     },
-    "dataUpdated": "2027-01-01T00:37:57Z",
+    "dataUpdated": "2027-01-01T09:07:51Z",
     "monthLabel": "January 2027",
     "daysElapsed": 1,
     "daysBasis": 30,
-    "warnings": [
-      "Tracker data is for 2027-01, but it is now 2026-12. CPA figures will update after the next P&L data refresh."
-    ]
+    "warnings": []
   },
   "summary": {
     "quarter": {
@@ -735,7 +733,7 @@
             "row": 15,
             "cells": [
               "$40,000",
-              "$123,881.05",
+              "$0",
               "$240",
               "$173.27"
             ],
@@ -751,7 +749,7 @@
               {
                 "col": 1,
                 "source": "P&L tracker",
-                "value": 123881.05
+                "value": 0
               },
               {
                 "col": 3,
