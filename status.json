@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T09:08:01.344Z",
+  "generatedAt": "2027-01-01T21:10:29.933Z",
   "schedule": "Mon / Wed / Fri at 6:00 AM ET",
   "statuses": {
     "on_track": {
@@ -559,7 +559,7 @@
       "label": "Quarterly Goal",
       "row": 2,
       "revenue": "$516,500",
-      "actual": "$495,625",
+      "actual": "$502,651",
       "toggle": {
         "cell": "E2",
         "state": "on"
@@ -590,7 +590,7 @@
               "$100,000",
               "$0",
               "$65",
-              "$100.49"
+              "$96.47"
             ],
             "raw": "On Track",
             "extra": "1",
@@ -608,7 +608,7 @@
               {
                 "col": 3,
                 "source": "Meta L7D CPA (display)",
-                "value": 100.48901639344263
+                "value": 96.46890625
               }
             ]
           },
@@ -620,7 +620,7 @@
               "$100,000",
               "$0",
               "$30 CPL",
-              "$17.16"
+              "$16.86"
             ],
             "raw": "On Track",
             "extra": "",
@@ -638,7 +638,7 @@
               {
                 "col": 3,
                 "source": "Meta L7D CPA (display)",
-                "value": 17.155407279029465
+                "value": 16.864786476868325
               }
             ]
           },
@@ -733,7 +733,7 @@
             "row": 15,
             "cells": [
               "$40,000",
-              "$0",
+              "$163.24",
               "$240",
               "$173.27"
             ],
@@ -749,7 +749,7 @@
               {
                 "col": 1,
                 "source": "P&L tracker",
-                "value": 0
+                "value": 163.24
               },
               {
                 "col": 3,
@@ -866,7 +866,7 @@
             "row": 25,
             "cells": [
               "$200",
-              "$301.29",
+              "$436.42",
               "$25,000",
               "$6,297.86"
             ],
@@ -882,7 +882,7 @@
               {
                 "col": 1,
                 "source": "Meta L7D CPA (display)",
-                "value": 301.29142857142864
+                "value": 436.416
               },
               {
                 "col": 3,
@@ -897,7 +897,7 @@
             "row": 26,
             "cells": [
               "$65",
-              "$301.94",
+              "$306.15",
               "$20,000",
               "$3,643.35"
             ],
@@ -913,7 +913,7 @@
               {
                 "col": 1,
                 "source": "Meta L7D CPA (display)",
-                "value": 301.9433333333333
+                "value": 306.14666666666665
               },
               {
                 "col": 3,
@@ -1452,7 +1452,7 @@
           "label": "Quarterly Goal",
           "row": 2,
           "revenue": "$516,500",
-          "actual": "$495,625",
+          "actual": "$502,651",
           "toggle": {
             "cell": "E2",
             "state": "on"
@@ -1463,7 +1463,7 @@
           "label": "Monthly Goal",
           "row": 3,
           "revenue": "$192,000",
-          "actual": "$219,131",
+          "actual": "$226,157",
           "toggle": {
             "cell": "E3",
             "state": "on"
